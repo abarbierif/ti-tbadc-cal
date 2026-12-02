@@ -62,7 +62,7 @@ module reference #(
       end
       stage_d = 1;
       add_done_d  = (ADD_STAGES == 1);
-      idle_d = 1'b0;
+      idle_d = (ADD_STAGES == 1);
     end else if (!idle_q)begin
       for (int i = 0; i < ADDER_N/2; i++) begin
         if (i < (ADDER_N >> stage_q)) begin

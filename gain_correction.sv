@@ -37,7 +37,7 @@ module gain_correction #(
   always_ff @(posedge clk_i) begin
     if(!rst_ni) begin
       error_q <= '0;
-      g_coeff_q <= '1;// THIS NEEDS TO BE ONE IN WHATEVER REPRESENTATION
+      g_coeff_q <= 1;// THIS NEEDS TO BE ONE IN WHATEVER REPRESENTATION
       g_corrected_sample_o <= '0;
     end else begin
       if(reff_done) begin

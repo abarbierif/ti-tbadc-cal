@@ -29,6 +29,8 @@ module gain_full #(
 
   logic [COUNT_W:0]batch_count;
   logic batch_strobe;
+  logic en;
+  logic [2:0] wait_count;
  
   logic reff_done;
 
@@ -38,13 +40,25 @@ module gain_full #(
     if(!rst_ni) begin
       batch_strobe <= 1'b0;
       batch_count <= '0;
+      en <= 1'b0;
+      wait_count <= 4;
     end else begin
-      batch_count <= batch_count + 1;
-      if (batch_count == BATCH_S-1) begin
-        batch_count <= '0;
-        batch_strobe <= 1'b1;
-      end else
-        batch_strobe <= 1'b0;
+      batch_strobe <= 1'b0;
+      if (reff_done) begin
+        wait_count <= 5;
+      end else if (wait_count != 0) begin
+        wait_count <= wait_count - 1'b1;
+        if (wait_count == 1)
+          en <= 1'b1;
+      end
+      if (en) begin
+        batch_count <= batch_count + 1;
+        if (batch_count == BATCH_S-1) begin
+          batch_count <= '0;
+          batch_strobe <= 1'b1;
+          en <= 1'b0;
+        end
+      end
     end
   end
 
@@ -81,7 +95,7 @@ module gain_full #(
         .clk_i                (clk_i                  ),
         .rst_ni               (rst_ni                 ),
         .batch_strobe_i       (batch_strobe           ),
-        .reff_done            (reff_done              ),
+        .en_i                 (en                     ),
         .g_corrected_sample_i (g_corrected_sample [i] ),
         .g_estimation_o       (g_estimation [i]       )
       );      
