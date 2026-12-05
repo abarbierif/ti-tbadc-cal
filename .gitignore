@@ -1,0 +1,52 @@
+# ---- Run outputs ----
+runs/
+
+# ---- Fusion Compiler / Formality ----
+flow/fc/HDL_LIBRARIES/
+flow/fc/*.svf
+flow/fc/*.log
+flow/fc/fc_output.txt
+*.dlib/
+*.nlib/
+*.ndm
+alib-*/
+work/
+WORK/
+*.mr
+*.syn
+*.pvl
+default.svf
+filenames.log
+command.log
+fm_shell_command*.log
+formality*_svf/
+FM_WORK*/
+
+# ---- VCS / Verdi ----
+simv
+simv.daidir/
+csrc/
+ucli.key
+vc_hdrs.h
+*.vpd
+*.fsdb
+*.vcd
+*.vcd.gz
+novas*
+verdiLog/
+DVEfiles/
+
+# ---- cocotb / Python ----
+sim_build/
+results.xml
+__pycache__/
+*.pyc
+
+# ---- Verilator lint ----
+obj_dir/
+
+# ---- Editors / OS ----
+.vscode/
+*.swp
+*~
+.DS_Store
