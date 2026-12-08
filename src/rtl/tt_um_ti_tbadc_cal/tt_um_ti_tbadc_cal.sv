@@ -17,7 +17,6 @@ module tt_um_ti_tbadc_cal (
   // All output pins must be assigned. If not used, assign to 0.
   //assign uo_out  = ui_in + uio_in;  // Example: ou_out is the sum of ui_in and uio_in
   assign {uio_out[7:5], uio_out[3:0]} = 0;
-  assign uio_in[7:2] = 0;
   assign uio_oe  = 8'b0000_1111;
 
   // List all unused inputs to prevent warnings
