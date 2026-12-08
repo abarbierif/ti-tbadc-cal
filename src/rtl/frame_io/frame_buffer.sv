@@ -16,12 +16,13 @@ module frame_buffer #(
   logic fill_ready;
   logic flush_ready;
   logic shift;
+  logic shift_valid_out;
   logic [SAMPLE_WIDTH-1:0] src_din;
   logic src_valid;
-  logic sel_valid, sel_din;
+  logic flush;
 
-  assign src_din = sel_din ? DUMMY_DATA : data_in;
-  assign src_valid = sel_valid ? 1'b0: data_in_valid;
+  assign src_din = flush ? DUMMY_DATA : data_in;
+  assign src_valid = flush ? 1'b0: data_in_valid;
 
   shift_register #(.WIDTH(SAMPLE_WIDTH), .NUM_INPUTS(NUM_ADC)) data_shift_register(
     .clk(clk),
@@ -36,7 +37,7 @@ module frame_buffer #(
     .rst(rst),
     .en(shift),
     .data_in(src_valid),
-    .data_out(data_out_valid)
+    .data_out(shift_valid_out)
   );
 
   frame_buffer_fsm frame_buffer_fsm_inst(
@@ -47,20 +48,20 @@ module frame_buffer #(
     .fill_ready(fill_ready),
     .flush_ready(flush_ready),
     .shift(shift),
-    .sel_din(sel_din),
-    .sel_valid(sel_valid)
+    .flush(flush)
   );
 
-  logic data_out_valid_reg;  
+  logic shift_valid_out_reg;  
   always_ff @(posedge clk) begin
     if(rst) begin
-      data_out_valid_reg <= 0;
+      shift_valid_out_reg <= 0;
     end else begin
-      data_out_valid_reg <= data_out_valid;
+      shift_valid_out_reg <= shift_valid_out;
     end
   end
 
-  assign fill_ready  = data_out_valid & ~data_out_valid_reg;
-  assign flush_ready = ~data_out_valid & data_out_valid_reg;
+  assign fill_ready  = shift_valid_out & ~shift_valid_out_reg;
+  assign flush_ready = ~shift_valid_out & shift_valid_out_reg; 
+  assign data_out_valid = shift_valid_out & flush;
   
 endmodule

@@ -7,8 +7,7 @@ module frame_buffer_fsm #(
   input fill_ready,
   input flush_ready,
   output logic shift,
-  output logic sel_din,
-  output logic sel_valid
+  output logic flush
 );
 
   typedef enum {IDLE, FILL, FLUSH} state_t;
@@ -32,27 +31,24 @@ module frame_buffer_fsm #(
       end
     endcase
   end
-  
+
   always_comb begin
     case(current_state)
       IDLE: begin
         shift = 0;
-	sel_din = 0;
-	sel_valid = 0;
+	flush = 0;
       end
       FILL: begin
         if(write & valid) begin
 	  shift = 1;
         end else begin
-            shift = 0;
+          shift = 0;
 	end
-	sel_din = 0;
-	sel_valid = 0;
+	flush = 0;
       end
       FLUSH: begin
         shift = 1;
-	sel_din = 1;
-	sel_valid = 1;
+	flush = 1;
       end
     endcase
   end

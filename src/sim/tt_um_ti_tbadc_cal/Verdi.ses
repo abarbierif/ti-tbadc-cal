@@ -1,0 +1,105 @@
+@verdi rc file Version 1.0
+[General]
+saveDB = FALSE
+relativePath = FALSE
+saveSingleView = FALSE
+saveNWaveWinId = 3
+VerdiVersion = Verdi_X-2025.06-SP2-5
+[KeyNote]
+Line1 = invoke directory: /home/abarbieri/repos/ti-tbadc-cal/src/sim/tt_um_ti_tbadc_cal
+Line2 = command line: -elab sim_build/simv.daidir/kdb.elab++ -ba 
+Line3 = current trace scope: tt_um_ti_tbadc_cal
+Line4 = memo:
+Line5 = Save Open Database Information: No
+Line6 = Path Option: Absolute Paths
+Line7 = Windows Option: All Windows
+[OneSearch]
+isExisted = TRUE
+[TestBench]
+ConstrViewShow = 0
+InherViewShow = 0
+FSDBMsgShow = 0
+AnnotationShow = 0
+DeclViewShow = 0
+Console = FALSE
+powerDumped = 0
+[fusa]
+fdb_server = 
+fdb_proj = 
+fdb_campaign = 
+fdb_tool = 
+failuremode = 
+fdb_path = 
+[hb]
+postSimFile = /home/abarbieri/repos/ti-tbadc-cal/src/sim/tt_um_ti_tbadc_cal/inter.fsdb
+syncTime = 1360000
+viewport = 0 32 1320 612 0 0 280 898
+activeNode = "tt_um_ti_tbadc_cal"
+activeScope = "tt_um_ti_tbadc_cal"
+activeFile = "/home/abarbieri/repos/ti-tbadc-cal/src/sim/tt_um_ti_tbadc_cal/../../rtl/tt_um_ti_tbadc_cal/tt_um_ti_tbadc_cal.sv"
+interactiveMode = False
+viewType = Source
+simulatorMode = False
+sourceBeginLine = 5
+baMode = False
+srcLineNum = True
+AutoWrap = True
+IdentifyFalseLogic = False
+syncSignal = False
+traceMode = Hierarchical
+showTraceInSchema = True
+paMode = False
+funcMode = False
+powerAwareAnnot = True
+safetyAwareAnnot = True
+amsAnnot = True
+DnDtraceCrossHierOnly = True
+leadingZero = False
+signalPane = False
+SourceVerticalScrollLines = 5
+Scope1 = "tt_um_ti_tbadc_cal"
+Scope2 = "tt_um_ti_tbadc_cal.frame_i.frame_buffer_fsm_inst"
+Scope3 = "tt_um_ti_tbadc_cal.frame_i"
+rangeSelection = 6 6 1 6 1 1
+multipleSelection = 1 5 2 0 0
+sdfCheckUndef = FALSE
+simFlow = FALSE
+[hb.design]
+importCmd = "-simflow" "-dbdir" "sim_build/simv.daidir" 
+invokeDir = /home/abarbieri/repos/ti-tbadc-cal/src/sim/tt_um_ti_tbadc_cal
+[hb.sourceTab.1]
+scope = tt_um_ti_tbadc_cal
+File = /home/abarbieri/repos/ti-tbadc-cal/src/rtl/tt_um_ti_tbadc_cal/tt_um_ti_tbadc_cal.sv
+Line = 6
+[nMemoryManager]
+WaveformFile = /home/abarbieri/repos/ti-tbadc-cal/src/sim/tt_um_ti_tbadc_cal/inter.fsdb
+UserActionNum = 0
+nMemWindowNum = 0
+[wave.0]
+viewPort = 0 11 1320 477 203 65
+primaryWindow = TRUE
+SessionFile = /home/abarbieri/repos/ti-tbadc-cal/src/sim/tt_um_ti_tbadc_cal/Verdi.ses.wave.0
+displayGrid = FALSE
+hierarchicalName = FALSE
+waveformToolTip = FALSE
+snap = TRUE
+displayLeadingZeros = FALSE
+displayGridLine = FALSE
+fixDelta = FALSE
+displayCursorMarker = FALSE
+autoUpdate = FALSE
+highlightGlitchs = FALSE
+waveformSyncCursorMarker = FALSE
+waveformSyncHorizontalRange = FALSE
+waveformSyncVerticalscroll = FALSE
+displayErrors = TRUE
+displayMsgSymbols = TRUE
+showMsgDescriptions = TRUE
+autoFit = FALSE
+displayDeltaY = FALSE
+centerCursor = FALSE
+fsaRegMask = TRUE
+fsaCoreMask = TRUE
+fsaSfsmMask = TRUE
+fsaEcrMask = TRUE
+tPropMask = TRUE
