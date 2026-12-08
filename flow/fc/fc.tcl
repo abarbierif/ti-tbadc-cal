@@ -1,7 +1,7 @@
 set_app_var sh_continue_on_error false
-
-set PROJECT_ROOT "/home/abarbieri/projects/tt_titbadccal"
-set DESIGN_NAME  "TT_TITBADCCAL"
+set SCRIPT_DIR   [file dirname [file normalize [info script]]]
+set PROJECT_ROOT [file normalize [file join $SCRIPT_DIR .. ..]]
+set DESIGN_NAME  "TT_UM_TI_TBADC_CAL"
 set RUNS_DIR     "${PROJECT_ROOT}/runs"
 set RUN_DIR      [clock format [clock seconds] -format "RUN_%Y-%m-%d_%Hh%Mm"]
 set REPORTS_DIR  "${RUNS_DIR}/${RUN_DIR}/reports" 
@@ -13,26 +13,29 @@ file mkdir       "${OUTPUTS_DIR}"
 
 set TECHNOLOGY_FILE "/opt/eda/pdks/synopsys/tech/sky130A_fd_sc_hd.tf"
 set NDM             "/opt/eda/pdks/synopsys/ndm/sky130_fd_sc_hd.ndm"
-set RTL_DIR         "${PROJECT_ROOT}/rtl"
-set SDC             "${PROJECT_ROOT}/constraints.sdc"
-set DEF             "${PROJECT_ROOT}/../def/tt_block_3x3_pgvdd.def"
+set RTL_DIR         "${PROJECT_ROOT}/src/rtl"
+set SDC             "${PROJECT_ROOT}/src/const/constraints.sdc"
+set DEF             "${PROJECT_ROOT}/def/tt_block_3x3_pgvdd.def"
 set GMAP            "/opt/eda/pdks/synopsys/tech/sky130A.ndm_gds.write.map"
 set TLUP            "/opt/eda/pdks/synopsys/tech/star_rcxt/skywater130.nominal.tluplus"
 set TMAP            "/opt/eda/pdks/synopsys/tech/star_rcxt/skywater130.mw2itf.map"
 
-set rtl_files [glob -directory $RTL_DIR -types f *.sv]
+foreach d [lsort [glob -nocomplain -type d $RTL_DIR/*]] {
+    lappend rtl_files {*}[lsort [glob -nocomplain $d/*.sv $d/*.v]]
+}
+puts "RTL files:\n[join $rtl_files \n]"
 
 proc tt_warn {msg} {puts "WARN: $msg"}
 
 puts "SETTING DONE"
-exit
+# exit
 
 puts "CREATING LIB"
 create_lib -technology $TECHNOLOGY_FILE -ref_libs $NDM "${DESIGN_NAME}_LIB"
 analyze -format sverilog $rtl_files
-elaborate gain_full
-set_top_module gain_full
-current_design gain_full
+elaborate tt_um_ti_tbadc_cal
+set_top_module tt_um_ti_tbadc_cal
+current_design tt_um_ti_tbadc_cal
 
 puts "CONSTRAINTS"
 source $SDC

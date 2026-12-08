@@ -1,0 +1,81 @@
+Magic 271485
+Revision Verdi_X-2025.06-SP2-5
+
+; Window Layout <x> <y> <width> <height> <signalwidth> <valuewidth>
+viewPort 0 11 1320 477 203 65
+
+; File list:
+; openDirFile [-d delimiter] [-s time_offset] [-rf auto_bus_rule_file] path_name file_name
+openDirFile -d / "" "/home/abarbieri/repos/ti-tbadc-cal/src/sim/tt_um_ti_tbadc_cal/inter.fsdb"
+
+; file time scale:
+; fileTimeScale ### s|ms|us|ns|ps
+
+; signal spacing:
+signalSpacing 5
+
+; windowTimeUnit is used for zoom, cursor & marker
+; waveform viewport range
+zoom 953292.422330 1607014.922330
+cursor 1360000.000000
+marker 0.000000
+
+; user define markers
+; userMarker time_pos marker_name color linestyle
+; visible top row signal index
+top 0
+; marker line index
+markerPos 9
+
+; event list
+; addEvent event_name event_expression
+; curEvent event_name
+
+
+
+COMPLEX_EVENT_BEGIN
+
+
+COMPLEX_EVENT_END
+
+
+
+; toolbar current search type
+; curSTATUS search_type
+curSTATUS ByChange
+
+
+addGroup "G1"
+activeDirFile "" "/home/abarbieri/repos/ti-tbadc-cal/src/sim/tt_um_ti_tbadc_cal/inter.fsdb"
+addSignal -h 16 /tt_um_ti_tbadc_cal/clk
+addSignal -h 16 /tt_um_ti_tbadc_cal/rst_n
+addSignal -h 16 -UNSIGNED -HEX /tt_um_ti_tbadc_cal/ui_in[7:0]
+addSignal -h 16 -UNSIGNED -HEX /tt_um_ti_tbadc_cal/uo_out[7:0]
+addSignal -h 16 /tt_um_ti_tbadc_cal/uio_in[0]
+addSignal -h 16 /tt_um_ti_tbadc_cal/uio_in[1]
+addSignal -h 16 /tt_um_ti_tbadc_cal/uio_out[4]
+addSignal -h 16 -UNSIGNED /tt_um_ti_tbadc_cal/frame_i/frame_buffer_fsm_inst/current_state[31:0]
+addSignal -h 16 -UNSIGNED /tt_um_ti_tbadc_cal/frame_i/frame_buffer_fsm_inst/next_state[31:0]
+addGroup "G2"
+
+; getSignalForm Scope Hierarchy Status
+; active file of getSignalForm
+activeDirFile "" "/home/abarbieri/repos/ti-tbadc-cal/src/sim/tt_um_ti_tbadc_cal/inter.fsdb"
+
+GETSIGNALFORM_SCOPE_HIERARCHY_BEGIN
+getSignalForm close
+
+"/tt_um_ti_tbadc_cal"
+
+SCOPE_LIST_BEGIN
+"/tt_um_ti_tbadc_cal"
+SCOPE_LIST_END
+
+GETSIGNALFORM_SCOPE_HIERARCHY_END
+
+
+
+; Save Toolbar Info
+; saveToolbar <toolbar_name> <visible> <extra_info>
+saveToolbar WAVE_MESSAGE INVISIBLE ""
+
