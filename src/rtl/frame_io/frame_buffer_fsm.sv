@@ -10,7 +10,7 @@ module frame_buffer_fsm #(
   output logic flush
 );
 
-  typedef enum {IDLE, FILL, FLUSH} state_t;
+  typedef enum [1:0] {IDLE, FILL, FLUSH} state_t;
   state_t current_state, next_state;
 
   always_ff @(posedge clk) begin
@@ -33,6 +33,8 @@ module frame_buffer_fsm #(
   end
 
   always_comb begin
+    shift = 0;
+    flush = 0;
     case(current_state)
       IDLE: begin
         shift = 0;
