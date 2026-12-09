@@ -1,61 +1,33 @@
 module gain_full #(
   parameter N_CHANNELS = 4,
   parameter ADC_WORD_W = 8,
-  parameter MU_G = 1,// the number represents 2^-n, ej: MU_G = 2 => mu_g = 0.25
+  parameter MU_G = 3,// MU_G = 3 => mu_g = 0.125
   parameter BATCH_S = 1024,
-  parameter CORRECTED_W = 16
+  parameter CORRECTED_W = 17
 )(
-  input logic clk, 
+  input logic clk,
   input logic rst_n,
-  input logic [ADC_WORD_W-1:0] adc_sample_i [N_CHANNELS],
+  input logic batch_strobe_i,
+  input logic en_i,
+  input logic signed [ADC_WORD_W-1:0] adc_sample_i [N_CHANNELS], // S8.0
 
-  output logic [CORRECTED_W-1:0] g_corrected_sample_o [N_CHANNELS]
+  output logic signed [CORRECTED_W-1:0] g_corrected_sample_o [N_CHANNELS], // S17.8
+  output logic reff_done_o
 );
 
-  localparam ESTIMATION_W = 16;
-  localparam REFERENCE_W = 16;
-  localparam COEFF_W = 16;
-  localparam COUNT_W = $clog2(BATCH_S + 1);
+  localparam ESTIMATION_W = 24;
+  localparam REFERENCE_W = ESTIMATION_W + $clog2(N_CHANNELS);
+  localparam COEFF_W = 23;
 
-  logic [ESTIMATION_W-1:0] g_estimation [N_CHANNELS];
-  logic [REFERENCE_W-1:0] g_reference;
+  logic [ESTIMATION_W-1:0] g_estimation [N_CHANNELS]; // U24.9
+  logic [REFERENCE_W-1:0] g_reference; // U26.11
 
-  logic [CORRECTED_W-1:0] g_corrected_sample [N_CHANNELS];
+  logic signed [CORRECTED_W-1:0] g_corrected_sample [N_CHANNELS]; // S17.8
 
-  logic [COUNT_W:0]batch_count;
-  logic batch_strobe;
-  logic en;
-  logic [2:0] wait_count;
- 
   logic reff_done;
 
   assign g_corrected_sample_o = g_corrected_sample;
-
-  always_ff @(posedge clk) begin
-    if(!rst_n) begin
-      batch_strobe <= 1'b0;
-      batch_count <= '0;
-      en <= 1'b0;
-      wait_count <= 4;
-    end else begin
-      batch_strobe <= 1'b0;
-      if (reff_done) begin
-        wait_count <= 5;
-      end else if (wait_count != 0) begin
-        wait_count <= wait_count - 1'b1;
-        if (wait_count == 1)
-          en <= 1'b1;
-      end
-      if (en) begin
-        batch_count <= batch_count + 1;
-        if (batch_count == BATCH_S-1) begin
-          batch_count <= '0;
-          batch_strobe <= 1'b1;
-          en <= 1'b0;
-        end
-      end
-    end
-  end
+  assign reff_done_o = reff_done;
 
 
   genvar i;
@@ -89,8 +61,8 @@ module gain_full #(
       u_gain_estimation(
         .clk_i                (clk                    ),
         .rst_ni               (rst_n                  ),
-        .batch_strobe_i       (batch_strobe           ),
-        .en_i                 (en                     ),
+        .batch_strobe_i       (batch_strobe_i         ),
+        .en_i                 (en_i                   ),
         .g_corrected_sample_i (g_corrected_sample [i] ),
         .g_estimation_o       (g_estimation [i]       )
       );      
@@ -106,7 +78,7 @@ module gain_full #(
   u_reference(
     .clk_i          (clk          ),
     .rst_ni         (rst_n        ),
-    .batch_strobe_i (batch_strobe ),
+    .batch_strobe_i (batch_strobe_i ),
     .estimation_i   (g_estimation ),
     .reference_o    (g_reference  ),
     .done_o         (reff_done    )

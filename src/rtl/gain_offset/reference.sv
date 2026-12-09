@@ -1,18 +1,17 @@
 
-//MANERJAR LOS BITS
-// DE MOMENTO LA DIV SOLO SE HACE COMO POTENCIA DE 2, CAMBIAR ESO
 
 module reference #(
   parameter N_CHANNELS = 4,
-  parameter ESTIMATION_W = 16,
-  parameter REFERENCE_W = 16
+  parameter ESTIMATION_W = 24,
+  parameter REFERENCE_W = 26,
+  parameter SIGNED = 0
 )(
-  input logic clk_i, 
+  input logic clk_i,
   input logic rst_ni,
   input logic batch_strobe_i,
-  input logic [ESTIMATION_W-1:0] estimation_i [N_CHANNELS],
+  input logic [ESTIMATION_W-1:0] estimation_i [N_CHANNELS], // gain U24.9, offset S27.18
 
-  output logic [REFERENCE_W-1:0] reference_o,
+  output logic [REFERENCE_W-1:0] reference_o, // gain U26.11, offset S29.20
   output logic done_o
 );
 
@@ -21,15 +20,15 @@ module reference #(
   localparam ADDER_N = N_CHANNELS / 2;
   localparam STAGE_W = $clog2(ADD_STAGES + 1);
 
-  logic [LOCAL_REFERENCE_W-1:0] partial_q [ADDER_N];
-  logic [LOCAL_REFERENCE_W-1:0] partial_d [ADDER_N];
+  logic [LOCAL_REFERENCE_W-1:0] partial_q [ADDER_N]; // gain U26.9, offset S29.18
+  logic [LOCAL_REFERENCE_W-1:0] partial_d [ADDER_N]; // gain U26.9, offset S29.18
 
-  logic [LOCAL_REFERENCE_W-1:0] reference_d;
+  logic [LOCAL_REFERENCE_W-1:0] reference_d; // gain U26.11, offset S29.20
 
-  logic [LOCAL_REFERENCE_W-1:0] operand_a [ADDER_N];
-  logic [LOCAL_REFERENCE_W-1:0] operand_b [ADDER_N];
-  
-  logic [STAGE_W-1:0] stage_q, stage_d;
+  logic [LOCAL_REFERENCE_W-1:0] operand_a [ADDER_N]; // gain U26.9, offset S29.18
+  logic [LOCAL_REFERENCE_W-1:0] operand_b [ADDER_N]; // gain U26.9, offset S29.18
+
+  logic [STAGE_W-1:0] stage_q, stage_d; 
   logic idle_d, idle_q;
   logic add_done_q, add_done_d;
   logic done_d;
@@ -57,8 +56,8 @@ module reference #(
 
     if (batch_strobe_i) begin
       for (int i = 0; i < ADDER_N; i++) begin
-        operand_a[i] = LOCAL_REFERENCE_W'(estimation_i[i*2]);
-        operand_b[i] = LOCAL_REFERENCE_W'(estimation_i[(i*2)+1]);
+        operand_a[i] = SIGNED ? LOCAL_REFERENCE_W'($signed(estimation_i[i*2])) : LOCAL_REFERENCE_W'(estimation_i[i*2]);
+        operand_b[i] = SIGNED ? LOCAL_REFERENCE_W'($signed(estimation_i[(i*2)+1])) : LOCAL_REFERENCE_W'(estimation_i[(i*2)+1]);
       end
       stage_d = 1;
       add_done_d  = (ADD_STAGES == 1);
@@ -79,7 +78,7 @@ module reference #(
     end
 
     if (add_done_q) begin
-      reference_d = partial_q[0] >> ADD_STAGES;
+      reference_d = partial_q[0];
       done_d = 1'b1;
     end
   end
