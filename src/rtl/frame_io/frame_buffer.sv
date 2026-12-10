@@ -6,9 +6,11 @@ module frame_buffer #(
   input rst,
   input write,
   input ivalid,
+  input iready,
   input [SAMPLE_WIDTH-1:0] data_in,
   output logic [SAMPLE_WIDTH-1:0] data_out [NUM_ADC-1:0],
-  output ovalid
+  output ovalid,
+  output oready
 );
   
   logic [NUM_ADC*SAMPLE_WIDTH-1:0] sample_buffer;
@@ -17,8 +19,9 @@ module frame_buffer #(
   logic shift;
   logic frame_ovalid;
   logic shift_rst;
+  logic clear;
 
-  assign shift_rst = rst || frame_ovalid;  
+  assign shift_rst = rst || clear;  
   
   shift_register #(.WIDTH(SAMPLE_WIDTH), .NUM_INPUTS(NUM_ADC)) data_shift_register(
     .clk(clk),
@@ -40,10 +43,13 @@ module frame_buffer #(
     .clk(clk),
     .rst(rst),
     .write(write),
-    .valid(ivalid),
+    .ivalid(ivalid),
+    .iready(iready),
     .frame_ready(frame_ready),
     .shift(shift),
-    .ovalid(frame_ovalid)
+    .ovalid(frame_ovalid),
+    .oready(oready),
+    .clear(clear)
   );
 
   assign frame_ready  = &(valid_buffer);
