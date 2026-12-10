@@ -23,19 +23,19 @@ async def test_frame_buffer(dut):
 
     dut.rst.value = 1
     dut.write.value = 0
-    dut.data_in_valid.value = 0
+    dut.ivalid.value = 0
     dut.data_in.value = 0
     await Timer((5*CLOCK_PERIOD)-1, unit="ns")
     dut.rst.value = 0
     await Timer((50*CLOCK_PERIOD), unit="ns")
     await Timer((1*CLOCK_PERIOD/2), unit="ns")
     dut.data_in.value = np.random.randint(0,255)
-    dut.data_in_valid.value = 1
+    dut.ivalid.value = 1
     for adc in range(3*NUM_ADC):
         await Timer((1*CLOCK_PERIOD), unit="ns")
         dut.write.value = 1
         await Timer((1*CLOCK_PERIOD), unit="ns")
         dut.write.value = 0
         dut.data_in.value = np.random.randint(0,255)
-        dut.data_in_valid.value = np.random.randint(0,2)
+        dut.ivalid.value = np.random.randint(0,2)
     await Timer((50*CLOCK_PERIOD), unit="ns")

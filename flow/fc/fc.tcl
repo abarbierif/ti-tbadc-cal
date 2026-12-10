@@ -60,9 +60,6 @@ puts "SYNTHESIZING..."
 puts "reading constraints..."
 source $SDC
 
-#pre-compile reports
-#report_clock > ${REPORTS_DIR}/pre-synth_report_clock.rpt
-#analyze_datapath_extraction > ${REPORTS_DIR}/pre-synth_analyze_datapath_extraction.rpt
 
 #puts "compiling..."
 #compile -no_autoungroup

@@ -4,13 +4,12 @@ module frame_buffer_fsm #(
   input rst,
   input write,
   input valid,
-  input fill_ready,
-  input flush_ready,
+  input frame_ready,
   output logic shift,
-  output logic flush
+  output logic ovalid
 );
 
-  typedef enum [1:0] {IDLE, FILL, FLUSH} state_t;
+  typedef enum [1:0] {IDLE, FILL, OVALID} state_t;
   state_t current_state, next_state;
 
   always_ff @(posedge clk) begin
@@ -24,21 +23,20 @@ module frame_buffer_fsm #(
     case(current_state)
       IDLE: next_state = FILL;
       FILL: begin
-        if(fill_ready) next_state = FLUSH;
+        if(frame_ready) next_state = OVALID;
       end
-      FLUSH: begin
-        if(flush_ready) next_state = FILL;
-      end
+      OVALID: next_state = FILL;
     endcase
   end
 
   always_comb begin
     shift = 0;
-    flush = 0;
+    ovalid = 0;
+
     case(current_state)
       IDLE: begin
         shift = 0;
-	flush = 0;
+	ovalid = 0;
       end
       FILL: begin
         if(write & valid) begin
@@ -46,11 +44,11 @@ module frame_buffer_fsm #(
         end else begin
           shift = 0;
 	end
-	flush = 0;
+	ovalid = 0;
       end
-      FLUSH: begin
+      OVALID: begin
         shift = 1;
-	flush = 1;
+	ovalid = 1;
       end
     endcase
   end

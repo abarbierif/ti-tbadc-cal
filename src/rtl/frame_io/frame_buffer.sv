@@ -5,63 +5,54 @@ module frame_buffer #(
   input clk,
   input rst,
   input write,
-  input data_in_valid,
+  input ivalid,
   input [SAMPLE_WIDTH-1:0] data_in,
-  output [SAMPLE_WIDTH-1:0] data_out,
-  output data_out_valid
+  output logic [SAMPLE_WIDTH-1:0] data_out [NUM_ADC-1:0],
+  output ovalid
 );
   
-  localparam DUMMY_DATA = {SAMPLE_WIDTH{1'b1}};
-
-  logic fill_ready;
-  logic flush_ready;
+  logic [NUM_ADC*SAMPLE_WIDTH-1:0] sample_buffer;
+  logic [NUM_ADC-1:0] valid_buffer;
+  logic frame_ready;
   logic shift;
-  logic shift_valid_out;
-  logic [SAMPLE_WIDTH-1:0] src_din;
-  logic src_valid;
-  logic flush;
+  logic frame_ovalid;
+  logic shift_rst;
 
-  assign src_din = flush ? DUMMY_DATA : data_in;
-  assign src_valid = flush ? 1'b0: data_in_valid;
-
+  assign shift_rst = rst || frame_ovalid;  
+  
   shift_register #(.WIDTH(SAMPLE_WIDTH), .NUM_INPUTS(NUM_ADC)) data_shift_register(
     .clk(clk),
-    .rst(rst),
+    .rst(shift_rst),
     .en(shift),
-    .data_in(src_din),
-    .data_out(data_out)
+    .data_in(data_in),
+    .data_out(sample_buffer)
   );
 
   shift_register #(.WIDTH(1), .NUM_INPUTS(NUM_ADC)) valid_shift_register(
     .clk(clk),
-    .rst(rst),
+    .rst(shift_rst),
     .en(shift),
-    .data_in(src_valid),
-    .data_out(shift_valid_out)
+    .data_in(ivalid),
+    .data_out(valid_buffer)
   );
 
   frame_buffer_fsm frame_buffer_fsm_inst(
     .clk(clk),
     .rst(rst),
     .write(write),
-    .valid(data_in_valid),
-    .fill_ready(fill_ready),
-    .flush_ready(flush_ready),
+    .valid(ivalid),
+    .frame_ready(frame_ready),
     .shift(shift),
-    .flush(flush)
+    .ovalid(frame_ovalid)
   );
 
-  logic shift_valid_out_reg;  
-  always_ff @(posedge clk) begin
-    if(rst) begin
-      shift_valid_out_reg <= 0;
-    end else begin
-      shift_valid_out_reg <= shift_valid_out;
+  assign frame_ready  = &(valid_buffer);
+  assign ovalid = frame_ovalid;
+
+  always_comb begin
+    for (int i=0; i<NUM_ADC; i=i+1) begin
+      data_out[i] = sample_buffer[i*SAMPLE_WIDTH +: SAMPLE_WIDTH];
     end
   end
-
-  assign fill_ready  = shift_valid_out & ~shift_valid_out_reg;
-  assign flush_ready = ~shift_valid_out & shift_valid_out_reg; 
-  assign data_out_valid = shift_valid_out & flush;
   
 endmodule

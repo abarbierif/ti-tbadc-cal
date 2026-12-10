@@ -6,7 +6,7 @@ module shift_register #(
   input rst,
   input en,
   input [WIDTH-1:0] data_in,
-  output [WIDTH-1:0] data_out
+  output [NUM_INPUTS*WIDTH-1:0] data_out
 );
 
   logic [(NUM_INPUTS*WIDTH)-1:0] shift_reg;
@@ -21,6 +21,6 @@ module shift_register #(
     end
   end
 
-  assign data_out = shift_reg[(NUM_INPUTS*WIDTH)-1 -: WIDTH];
+  assign data_out = shift_reg;
 
 endmodule
