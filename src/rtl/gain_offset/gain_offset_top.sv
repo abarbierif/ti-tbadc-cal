@@ -6,24 +6,23 @@ module gain_offset_top #(
   parameter ADC_WORD_W = 8,
   parameter MU_G = 3,// MU_G = 3 => mu_g = 0.125
   parameter BATCH_S = 1024,
-  parameter OUPUT_W = 8
+  parameter OUTPUT_W = 8
 )(
   input logic clk,
   input logic rst_n,
   input logic signed [ADC_WORD_W-1:0] adc_sample_i [N_CHANNELS], // S8.0
-
-  output logic signed [OUPUT_W-1:0] g_o_corrected_sample_o [N_CHANNELS] // S8.0
+  output logic signed [OUTPUT_W-1:0] g_o_corrected_sample_o [N_CHANNELS] // S8.0
 );
 
   localparam GAIN_O_W = 17;   // S17.8
   localparam OFFSET_O_W = 17; // S17.8
   localparam OUTPUT_SHIFT = 8; // S17.8 -> S9.0
-  localparam OUT_MAX = 2**(OUPUT_W-1) - 1;
-  localparam OUT_MIN = -(2**(OUPUT_W-1));
+  localparam OUT_MAX = 2**(OUTPUT_W-1) - 1;
+  localparam OUT_MIN = -(2**(OUTPUT_W-1));
 
   localparam COUNT_W = $clog2(BATCH_S);
 
-  logic signed [OUPUT_W:0] g_o_corrected_sample [N_CHANNELS]; // S9.0 , this is pre saturacion
+  logic signed [OUTPUT_W:0] g_o_corrected_sample [N_CHANNELS]; // S9.0 , this is pre saturacion
 
   logic [COUNT_W-1:0]batch_count; // U10.0
   logic batch_strobe;
