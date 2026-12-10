@@ -8,6 +8,7 @@ module reference #(
 )(
   input logic clk_i,
   input logic rst_ni,
+  input logic ce_i,
   input logic batch_strobe_i,
   input logic [ESTIMATION_W-1:0] estimation_i [N_CHANNELS], // gain U24.9, offset S27.18
 
@@ -39,7 +40,7 @@ module reference #(
     always_ff @(posedge clk_i) begin
       if (!rst_ni) begin
         partial_q[i] <= '0;
-      end else begin
+      end else if (ce_i) begin
         partial_q[i] <= partial_d[i];
       end
     end
@@ -90,7 +91,7 @@ module reference #(
       add_done_q  <= 1'b0;
       reference_o <= '0;
       done_o <= 1'b0;
-    end else begin
+    end else if (ce_i) begin
       stage_q <= stage_d;
       idle_q <= idle_d;
       add_done_q  <= add_done_d;

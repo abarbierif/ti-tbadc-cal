@@ -10,8 +10,13 @@ module gain_offset_top #(
 )(
   input logic clk,
   input logic rst_n,
+
+  input logic valid_i,
+  output logic ready_o,
   input logic signed [ADC_WORD_W-1:0] adc_sample_i [N_CHANNELS], // S8.0
 
+  output logic valid_o,
+  input logic ready_i,
   output logic signed [OUPUT_W-1:0] g_o_corrected_sample_o [N_CHANNELS] // S8.0
 );
 
@@ -32,6 +37,11 @@ module gain_offset_top #(
 
   logic reff_done;
 
+  logic gain_valid;
+  logic offset_ready;
+  logic step_gain;
+  logic step_offset;
+
   logic signed [GAIN_O_W-1:0] g_corrected_sample [N_CHANNELS]; // S17.8
 
   logic signed [OFFSET_O_W-1:0] o_corrected_sample [N_CHANNELS]; // S17.8
@@ -51,13 +61,29 @@ module gain_offset_top #(
 
   
 
+  assign offset_ready = !valid_o || ready_i;
+  assign ready_o = !gain_valid || offset_ready;
+
+  assign step_gain = valid_i && ready_o;
+  assign step_offset = gain_valid && offset_ready;
+
+  always_ff @(posedge clk) begin
+    if(!rst_n) begin
+      gain_valid <= 1'b0;
+      valid_o <= 1'b0;
+    end else begin
+      if (ready_o) gain_valid <= valid_i;
+      if (offset_ready) valid_o <= gain_valid;
+    end
+  end
+
   always_ff @(posedge clk) begin
     if(!rst_n) begin
       batch_strobe <= 1'b0;
       batch_count <= '0;
       en <= 1'b0;
       wait_count <= 4;
-    end else begin
+    end else if (step_gain) begin
       batch_strobe <= 1'b0;
       if (reff_done) begin
         wait_count <= 5;
@@ -89,11 +115,12 @@ module gain_offset_top #(
   u_gain_full(
     .clk                  (clk                  ),
     .rst_n                (rst_n                ),
+    .ce_i                 (step_gain            ),
     .batch_strobe_i       (batch_strobe         ),
     .en_i                 (en                   ),
     .adc_sample_i         (adc_sample_i         ),
     .g_corrected_sample_o (g_corrected_sample ),
-    .reff_done_o          (                     ) // same as reff done for offset
+    .reff_done_o          (reff_done            ) // same as reff done for offset
   );
   
   
@@ -107,11 +134,12 @@ module gain_offset_top #(
   u_offset_full(
     .clk_i                (clk                ),
     .rst_ni               (rst_n               ),
+    .ce_i                 (step_offset        ),
     .batch_strobe_i       (batch_strobe       ),
     .en_i                 (en                 ),
     .g_corrected_sample_i (g_corrected_sample ),
     .o_corrected_sample_o (o_corrected_sample ),
-    .reff_done_o          (reff_done          )
+    .reff_done_o          (                   )
   );
 
 
