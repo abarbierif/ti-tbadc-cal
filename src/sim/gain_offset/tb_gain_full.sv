@@ -47,6 +47,7 @@ module tb_gain_full;
   ) dut (
     .clk                  (clk          ),
     .rst_n                (rst_n        ),
+    .ce_i                 (1'b1         ),
     .batch_strobe_i       (batch_strobe ),
     .en_i                 (en           ),
     .adc_sample_i         (adc          ),

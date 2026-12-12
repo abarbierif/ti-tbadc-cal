@@ -9,6 +9,7 @@ module offset_correction #(
 )(
   input logic clk_i,
   input logic rst_ni,
+  input logic ce_i,
   input logic reff_done,
   input logic signed [CORRECTED_W-1:0] g_corrected_sample_i, // S17.8
   input logic signed [ESTIMATION_W-1:0] o_estimation_i, // S27.18
@@ -53,7 +54,7 @@ module offset_correction #(
       error_q <= '0;
       o_coeff_q <= '0;
       o_corrected_sample_o <= '0;
-    end else begin
+    end else if (ce_i) begin
       if(reff_done) begin
         error_q <= error_d;
         o_coeff_q <= (o_coeff_d < COEFF_MIN) ? COEFF_MIN : (o_coeff_d > COEFF_MAX) ? COEFF_MAX : o_coeff_d;
