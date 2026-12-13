@@ -1,0 +1,109 @@
+
+
+
+Info:  Net i:/WORK/gain_full_N_CHANNELS4_ADC_WORD_W8_MU_G3_BATCH_S1024_CORRECTED_W17/reff_done_o is undriven.
+Info:  SVF Operation 59 (Line: 429) - ungroup.  Status: accepted
+Info:  SVF Operation 60 (Line: 434) - ungroup.  Status: accepted
+Info:  SVF Operation 62 (Line: 444) - ungroup.  Status: accepted
+Info:  SVF Operation 63 (Line: 449) - ungroup.  Status: accepted
+Info:  SVF Operation 64 (Line: 454) - ungroup.  Status: accepted
+Info:  SVF Operation 65 (Line: 459) - ungroup.  Status: accepted
+Info:  SVF Operation 66 (Line: 464) - ungroup.  Status: accepted
+Info:  SVF Operation 67 (Line: 469) - ungroup.  Status: accepted
+Info:  SVF Operation 68 (Line: 474) - ungroup.  Status: accepted
+Info:  SVF Operation 69 (Line: 479) - ungroup.  Status: accepted
+Info:  SVF Operation 71 (Line: 489) - ungroup.  Status: accepted
+Info:  SVF Operation 72 (Line: 494) - ungroup.  Status: accepted
+Info:  SVF Operation 73 (Line: 499) - ungroup.  Status: accepted
+Info:  SVF Operation 74 (Line: 504) - ungroup.  Status: accepted
+Info:  SVF Operation 75 (Line: 509) - ungroup.  Status: accepted
+Info:  SVF Operation 76 (Line: 514) - ungroup.  Status: accepted
+Info:  SVF Operation 77 (Line: 519) - ungroup.  Status: accepted
+Info:  SVF Operation 78 (Line: 524) - ungroup.  Status: accepted
+Info:  SVF Operation 81 (Line: 539) - ungroup.  Status: accepted
+Info:  SVF Operation 141 (Line: 1086) - ungroup.  Status: accepted
+Info:  SVF Operation 142 (Line: 1091) - ungroup.  Status: accepted
+Info:  SVF Operation 143 (Line: 1096) - ungroup.  Status: accepted
+Info:  SVF Operation 144 (Line: 1101) - ungroup.  Status: accepted
+Info:  SVF Operation 145 (Line: 1106) - ungroup.  Status: accepted
+Info:  SVF Operation 146 (Line: 1111) - ungroup.  Status: accepted
+Info:  SVF Operation 147 (Line: 1116) - ungroup.  Status: accepted
+Info:  SVF Operation 148 (Line: 1121) - ungroup.  Status: accepted
+Info:  SVF Operation 149 (Line: 1126) - ungroup.  Status: accepted
+Info:  SVF Operation 150 (Line: 1131) - ungroup.  Status: accepted
+Info:  SVF Operation 151 (Line: 1136) - ungroup.  Status: accepted
+Info:  SVF Operation 152 (Line: 1141) - ungroup.  Status: accepted
+Info:  SVF Operation 153 (Line: 1146) - ungroup.  Status: accepted
+Info:  SVF Operation 154 (Line: 1151) - ungroup.  Status: accepted
+Info:  Pre-verification of r:/WORK/gain_full_N_CHANNELS4_ADC_WORD_W8_MU_G3_BATCH_S1024_CORRECTED_W17/DP_OP_289_10824_62439_J1 SUCCEEDED.
+Info:  Pre-verification of r:/WORK/gain_full_N_CHANNELS4_ADC_WORD_W8_MU_G3_BATCH_S1024_CORRECTED_W17/DP_OP_290_10824_62439_J1 SUCCEEDED.
+Info:  Pre-verification of r:/WORK/gain_full_N_CHANNELS4_ADC_WORD_W8_MU_G3_BATCH_S1024_CORRECTED_W17/DP_OP_291_10824_62439_J1 SUCCEEDED.
+Info:  Pre-verification of r:/WORK/gain_full_N_CHANNELS4_ADC_WORD_W8_MU_G3_BATCH_S1024_CORRECTED_W17/DP_OP_292_10824_62439_J1 SUCCEEDED.
+Info:  Pre-verification of r:/WORK/gain_full_N_CHANNELS4_ADC_WORD_W8_MU_G3_BATCH_S1024_CORRECTED_W17/DP_OP_293_62044_62439_J1 SUCCEEDED.
+Info:  Pre-verification of r:/WORK/gain_full_N_CHANNELS4_ADC_WORD_W8_MU_G3_BATCH_S1024_CORRECTED_W17/DP_OP_294_62044_62439_J1 SUCCEEDED.
+Info:  Pre-verification of r:/WORK/gain_full_N_CHANNELS4_ADC_WORD_W8_MU_G3_BATCH_S1024_CORRECTED_W17/DP_OP_295_62044_62439_J1 SUCCEEDED.
+Info:  Pre-verification of r:/WORK/gain_full_N_CHANNELS4_ADC_WORD_W8_MU_G3_BATCH_S1024_CORRECTED_W17/DP_OP_296_62044_62439_J1 SUCCEEDED.
+Info:  Pre-verification of r:/WORK/gain_full_N_CHANNELS4_ADC_WORD_W8_MU_G3_BATCH_S1024_CORRECTED_W17/DP_OP_297_25823_62439_J1 SUCCEEDED.
+Info:  Pre-verification of r:/WORK/gain_full_N_CHANNELS4_ADC_WORD_W8_MU_G3_BATCH_S1024_CORRECTED_W17/DP_OP_298_25823_62439_J1 SUCCEEDED.
+Info:  Pre-verification of r:/WORK/gain_full_N_CHANNELS4_ADC_WORD_W8_MU_G3_BATCH_S1024_CORRECTED_W17/DP_OP_299_25823_62439_J1 SUCCEEDED.
+Info:  Pre-verification of r:/WORK/gain_full_N_CHANNELS4_ADC_WORD_W8_MU_G3_BATCH_S1024_CORRECTED_W17/DP_OP_300_25823_62439_J1 SUCCEEDED.
+Info:  SVF Operation 244 (Line: 2857) - ungroup.  Status: accepted
+Info:  SVF Operation 245 (Line: 2862) - ungroup.  Status: accepted
+Info:  SVF Operation 246 (Line: 2867) - ungroup.  Status: accepted
+Info:  SVF Operation 247 (Line: 2872) - ungroup.  Status: accepted
+Info:  SVF Operation 248 (Line: 2877) - ungroup.  Status: accepted
+Info:  SVF Operation 249 (Line: 2882) - ungroup.  Status: accepted
+Info:  SVF Operation 250 (Line: 2887) - ungroup.  Status: accepted
+Info:  SVF Operation 251 (Line: 2892) - ungroup.  Status: accepted
+Info:  SVF Operation 252 (Line: 2897) - ungroup.  Status: accepted
+Info:  SVF Operation 253 (Line: 2902) - ungroup.  Status: accepted
+Info:  SVF Operation 254 (Line: 2907) - ungroup.  Status: accepted
+Info:  SVF Operation 278 (Line: 3400) - ungroup.  Status: accepted
+Info:  SVF Operation 279 (Line: 3405) - ungroup.  Status: accepted
+Info:  SVF Operation 280 (Line: 3410) - ungroup.  Status: accepted
+Info:  SVF Operation 281 (Line: 3415) - ungroup.  Status: accepted
+Info:  SVF Operation 282 (Line: 3420) - ungroup.  Status: accepted
+Info:  SVF Operation 283 (Line: 3425) - ungroup.  Status: accepted
+Info:  SVF Operation 284 (Line: 3430) - ungroup.  Status: accepted
+Info:  SVF Operation 285 (Line: 3435) - ungroup.  Status: accepted
+Info:  SVF Operation 286 (Line: 3440) - ungroup.  Status: accepted
+Info:  SVF Operation 287 (Line: 3445) - ungroup.  Status: accepted
+Info:  SVF Operation 288 (Line: 3450) - ungroup.  Status: accepted
+Info:  SVF Operation 289 (Line: 3455) - ungroup.  Status: accepted
+Info:  SVF Operation 290 (Line: 3460) - ungroup.  Status: accepted
+Info:  SVF Operation 292 (Line: 3470) - ungroup.  Status: accepted
+Info:  SVF Operation 293 (Line: 3475) - ungroup.  Status: accepted
+Info:  SVF Operation 294 (Line: 3480) - ungroup.  Status: accepted
+Info:  SVF Operation 295 (Line: 3485) - ungroup.  Status: accepted
+Info:  SVF Operation 296 (Line: 3490) - ungroup.  Status: accepted
+Info:  SVF Operation 297 (Line: 3495) - ungroup.  Status: accepted
+Info:  SVF Operation 298 (Line: 3500) - ungroup.  Status: accepted
+Info:  SVF Operation 299 (Line: 3505) - ungroup.  Status: accepted
+Info:  SVF Operation 300 (Line: 3510) - ungroup.  Status: accepted
+Info:  SVF Operation 301 (Line: 3515) - ungroup.  Status: accepted
+Info:  SVF Operation 303 (Line: 3525) - ungroup.  Status: accepted
+Info:  SVF Operation 304 (Line: 3530) - ungroup.  Status: accepted
+Info:  SVF Operation 305 (Line: 3535) - ungroup.  Status: accepted
+Info:  SVF Operation 306 (Line: 3540) - ungroup.  Status: accepted
+Info:  SVF Operation 307 (Line: 3545) - ungroup.  Status: accepted
+Info:  SVF Operation 308 (Line: 3550) - ungroup.  Status: accepted
+Info:  SVF Operation 309 (Line: 3555) - ungroup.  Status: accepted
+Info:  SVF Operation 310 (Line: 3560) - ungroup.  Status: accepted
+Info:  SVF Operation 311 (Line: 3565) - ungroup.  Status: accepted
+Info:  SVF Operation 312 (Line: 3570) - ungroup.  Status: accepted
+Info:  SVF Operation 313 (Line: 3575) - ungroup.  Status: accepted
+Info:  SVF Operation 315 (Line: 3585) - ungroup.  Status: accepted
+Info:  SVF Operation 316 (Line: 3590) - ungroup.  Status: accepted
+Info:  SVF Operation 317 (Line: 3595) - ungroup.  Status: accepted
+Info:  SVF Operation 318 (Line: 3600) - ungroup.  Status: accepted
+Info:  SVF Operation 319 (Line: 3605) - ungroup.  Status: accepted
+Info:  SVF Operation 320 (Line: 3610) - ungroup.  Status: accepted
+Info:  Pre-verification of r:/WORK/tt_um_ti_tbadc_cal/DP_OP_244_55299_62747_J2 SUCCEEDED.
+Info:  Pre-verification of r:/WORK/tt_um_ti_tbadc_cal/DP_OP_245_55299_62747_J2 SUCCEEDED.
+Info:  Pre-verification of r:/WORK/tt_um_ti_tbadc_cal/DP_OP_246_55299_62747_J2 SUCCEEDED.
+Info:  Pre-verification of r:/WORK/tt_um_ti_tbadc_cal/DP_OP_247_55299_62747_J2 SUCCEEDED.
+Info:  SVF Operation 335 (Line: 3680) - breakpoint.  Status: unprocessed
+Info:  SVF Operation 338 (Line: 3696) - breakpoint.  Status: unprocessed
+Info:  SVF Operation 340 (Line: 3705) - breakpoint.  Status: unprocessed
+
+
