@@ -36,7 +36,7 @@ module frame_buffer_o #(
   );
 
   onehot_mux #(.WIDTH(WIDTH), .NUM_INPUTS(NUM_INPUTS)) onehot_mux_inst(
-    .din(din),
+    .din(mux_din),
     .sel(addr_sel),
     .dout(dout)
   );
