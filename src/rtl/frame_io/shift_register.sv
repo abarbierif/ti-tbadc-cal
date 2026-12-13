@@ -2,11 +2,11 @@ module shift_register #(
   parameter WIDTH = 8,
   parameter NUM_INPUTS = 8
 )(
-  input clk,
-  input rst,
-  input en,
-  input [WIDTH-1:0] data_in,
-  output [NUM_INPUTS*WIDTH-1:0] data_out
+  input logic clk,
+  input logic rst,
+  input logic en,
+  input logic [WIDTH-1:0] data_in,
+  output logic [NUM_INPUTS*WIDTH-1:0] data_out
 );
 
   logic [(NUM_INPUTS*WIDTH)-1:0] shift_reg;

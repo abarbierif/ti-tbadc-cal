@@ -30,7 +30,7 @@ module tt_um_ti_tbadc_cal (
   logic [SAMPLE_WIDTH-1:0] sample_buffer [NUM_ADC-1:0];
   logic [SAMPLE_WIDTH-1:0] g_o_corrected [NUM_ADC-1:0]; 
 
-  frame_buffer #(
+  frame_buffer_i #(
     .NUM_ADC(NUM_ADC),
     .SAMPLE_WIDTH(SAMPLE_WIDTH)
   ) frame_i_u (

@@ -1,16 +1,16 @@
-module frame_buffer #(
+module frame_buffer_o #(
   parameter NUM_ADC      = 8,
   parameter SAMPLE_WIDTH = 8 
 )(
-  input clk,
-  input rst,
-  input write,
-  input ivalid,
-  input iready,
-  input [SAMPLE_WIDTH-1:0] data_in,
+  input logic clk,
+  input logic rst,
+  input logic write,
+  input logic ivalid,
+  input logic iready,
+  input logic [SAMPLE_WIDTH-1:0] data_in,
   output logic [SAMPLE_WIDTH-1:0] data_out [NUM_ADC-1:0],
-  output ovalid,
-  output oready
+  output logic ovalid,
+  output logic oready
 );
   
   logic [NUM_ADC*SAMPLE_WIDTH-1:0] sample_buffer;
@@ -39,7 +39,7 @@ module frame_buffer #(
     .data_out(valid_buffer)
   );
 
-  frame_buffer_fsm frame_buffer_fsm_inst(
+  frame_buffer_fsm frame_buffer_i_fsm_inst(
     .clk(clk),
     .rst(rst),
     .write(write),
