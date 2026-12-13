@@ -5,6 +5,7 @@ runs/
 flow/fc/HDL_LIBRARIES/
 flow/fc/*.svf
 flow/fc/*.log
+flow/fc/*LIB
 flow/fc/fc_output.txt
 *.dlib/
 *.nlib/
