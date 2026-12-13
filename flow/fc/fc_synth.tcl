@@ -1,0 +1,12 @@
+puts "SYNTHESIS"
+
+compile_fusion -from initial_map -to logic_opto
+
+#synth reports
+report_resources -hier > ${REPORTS_DIR}/synth_resources.rpt
+report_constraints -all_violators > ${REPORTS_DIR}/synth_constraints.rpt
+report_reference > ${REPORTS_DIR}/synth_cells.rpt
+report_qor > ${REPORTS_DIR}/synth_qor.rpt
+report_timing > ${REPORTS_DIR}/synth_timing.rpt
+report_area > ${REPORTS_DIR}/synth_area.rpt
+report_power > ${REPORTS_DIR}/synth_power.rpt
