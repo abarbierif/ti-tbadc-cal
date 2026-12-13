@@ -53,7 +53,11 @@ module tb_gain_offset_top;
   ) dut (
     .clk                    (clk   ),
     .rst_n                  (rst_n ),
+    .valid_i                (1'b1  ),
+    .ready_o                (      ),
     .adc_sample_i           (adc   ),
+    .valid_o                (      ),
+    .ready_i                (1'b1  ),
     .g_o_corrected_sample_o (y     )
   );
 

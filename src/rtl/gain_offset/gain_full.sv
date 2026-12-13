@@ -7,6 +7,7 @@ module gain_full #(
 )(
   input logic clk,
   input logic rst_n,
+  input logic ce_i,
   input logic batch_strobe_i,
   input logic en_i,
   input logic signed [ADC_WORD_W-1:0] adc_sample_i [N_CHANNELS], // S8.0
@@ -45,6 +46,7 @@ module gain_full #(
       u_gain_correction(
         .clk_i                (clk                    ),
         .rst_ni               (rst_n                  ),
+        .ce_i                 (ce_i                   ),
         .reff_done            (reff_done              ),
         .adc_sample_i         (adc_sample_i [i]       ),
         .g_estimation_i       (g_estimation [i]       ),
@@ -61,6 +63,7 @@ module gain_full #(
       u_gain_estimation(
         .clk_i                (clk                    ),
         .rst_ni               (rst_n                  ),
+        .ce_i                 (ce_i                   ),
         .batch_strobe_i       (batch_strobe_i         ),
         .en_i                 (en_i                   ),
         .g_corrected_sample_i (g_corrected_sample [i] ),
@@ -78,6 +81,7 @@ module gain_full #(
   u_reference(
     .clk_i          (clk          ),
     .rst_ni         (rst_n        ),
+    .ce_i           (ce_i         ),
     .batch_strobe_i (batch_strobe_i ),
     .estimation_i   (g_estimation ),
     .reference_o    (g_reference  ),

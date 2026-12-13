@@ -7,6 +7,7 @@ module gain_estimation #(
 )(
   input logic clk_i,
   input logic rst_ni,
+  input logic ce_i,
   input logic batch_strobe_i,
   input logic en_i,
   input logic signed [CORRECTED_W-1:0] g_corrected_sample_i, // S17.8
@@ -49,7 +50,7 @@ module gain_estimation #(
       power_q <= '0;
       acumm_q <= 1 << (BATCH_DIV-1);
       g_estimation_o <= '0;
-    end else begin
+    end else if (ce_i) begin
       prev_sample_q <= prev_sample_d;
       filter_q <= filter_d;
       power_q <= power_d;

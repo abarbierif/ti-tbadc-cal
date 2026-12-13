@@ -10,6 +10,7 @@ module gain_correction #(
 )(
   input logic clk_i,
   input logic rst_ni,
+  input logic ce_i,
   input logic reff_done,
   input logic signed [ADC_WORD_W-1:0] adc_sample_i, // S8.0
   input logic [ESTIMATION_W-1:0] g_estimation_i, // U24.9
@@ -55,7 +56,7 @@ module gain_correction #(
       error_q <= '0;
       g_coeff_q <= 1 << (COEFF_W-1); // represents 1 
       g_corrected_sample_o <= '0;
-    end else begin
+    end else if (ce_i) begin
       if(reff_done) begin
         error_q <= error_d;
         g_coeff_q <= (g_coeff_d < COEFF_MIN) ? COEFF_MIN : (g_coeff_d > COEFF_MAX) ? COEFF_MAX : g_coeff_d;

@@ -6,6 +6,7 @@ module offset_full #(
 )(
   input logic clk_i,
   input logic rst_ni,
+  input logic ce_i,
   input logic batch_strobe_i,
   input logic en_i,
   input logic signed [CORRECTED_W-1:0] g_corrected_sample_i [N_CHANNELS], // S17.8
@@ -42,6 +43,7 @@ module offset_full #(
       u_offset_correction(
         .clk_i                (clk_i                  ),
         .rst_ni               (rst_ni                 ),
+        .ce_i                 (ce_i                   ),
         .reff_done            (reff_done              ),
         .g_corrected_sample_i         (g_corrected_sample_i [i]       ),
         .o_estimation_i       (o_estimation [i]       ),
@@ -58,6 +60,7 @@ module offset_full #(
       u_offset_estimation(
         .clk_i                (clk_i                  ),
         .rst_ni               (rst_ni                 ),
+        .ce_i                 (ce_i                   ),
         .batch_strobe_i       (batch_strobe_i           ),
         .en_i                 (en_i                     ),
         .o_corrected_sample_i (o_corrected_sample [i] ),
@@ -76,6 +79,7 @@ module offset_full #(
   u_reference(
     .clk_i          (clk_i          ),
     .rst_ni         (rst_ni         ),
+    .ce_i           (ce_i           ),
     .batch_strobe_i (batch_strobe_i ),
     .estimation_i   (o_estimation ),
     .reference_o    (o_reference  ),

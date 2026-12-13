@@ -7,6 +7,7 @@ module offset_estimation #(
 )(
   input logic clk_i,
   input logic rst_ni,
+  input logic ce_i,
   input logic batch_strobe_i,
   input logic en_i,
   input logic signed [CORRECTED_W-1:0] o_corrected_sample_i, // S17.8
@@ -40,7 +41,7 @@ module offset_estimation #(
     if(!rst_ni) begin
       acumm_q <= '0;
       o_estimation_o <= '0;
-    end else begin
+    end else if (ce_i) begin
       if (batch_strobe_i) begin
         acumm_q <= '0;
       end else if(en_i) begin
