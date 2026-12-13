@@ -33,6 +33,7 @@ vc_hdrs.h
 *.vcd
 *.vcd.gz
 novas*
+Verdi*
 verdiLog/
 DVEfiles/
 
