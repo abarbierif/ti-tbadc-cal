@@ -10,7 +10,7 @@ NUM_ADC         = 4
 SAMPLE_WIDTH    = 8
 
 @cocotb.test()
-async def test_frame_buffer(dut):
+async def test_tt_um_ti_tbadc_cal(dut):
     Clock(dut.clk, CLOCK_PERIOD, unit="ns").start()
 
     dut.rst_n.value = 0

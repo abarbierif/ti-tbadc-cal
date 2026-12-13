@@ -8,7 +8,7 @@ CLOCK_PERIOD    = (1/CLOCK_FREQUENCY)*1e+09 # 20 ns
 NUM_ADC         = 8
 
 @cocotb.test()
-async def test_frame_buffer(dut):
+async def test_frame_buffer_i(dut):
     # two clock options
     #cocotb.start_soon(clock_generator(dut.clk))
     Clock(dut.clk, CLOCK_PERIOD, unit="ns").start()

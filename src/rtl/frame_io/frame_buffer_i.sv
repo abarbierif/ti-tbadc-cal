@@ -8,13 +8,13 @@ module frame_buffer_i #(
   input  logic ivalid,
   input  logic iready,
   input  logic [WIDTH-1:0] din,
-  output logic [WIDTH-1:0][NUM_INPUTS-1:0] dout,
+  output logic [WIDTH-1:0] dout [NUM_INPUTS-1:0],
   output logic ovalid,
   output logic oready
 );
  
   logic [NUM_INPUTS-1:0] addr_sel;
-  logic [WIDTH-1:0][NUM_INPUTS-1:0] demux_dout; 
+  logic [WIDTH-1:0] demux_dout [NUM_INPUTS-1:0]; 
   logic shift, clear;
 
   onehot_shiftreg #(.WIDTH(NUM_INPUTS)) onehot_shiftreg_inst(

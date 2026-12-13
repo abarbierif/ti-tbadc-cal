@@ -9,7 +9,7 @@ TOPLEVEL_LANG ?= verilog
 VERILOG_SOURCES += $(RTL_ROOT)/tt_um_ti_tbadc_cal/*.sv
 VERILOG_SOURCES += $(RTL_ROOT)/frame_io/*.sv
 VERILOG_SOURCES += $(RTL_ROOT)/gain_offset/*.sv
-# VERILOG_SOURCES += $(RTL_ROOT)/skew/*.sv
+VERILOG_SOURCES += $(RTL_ROOT)/skew/*.sv
 
 COMPILE_ARGS += -kdb -debug_access+all
 SIM_ARGS += -verdi
