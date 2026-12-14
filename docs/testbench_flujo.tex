@@ -1,0 +1,196 @@
+\documentclass[tikz,border=14pt]{standalone}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath}
+\usetikzlibrary{arrows.meta,positioning,fit,calc,backgrounds,shapes.geometric}
+
+\renewcommand{\familydefault}{\sfdefault}
+
+\definecolor{bgslate}{RGB}{248,250,252}
+\definecolor{borderdark}{RGB}{51,65,85}
+\definecolor{adcpurp}{RGB}{126,34,206}
+\definecolor{adcbg}{RGB}{250,245,255}
+\definecolor{mcublue}{RGB}{37,99,235}
+\definecolor{mcubg}{RGB}{239,246,255}
+\definecolor{dutslate}{RGB}{30,41,59}
+\definecolor{dutbg}{RGB}{241,245,249}
+\definecolor{vdlteal}{RGB}{13,148,136}
+\definecolor{vdlbg}{RGB}{240,253,250}
+\definecolor{passgreen}{RGB}{22,163,74}
+\definecolor{passbg}{RGB}{240,253,244}
+
+\tikzset{
+  >=Stealth,
+  stagebox/.style={
+    thick, rounded corners=6pt, align=left
+  },
+  innercard/.style={
+    draw=black!20, fill=white, semithick, rounded corners=3pt,
+    font=\scriptsize, align=left, inner sep=4pt
+  },
+  stepnum/.style={
+    circle, text=white, font=\small\bfseries, minimum size=18pt, inner sep=0pt
+  },
+  flowarrow/.style={
+    very thick, ->
+  },
+  lblbox/.style={
+    font=\scriptsize\ttfamily, fill=white, draw=black!15, rounded corners=2pt, inner sep=2.5pt
+  }
+}
+
+\begin{document}
+\begin{tikzpicture}[x=1cm, y=1cm]
+
+  % Title
+  \node[anchor=west, font=\Large\bfseries, text=borderdark] at (0.0, 9.2)
+    {¿Qu\'e hace el Testbench del Top? (\texttt{tb\_tt\_um\_ti\_tbadc\_cal.sv})};
+  \node[anchor=west, font=\small, text=borderdark!80] at (0.0, 8.65)
+    {Simulaci\'on completa en lazo cerrado: el testbench act\'ua como el mundo real conectado \'unicamente a los pines de Tiny Tapeout.};
+
+  % ============================================================================
+  % Stage 1: Analog Signal + Virtual TI-ADC + 3xVDLs
+  % ============================================================================
+  \draw[stagebox, draw=adcpurp, fill=adcbg] (0.0, 2.8) rectangle (5.6, 8.0);
+  \node[stepnum, fill=adcpurp] at (0.55, 7.45) {1};
+  \node[anchor=west, font=\small\bfseries, text=adcpurp] at (0.95, 7.45) {TI-ADC Virtual + VDLs};
+
+  \node[innercard, anchor=north, text width=4.9cm] at (2.8, 6.95) {
+    \textbf{Se\~nal anal\'ogica ideal:}\\
+    Senoide $f_{\text{in}}=137\text{ MHz}$, $f_s=1\text{ GS/s}$
+  };
+
+  \node[innercard, anchor=north, text width=4.9cm] at (2.8, 5.75) {
+    \textbf{Errores reales inyectados (4 ch):}\\
+    $\bullet$ \textbf{Gain:} \texttt{\{0.976, 1.024, 0.990, 1.012\}}\\
+    $\bullet$ \textbf{Offset:} \texttt{\{-3.6, +3.8, +1.3, -4.0\} LSB}\\
+    $\bullet$ \textbf{Skew:} \texttt{\{+5, +20, -9, +23\} ps}
+  };
+
+  \node[innercard, anchor=north, text width=4.9cm, draw=vdlteal] at (2.8, 3.95) {
+    \textbf{3$\times$VDLs (ch 1..3):} $0.5\text{ ps/LSB}$\\
+    Inician en \texttt{128} (sin compensar)
+  };
+
+  % ============================================================================
+  % Stage 2: MCU Write Driver
+  % ============================================================================
+  \draw[stagebox, draw=mcublue, fill=mcubg] (7.1, 3.6) rectangle (11.9, 8.0);
+  \node[stepnum, fill=mcublue] at (7.65, 7.45) {2};
+  \node[anchor=west, font=\small\bfseries, text=mcublue] at (8.05, 7.45) {MCU: Env\'io Serial};
+
+  \node[innercard, anchor=north, text width=4.2cm] at (9.5, 6.85) {
+    \textbf{Protocolo de entrada:}\\
+    Cuando \texttt{in\_ready = 1} (\texttt{uio\_out[4]}),\\
+    env\'ia 1 byte por ciclo de reloj:
+  };
+
+  \node[innercard, anchor=north, text width=4.2cm] at (9.5, 5.4) {
+    \texttt{ch0 $\to$ ch1 $\to$ ch2 $\to$ ch3}\\
+    $\bullet$ \texttt{ui\_in[7:0]} = muestra \texttt{S8.0}\\
+    $\bullet$ \texttt{uio\_in[0]} (\texttt{write}) = \texttt{1}\\
+    $\bullet$ \texttt{uio\_in[1]} (\texttt{ivalid}) = \texttt{1}
+  };
+
+  % ============================================================================
+  % Stage 3: DUT (tt_um_ti_tbadc_cal)
+  % ============================================================================
+  \draw[stagebox, draw=dutslate, fill=dutbg, very thick] (13.4, 3.2) rectangle (19.3, 8.0);
+  \node[stepnum, fill=dutslate] at (13.95, 7.45) {3};
+  \node[anchor=west, font=\small\bfseries, text=dutslate] at (14.35, 7.45) {Chip DUT (Tiny Tapeout)};
+
+  \node[innercard, anchor=north, text width=5.2cm] at (16.35, 6.95) {
+    \textbf{\texttt{tt\_um\_ti\_tbadc\_cal}} (clk = 25 MHz)\\
+    Solo accesible por pines externos:
+  };
+
+  \node[innercard, anchor=north, text width=5.2cm] at (16.35, 5.85) {
+    1. \texttt{frame\_buffer\_i}: junta 4 bytes\\
+    2. \texttt{gain\_offset\_top}: calibra ganancia y\\
+       offset cada 1024 tramas\\
+    3. \texttt{skew\_estimator}: estima skew MAD\\
+       y actualiza 3 c\'odigos VDL cada 1024 tramas\\
+    4. \texttt{frame\_buffer\_o} + \texttt{vdl\_buffer\_o}
+  };
+
+  % ============================================================================
+  % Stage 4: MCU Multiplexed Reader
+  % ============================================================================
+  \draw[stagebox, draw=vdlteal, fill=vdlbg] (20.8, 2.8) rectangle (26.4, 8.0);
+  \node[stepnum, fill=vdlteal] at (21.35, 7.45) {4};
+  \node[anchor=west, font=\small\bfseries, text=vdlteal] at (21.75, 7.45) {MCU: Lectura Mux};
+
+  \node[innercard, anchor=north, text width=4.9cm, draw=mcublue] at (23.6, 6.95) {
+    \textbf{Rama A: Muestras (\texttt{out\_sel = 0})}\\
+    Si \texttt{sample\_ovalid} (\texttt{uio\_out[6]}) = \texttt{1}:\\
+    pulsa \texttt{read=1} 4 ciclos y recoge\\
+    \texttt{y0, y1, y2, y3} por \texttt{uo\_out[7:0]}.
+  };
+
+  \node[innercard, anchor=north, text width=4.9cm, draw=vdlteal] at (23.6, 4.95) {
+    \textbf{Rama B: C\'odigos VDL (\texttt{out\_sel = 1})}\\
+    Si \texttt{vdl\_ovalid} (\texttt{uio\_out[7]}) = \texttt{1}:\\
+    cambia \texttt{out\_sel=1}, pulsa \texttt{read=1}\\
+    3 ciclos, lee \texttt{VDL[0..2]} y vuelve a \texttt{0}.
+  };
+
+  % ============================================================================
+  % Stage 5: Scoreboard & Simulation Results
+  % ============================================================================
+  \draw[stagebox, draw=passgreen, fill=passbg, very thick] (7.1, -4.1) rectangle (26.4, 0.7);
+  \node[stepnum, fill=passgreen] at (7.65, 0.15) {5};
+  \node[anchor=west, font=\small\bfseries, text=passgreen] at (8.05, 0.15)
+    {Scoreboard / Verificador Autom\'atico (140 ventanas VDL = 860\,313 ciclos de reloj)};
+
+  \node[innercard, anchor=north west, text width=8.7cm] at (7.4, -0.45) {
+    \textbf{Comparaci\'on bit-a-bit y de precisi\'on (salida en \texttt{uo\_out[7:0]}):}\\
+    Compara cada trama calibrada \texttt{[y0..y3]} contra la senoide ideal \texttt{s\_ideal}\\
+    al inicio (sin calibrar) vs.\ en las \'ultimas 10 ventanas (convergido).\\[4pt]
+    $\bullet$ \textbf{Error RMS vs.\ ideal:} \texttt{3.713 LSB} (crudo) $\longrightarrow$ \textbf{\color{passgreen}0.772 LSB}\\
+    $\bullet$ \textbf{Dispersi\'on 8-bit:} Gain \textbf{\color{passgreen}0.241\%} ($<1.5\%$) \;|\; Offset \textbf{\color{passgreen}0.048 LSB} ($<0.6$)
+  };
+
+  \node[innercard, anchor=north west, text width=9.0cm] at (16.8, -0.45) {
+    \textbf{Verificaci\'on de lazo cerrado y protocolo Tiny Tapeout:}\\
+    $\bullet$ \textbf{Skew residual relativo:} \texttt{\{+15, -14, +18\} ps} $\longrightarrow$ \textbf{\color{passgreen}\{+0.25, -0.25, -0.75\} ps}\\
+    $\bullet$ \textbf{C\'odigos VDL convergidos:} objetivo \texttt{[98, 156, 92]} $\longrightarrow$ \texttt{[98..100, 156, 90..92]}\\
+    $\bullet$ \textbf{Integridad de tramas:} \texttt{143\,364} escritas / \texttt{143\,361} le\'idas (0 p\'erdidas, 0 deadlock)\\
+    $\bullet$ \textbf{Estado final:} \textbf{\color{passgreen}PASS} (pines \texttt{uio\_oe=8'b1111\_0000} y flags validados)
+  };
+
+  % ============================================================================
+  % Connecting Arrows
+  % ============================================================================
+  % 1 -> 2
+  \draw[flowarrow, draw=adcpurp] (5.6, 5.7) -- (7.1, 5.7)
+    node[midway, above, font=\tiny\bfseries, text=adcpurp]{4 bytes}
+    node[midway, below, font=\tiny, text=adcpurp]{crudos};
+
+  % 2 -> 3
+  \draw[flowarrow, draw=mcublue] (11.9, 5.7) -- (13.4, 5.7)
+    node[midway, above, font=\tiny\ttfamily, text=mcublue]{ui\_in}
+    node[midway, below, font=\tiny\ttfamily, text=mcublue]{uio\_in};
+
+  % 3 -> 4
+  \draw[flowarrow, draw=vdlteal] (19.3, 5.7) -- (20.8, 5.7)
+    node[midway, above, font=\tiny\ttfamily, text=vdlteal]{uo\_out}
+    node[midway, below, font=\tiny\ttfamily, text=vdlteal]{uio\_out};
+
+  % 4 -> 1 (VDL closed-loop feedback)
+  \draw[flowarrow, draw=vdlteal, very thick] (22.2, 2.8) -- (22.2, 1.85) -- (3.9, 1.85) -- (3.9, 2.8);
+  \node[lblbox, text=vdlteal, draw=vdlteal] at (13.1, 1.85)
+    {\textbf{Lazo cerrado:} los 3 c\'odigos VDL (\texttt{ch1..ch3}) ajustan los retardos del TI-ADC virtual};
+
+  % 1 -> 5 (s_ideal reference)
+  \draw[flowarrow, draw=adcpurp, dashed] (1.6, 2.8) -- (1.6, -1.8) -- (7.1, -1.8);
+  \node[lblbox, text=adcpurp, draw=adcpurp] at (3.9, -1.8)
+    {Referencia ideal \texttt{s\_ideal}};
+
+  % 4 -> 5 (calibrated y0..y3)
+  \draw[flowarrow, draw=passgreen, very thick] (24.7, 2.8) -- (24.7, 0.7);
+  \node[lblbox, text=passgreen, draw=passgreen] at (24.7, 1.75)
+    {\texttt{y0..y3} calibrados};
+
+\end{tikzpicture}
+\end{document}
