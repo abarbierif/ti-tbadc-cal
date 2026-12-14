@@ -1,6 +1,0 @@
-/opt/eda/synopsys/fm/X-2025.06-SP5/linux64/fm/bin/fm_shell_exec -r /opt/eda/synopsys/fm/X-2025.06-SP5 -file lec.tcl 
-
-Version    = X-2025.06-SP5
-Build      = X-2025.06-SP5-Dev-10386775
-Build date = Jan  2, 2026
-Run date   = Sat Dec 12 19:51:23 2026 -03

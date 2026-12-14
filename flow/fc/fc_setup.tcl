@@ -14,6 +14,7 @@ file mkdir       "${OUTPUTS_DIR}"
 
 set TECHNOLOGY_FILE "/opt/eda/pdks/synopsys/tech/sky130A_fd_sc_hd.tf"
 set NDM             "/opt/eda/pdks/synopsys/ndm/sky130_fd_sc_hd.ndm"
+set NDM_PHYSICAL    "/opt/eda/pdks/synopsys/ndm/sky130_fd_sc_hd_phys.ndm"
 set RTL_DIR         "${PROJECT_ROOT}/src/rtl"
 set SDC             "${PROJECT_ROOT}/src/const/constraints.sdc"
 set DONT_USE        "${PROJECT_ROOT}/src/const/dont_use.tcl"
@@ -36,7 +37,7 @@ puts "SETTING DONE"
 
 puts "READING DESIGN..."
 puts "creating lib..."
-create_lib -technology ${TECHNOLOGY_FILE} -ref_libs ${NDM} "${DESIGN_NAME}_LIB"
+create_lib -technology ${TECHNOLOGY_FILE} -ref_libs [list ${NDM} ${NDM_PHYSICAL}] "${DESIGN_NAME}_LIB"
 #define_hdl_library "${DESIGN_NAME}_HDL_LIB" -path ${LIBS_DIR}
 
 analyze -format sverilog ${rtl_files}
@@ -50,12 +51,6 @@ source ${DONT_USE}
 # parasitics
 read_parasitic_tech -tlup ${TLUP} -layermap ${TMAP} -name "${DESIGN_NAME}_TLU"
 set_parasitics_parameters -early_spec "${DESIGN_NAME}_TLU" -late_spec "${DESIGN_NAME}_TLU"
-
-# floorplan
-puts "FLOORPLAN (tt 4x4 sky130 die)"
-initialize_floorplan -control_type die -coincident_boundary false -boundary {{0 0} {682640 511360}} -core_offset {2.76 2.72} -site_def unithd -flip_first_row true
-
-read_def ${DEF}
 
 # set constraints
 source $SDC

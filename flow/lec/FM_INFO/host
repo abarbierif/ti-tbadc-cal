@@ -1,8 +1,0 @@
-System name = Linux
-Host name   = VLSI-HV
-Process     = 1339866
-Release     = 5.14.0-687.12.1.el9_8.x86_64
-Version     = #1 SMP PREEMPT_DYNAMIC Sun Jun 7 14:39:27 EDT 2026
-Machine     = x86_64
-Domain name = (none)
-Page size   = 4096 bytes
