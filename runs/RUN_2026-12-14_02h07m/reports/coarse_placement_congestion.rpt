@@ -1,0 +1,408 @@
+
+Running global router for congestion map ...
+
+Warning: User doesn't set tile unit. App options will be not set properly by set_technology. (ZRT-814)
+Warning: User doesn't set tile unit. App options will be not set properly by set_technology. (ZRT-814)
+Start Global Route ... 
+[Init] Elapsed real time: 0:00:00 
+[Init] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[Init] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[Init] Total (MB): Used    0  Alloctr    0  Proc 4786 
+Printing options for 'route.common.*'
+
+Printing options for 'route.global.*'
+
+Begin global routing.
+Warning: Cell contains tie connections which are not connected to real PG. (ZRT-511)
+NEX(Warning): extract.rc_techfile_for_diode_mode_26_thickness not set, will igonre it
+Cell Min-Routing-Layer = met1
+Cell Max-Routing-Layer = met4
+Turn off antenna since no rule is specified
+Information: Option route.detail.force_end_on_preferred_grid will be ignored since none of the layers have preferred grid. (ZRT-703)
+Warning: Ignore pin (cell sky130_fd_sc_hd__xnor2_1, pin VNB) on layer pwell. (ZRT-030)
+Warning: Ignore pin (cell sky130_fd_sc_hd__xnor2_1, pin VPB) on layer nwell. (ZRT-030)
+Warning: Ignore pin (cell sky130_fd_sc_hd__clkinv_1, pin VNB) on layer pwell. (ZRT-030)
+Warning: Ignore pin (cell sky130_fd_sc_hd__clkinv_1, pin VPB) on layer nwell. (ZRT-030)
+Warning: Ignore pin (cell sky130_fd_sc_hd__dfxtp_1, pin VNB) on layer pwell. (ZRT-030)
+Warning: Ignore pin (cell sky130_fd_sc_hd__dfxtp_1, pin VPB) on layer nwell. (ZRT-030)
+Warning: Ignore pin (cell sky130_fd_sc_hd__a31oi_1, pin VNB) on layer pwell. (ZRT-030)
+Warning: Ignore pin (cell sky130_fd_sc_hd__a31oi_1, pin VPB) on layer nwell. (ZRT-030)
+Warning: Ignore pin (cell sky130_fd_sc_hd__a22o_1, pin VNB) on layer pwell. (ZRT-030)
+Warning: Ignore pin (cell sky130_fd_sc_hd__a22o_1, pin VPB) on layer nwell. (ZRT-030)
+Note - message 'ZRT-030' limit (10) exceeded. Remainder will be suppressed.
+Warning: Port VPWR of cell tt_um_ti_tbadc_cal is unplaced.  This may impact routing result. (ZRT-740)
+Warning: Port VGND of cell tt_um_ti_tbadc_cal is unplaced.  This may impact routing result. (ZRT-740)
+Warning: Ignore 2 top cell ports with no pins. (ZRT-027)
+Info: number of net_type_blockage: 0 
+Information: Via ladder engine would be activated for pattern must join connection in certain commands. Please refer to man-page for the command list. (ZRT-619)
+Warning: Port  VPWR at {{375.008,511.118} {376.388,511.598}} is out of boundary. Cannot be routed. (ZRT-720)
+Warning: Port  VPWR at {{362.818,510.914} {364.198,511.394}} is out of boundary. Cannot be routed. (ZRT-720)
+Warning: Port  VPWR at {{345.633,511.118} {347.013,511.598}} is out of boundary. Cannot be routed. (ZRT-720)
+Warning: Port  VPWR at {{325.497,511.118} {326.877,511.598}} is out of boundary. Cannot be routed. (ZRT-720)
+Warning: Port  VGND at {{9.200,511.120} {9.660,511.600}} is out of boundary. Cannot be routed. (ZRT-720)
+Warning: Port  VGND at {{22.080,511.120} {22.540,511.600}} is out of boundary. Cannot be routed. (ZRT-720)
+Warning: Port  VGND at {{34.960,511.120} {35.420,511.600}} is out of boundary. Cannot be routed. (ZRT-720)
+Warning: Port  VGND at {{47.840,511.120} {48.300,511.600}} is out of boundary. Cannot be routed. (ZRT-720)
+Warning: Port  VGND at {{60.720,511.120} {61.180,511.600}} is out of boundary. Cannot be routed. (ZRT-720)
+Warning: Port  VGND at {{73.600,511.120} {74.060,511.600}} is out of boundary. Cannot be routed. (ZRT-720)
+Skipping 57 ectangle_only route guides because they don't cover the design boundary in the layer's  preferred direction.
+Wire on layer (met1) needs more than one tracks
+Via on layer (mcon) needs more than one tracks
+Via on layer (via) needs more than one tracks
+Warning: Layer met1 default pitch 0.340 may be too small to handle up/down via. Note, that minimum requirements are "wire/via-down 0.355" & "wire/via-up 0.370". (ZRT-026)
+Via on layer (via4) needs more than one tracks
+Warning: Layer met4 default pitch 0.920 may be too small to handle up/down via. Note, that minimum requirements are "wire/via-down 0.615" & "wire/via-up 1.040". (ZRT-026)
+Warning: 1111653 tracks on layer li1 will cause high memory consumption. (ZRT-615)
+Warning: 2007765 tracks on layer met1 will cause high memory consumption. (ZRT-615)
+Warning: 1111653 tracks on layer met2 will cause high memory consumption. (ZRT-615)
+Warning: 1003883 tracks on layer met3 will cause high memory consumption. (ZRT-615)
+Warning: 555827 tracks on layer met4 will cause high memory consumption. (ZRT-615)
+Information: When applicable Min-max layer allow_pin_connection mode will allow paths of length 5.75 outside the layer range. (ZRT-707)
+Information: When applicable Min-max layer allow_pin_connection mode will allow paths of length 5.75 outside the layer range on clock nets. (ZRT-718)
+Information: When applicable layer based tapering will taper up to 0.00 in distance from the pin. (ZRT-706)
+Warning: User doesn't set tile unit. App options will be not set properly by set_technology. (ZRT-814)
+Warning: Cell gain_offset_u/u_gain_full/genblk1[3].u_gain_estimation/power_q_reg[10] is placed overlapping with other cells at {{95.059 65.687} {102.419 68.407}}. (ZRT-763)
+Warning: Cell gain_offset_u/u_gain_full/A1624 is placed overlapping with other cells at {{228.359 47.313} {231.119 50.033}}. (ZRT-763)
+Warning: Cell gain_offset_u/u_gain_full/A2754 is placed overlapping with other cells at {{305.520 18.920} {306.900 21.640}}. (ZRT-763)
+Warning: Cell gain_offset_u/u_gain_full/DP_OP_315_14985_62439_J2/U_412 is placed overlapping with other cells at {{337.838 11.125} {345.198 13.845}}. (ZRT-763)
+Warning: Cell gain_offset_u/u_gain_full/genblk1[0].u_gain_estimation/power_q_reg[5] is placed overlapping with other cells at {{405.467 74.930} {413.287 77.650}}. (ZRT-763)
+Warning: Cell gain_offset_u/u_gain_full/DP_OP_316_14985_62439_J2/A9279 is placed overlapping with other cells at {{35.361 92.523} {42.721 95.243}}. (ZRT-763)
+Warning: Cell gain_offset_u/u_gain_full/DP_OP_316_14985_62439_J2/U_740 is placed overlapping with other cells at {{84.489 81.134} {89.089 83.854}}. (ZRT-763)
+Warning: Cell gain_offset_u/u_gain_full/genblk1[2].u_gain_estimation/acumm_q_reg[24] is placed overlapping with other cells at {{158.685 95.328} {166.045 98.048}}. (ZRT-763)
+Warning: Cell gain_offset_u/u_gain_full/genblk1[2].u_gain_estimation/g_estimation_o_reg[7] is placed overlapping with other cells at {{251.159 87.762} {258.979 90.482}}. (ZRT-763)
+Warning: Cell gain_offset_u/u_gain_full/genblk1[2].u_gain_estimation/g_estimation_o_reg[0] is placed overlapping with other cells at {{338.867 81.514} {346.687 84.234}}. (ZRT-763)
+Warning: Cell gain_offset_u/u_gain_full/genblk1[0].u_gain_estimation/power_q_reg[4] is placed overlapping with other cells at {{405.409 79.929} {412.769 82.649}}. (ZRT-763)
+Warning: Cell gain_offset_u/u_gain_full/DP_OP_313_14985_62439_J2/A8233 is placed overlapping with other cells at {{484.900 112.835} {492.260 115.555}}. (ZRT-763)
+Warning: Cell gain_offset_u/u_gain_full/A2263 is placed overlapping with other cells at {{30.322 160.001} {31.702 162.721}}. (ZRT-763)
+Warning: Cell gain_offset_u/u_gain_full/genblk1[3].u_gain_estimation/filter_q_reg[5] is placed overlapping with other cells at {{94.018 164.671} {101.838 167.391}}. (ZRT-763)
+Warning: Cell gain_offset_u/u_gain_full/genblk1[0].u_gain_estimation/g_estimation_o_reg[21] is placed overlapping with other cells at {{161.483 160.008} {169.303 162.728}}. (ZRT-763)
+Warning: Cell gain_offset_u/u_gain_full/genblk1[0].u_gain_correction/g_coeff_q_reg[8] is placed overlapping with other cells at {{250.732 170.221} {258.092 172.941}}. (ZRT-763)
+Warning: Cell gain_offset_u/u_gain_full/genblk1[0].u_gain_estimation/acumm_q_reg[6] is placed overlapping with other cells at {{328.682 173.140} {336.042 175.860}}. (ZRT-763)
+Warning: Cell gain_offset_u/u_gain_full/genblk1[0].u_gain_estimation/filter_q_reg[1] is placed overlapping with other cells at {{414.080 164.568} {421.900 167.288}}. (ZRT-763)
+Warning: Cell gain_offset_u/u_gain_full/DP_OP_313_14985_62439_J2/ctmi_16678 is placed overlapping with other cells at {{485.125 162.427} {488.805 165.147}}. (ZRT-763)
+Warning: Cell gain_offset_u/u_gain_full/ctmi_14314 is placed overlapping with other cells at {{73.788 251.711} {77.008 254.431}}. (ZRT-763)
+Warning: Cell gain_offset_u/u_gain_full/phfnr_buf_5587 is placed overlapping with other cells at {{86.392 252.913} {87.772 255.633}}. (ZRT-763)
+Warning: Cell gain_offset_u/u_gain_full/ctmi_1951 is placed overlapping with other cells at {{164.046 252.049} {168.186 254.769}}. (ZRT-763)
+Warning: Cell gain_offset_u/u_gain_full/genblk1[2].u_gain_estimation/prev_sample_q_reg[15] is placed overlapping with other cells at {{240.369 244.826} {247.729 247.546}}. (ZRT-763)
+Warning: Cell gain_offset_u/u_gain_full/genblk1[1].u_gain_estimation/prev_sample_q_reg[12] is placed overlapping with other cells at {{331.028 249.573} {338.388 252.293}}. (ZRT-763)
+Warning: Cell gain_offset_u/u_gain_full/genblk1[1].u_gain_correction/g_corrected_sample_o_reg[1] is placed overlapping with other cells at {{403.972 255.106} {411.792 257.826}}. (ZRT-763)
+Warning: Cell gain_offset_u/u_gain_full/phfnr_buf_5674 is placed overlapping with other cells at {{73.956 326.647} {75.336 329.367}}. (ZRT-763)
+Warning: Cell gain_offset_u/u_gain_full/DP_OP_312_14471_62439_J2/ctmi_15272 is placed overlapping with other cells at {{84.389 319.820} {87.609 322.540}}. (ZRT-763)
+Warning: Cell frame_buffer_i_inst/genblk1[0].register_inst/dout_reg[2] is placed overlapping with other cells at {{173.674 339.701} {181.494 342.421}}. (ZRT-763)
+Warning: Cell gain_offset_u/u_offset_full/genblk1[3].u_offset_correction/o_coeff_q_reg[10] is placed overlapping with other cells at {{233.164 326.566} {241.904 329.286}}. (ZRT-763)
+Warning: Cell gain_offset_u/u_offset_full/genblk1[2].u_offset_correction/o_coeff_q_reg[11] is placed overlapping with other cells at {{339.181 320.747} {347.001 323.467}}. (ZRT-763)
+Warning: Cell ctmi_14268 is placed overlapping with other cells at {{406.673 330.602} {408.513 333.322}}. (ZRT-763)
+Warning: Cell DP_OP_489_11054_62747_J1/U_33 is placed overlapping with other cells at {{73.875 438.446} {81.235 441.166}}. (ZRT-763)
+Warning: Cell phfnr_buf_5369 is placed overlapping with other cells at {{86.474 413.726} {87.854 416.446}}. (ZRT-763)
+Warning: Cell vdl_buffer_o_inst/genblk1[2].register_inst/dout_reg[3] is placed overlapping with other cells at {{163.750 412.610} {171.110 415.330}}. (ZRT-763)
+Warning: Cell gain_offset_u/u_offset_full/genblk1[0].u_offset_correction/o_corrected_sample_o_reg[9] is placed overlapping with other cells at {{249.889 410.152} {257.709 412.872}}. (ZRT-763)
+Warning: Cell gain_offset_u/u_offset_full/u_reference/reference_o_reg[13] is placed overlapping with other cells at {{336.802 402.292} {345.542 405.012}}. (ZRT-763)
+Warning: Cell phfnr_buf_5249 is placed overlapping with other cells at {{408.102 399.654} {409.482 402.374}}. (ZRT-763)
+Warning: Cell skew_estimator_inst/add_66_I4/U_38 is placed overlapping with other cells at {{73.513 481.036} {78.113 483.756}}. (ZRT-763)
+Warning: Cell skew_estimator_inst/add_66_I3/U_35 is placed overlapping with other cells at {{85.352 482.933} {89.952 485.653}}. (ZRT-763)
+Warning: Cell DP_OP_489_11054_62747_J1/U_13 is placed overlapping with other cells at {{172.160 482.550} {179.520 485.270}}. (ZRT-763)
+Warning: Cell DP_OP_489_11054_62747_J1/U_1 is placed overlapping with other cells at {{253.876 488.276} {258.476 490.996}}. (ZRT-763)
+Warning: Cell gain_offset_u/u_offset_full/genblk1[2].u_offset_estimation/o_estimation_o_reg[21] is placed overlapping with other cells at {{337.072 479.243} {344.892 481.963}}. (ZRT-763)
+Warning: Cell gain_offset_u/u_offset_full/genblk1[0].u_offset_estimation/acumm_q_reg[21] is placed overlapping with other cells at {{406.902 484.873} {414.722 487.593}}. (ZRT-763)
+Current Stage stats:
+[End of Read DB] Elapsed real time: 0:00:01 
+[End of Read DB] Elapsed cpu  time: sys=0:00:00 usr=0:00:01 total=0:00:01
+[End of Read DB] Stage (MB): Used    0  Alloctr    0  Proc  290 
+[End of Read DB] Total (MB): Used    0  Alloctr    0  Proc 5077 
+Constructing data structure ...
+Global cell size is re-adjusted to 11.2000 times of standard cell row height due to large floorplan size.
+Design statistics:
+Design Bounding Box (0.00um,0.00um,682.64um,511.36um)
+Number of routing layers = 6
+layer li1, dir Hor, min width = 0.17um, min space = 0.17um pitch = 0.46um
+layer met1, dir Ver, min width = 0.14um, min space = 0.14um pitch = 0.34um
+layer met2, dir Hor, min width = 0.14um, min space = 0.14um pitch = 0.46um
+layer met3, dir Ver, min width = 0.3um, min space = 0.3um pitch = 0.68um
+layer met4, dir Hor, min width = 0.3um, min space = 0.3um pitch = 0.92um
+layer met5, dir Ver, min width = 0.8um, min space = 1.6um pitch = 3.4um
+Current Stage stats:
+[End of Build Tech Data] Elapsed real time: 0:00:00 
+[End of Build Tech Data] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of Build Tech Data] Stage (MB): Used    0  Alloctr    0  Proc   47 
+[End of Build Tech Data] Total (MB): Used    0  Alloctr    0  Proc 5124 
+Net statistics:
+Total number of nets     = 9793
+Number of nets to route  = 9785
+9785 open nets
+ of which 9785 are without routing or PSV shapes
+8 nets are fully connected,
+ of which 8 are detail routed and 0 are global routed.
+Current Stage stats:
+[End of Build All Nets] Elapsed real time: 0:00:00 
+[End of Build All Nets] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of Build All Nets] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[End of Build All Nets] Total (MB): Used    0  Alloctr    0  Proc 5124 
+Net length statistics: 
+Net Count(Ignore Fully Rted) 9785, Total Half Perimeter Wire Length (HPWL) 241003 microns
+HPWL   0 ~   50 microns: Net Count     8924	Total HPWL       149016 microns
+HPWL  50 ~  100 microns: Net Count      535	Total HPWL        36841 microns
+HPWL 100 ~  200 microns: Net Count      260	Total HPWL        35724 microns
+HPWL 200 ~  300 microns: Net Count       47	Total HPWL        10902 microns
+HPWL 300 ~  400 microns: Net Count        9	Total HPWL         3137 microns
+HPWL 400 ~  500 microns: Net Count        5	Total HPWL         2196 microns
+HPWL 500 ~  600 microns: Net Count        3	Total HPWL         1681 microns
+HPWL 600 ~  700 microns: Net Count        0	Total HPWL            0 microns
+HPWL 700 ~  800 microns: Net Count        2	Total HPWL         1506 microns
+HPWL 800 ~  900 microns: Net Count        0	Total HPWL            0 microns
+HPWL 900 ~ 1000 microns: Net Count        0	Total HPWL            0 microns
+HPWL     > 1000 microns: Net Count        0	Total HPWL            0 microns
+Number of partitions: 1 (1 x 1)
+Size of partitions: 22 gCells x 17 gCells
+Average gCell capacity  1.72	 on layer (1)	 li1
+Average gCell capacity  0.32	 on layer (2)	 met1
+Average gCell capacity  49.67	 on layer (3)	 met2
+Average gCell capacity  39.64	 on layer (4)	 met3
+Average gCell capacity  4.48	 on layer (5)	 met4
+Average gCell capacity  9.09	 on layer (6)	 met5
+Average number of tracks per gCell 65391.35	 on layer (1)	 li1
+Average number of tracks per gCell 91262.05	 on layer (2)	 met1
+Average number of tracks per gCell 65391.35	 on layer (3)	 met2
+Average number of tracks per gCell 45631.05	 on layer (4)	 met3
+Average number of tracks per gCell 32695.71	 on layer (5)	 met4
+Average number of tracks per gCell 9126.23	 on layer (6)	 met5
+Number of gCells = 2244
+Current Stage stats:
+[End of Build Congestion Map] Elapsed real time: 0:00:00 
+[End of Build Congestion Map] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of Build Congestion Map] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[End of Build Congestion Map] Total (MB): Used    0  Alloctr    0  Proc 5124 
+Current Stage stats:
+[End of Add Nets Demand] Elapsed real time: 0:00:00 
+[End of Add Nets Demand] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of Add Nets Demand] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[End of Add Nets Demand] Total (MB): Used    0  Alloctr    0  Proc 5124 
+Number of user frozen nets = 0
+Total stats:
+[End of Build Data] Elapsed real time: 0:00:00 
+[End of Build Data] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of Build Data] Stage (MB): Used    0  Alloctr    0  Proc   47 
+[End of Build Data] Total (MB): Used    0  Alloctr    0  Proc 5124 
+Number of partitions: 1 (1 x 1)
+Size of partitions: 22 gCells x 17 gCells
+Current Stage stats:
+[End of Blocked Pin Detection] Elapsed real time: 0:00:00 
+[End of Blocked Pin Detection] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of Blocked Pin Detection] Stage (MB): Used    0  Alloctr    0  Proc  160 
+[End of Blocked Pin Detection] Total (MB): Used    0  Alloctr    0  Proc 5284 
+Information: Using 1 threads for routing. (ZRT-444)
+Information: Multiple gcell levels ON
+Information: Buffer distance is estimated to be ~4656.0000um (152 gCells)
+
+Start GR phase 0
+Number of partitions: 1 (1 x 1)
+Size of partitions: 22 gCells x 17 gCells
+[rtAllBotParts] Elapsed real time: 0:00:00 
+[rtAllBotParts] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[rtTop] Elapsed real time: 0:00:00 
+[rtTop] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+Current Stage stats:
+[End of Initial Routing] Elapsed real time: 0:00:00 
+[End of Initial Routing] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of Initial Routing] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[End of Initial Routing] Total (MB): Used    0  Alloctr    0  Proc 5284 
+Initial. Routing result:
+Initial. Both Dirs: Dmd-Cap  =  2999 Max = 46 GRCs =   165 (22.06%)
+Initial. H routing: Dmd-Cap  =  2966 Max = 46 (GRCs =  1) GRCs =   157 (41.98%)
+Initial. V routing: Dmd-Cap  =    32 Max =  9 (GRCs =  1) GRCs =     8 (2.14%)
+Initial. Both Dirs: Overflow =  3524 Max = 46 GRCs =   232 (31.02%)
+Initial. H routing: Overflow =  3237 Max = 46 (GRCs =  1) GRCs =   178 (47.59%)
+Initial. V routing: Overflow =   287 Max = 18 (GRCs =  2) GRCs =    54 (14.44%)
+Initial. li1        Overflow =     0 Max =  0 (GRCs =  0) GRCs =     0 (0.00%)
+Initial. met1       Overflow =    24 Max = 18 (GRCs =  1) GRCs =     3 (0.80%)
+Initial. met2       Overflow =  3226 Max = 46 (GRCs =  1) GRCs =   174 (46.52%)
+Initial. met3       Overflow =   263 Max = 18 (GRCs =  1) GRCs =    51 (13.64%)
+Initial. met4       Overflow =    11 Max =  6 (GRCs =  1) GRCs =     4 (1.07%)
+Initial. met5       Overflow =     0 Max =  0 (GRCs =  0) GRCs =     0 (0.00%)
+
+Initial. Total Wire Length = 154790.09
+Initial. Layer li1 wire length = 0.00
+Initial. Layer met1 wire length = 171.76
+Initial. Layer met2 wire length = 84175.95
+Initial. Layer met3 wire length = 69669.37
+Initial. Layer met4 wire length = 773.00
+Initial. Layer met5 wire length = 0.00
+Initial. Total Number of Contacts = 25025
+Initial. Via L1M1_PR count = 10140
+Initial. Via M1M2_PR count = 9440
+Initial. Via M2M3_PR count = 5414
+Initial. Via M3M4_PR count = 31
+Initial. Via M4M5_PR count = 0
+Initial. completed.
+
+Start GR phase 1
+Mon Dec 14 02:09:50 2026
+Number of partitions: 1 (1 x 1)
+Size of partitions: 22 gCells x 17 gCells
+[rtAllParts] Elapsed real time: 0:00:00 
+[rtAllParts] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+Current Stage stats:
+[End of Phase1 Routing] Elapsed real time: 0:00:00 
+[End of Phase1 Routing] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of Phase1 Routing] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[End of Phase1 Routing] Total (MB): Used    0  Alloctr    0  Proc 5284 
+phase1. Routing result:
+phase1. Both Dirs: Dmd-Cap  =  2929 Max = 48 GRCs =   169 (22.59%)
+phase1. H routing: Dmd-Cap  =  2921 Max = 48 (GRCs =  1) GRCs =   166 (44.39%)
+phase1. V routing: Dmd-Cap  =     8 Max =  7 (GRCs =  1) GRCs =     3 (0.80%)
+phase1. Both Dirs: Overflow =  3484 Max = 48 GRCs =   273 (36.50%)
+phase1. H routing: Overflow =  3174 Max = 48 (GRCs =  1) GRCs =   189 (50.53%)
+phase1. V routing: Overflow =   309 Max = 18 (GRCs =  1) GRCs =    84 (22.46%)
+phase1. li1        Overflow =     0 Max =  0 (GRCs =  0) GRCs =     0 (0.00%)
+phase1. met1       Overflow =    24 Max = 18 (GRCs =  1) GRCs =     3 (0.80%)
+phase1. met2       Overflow =  3164 Max = 48 (GRCs =  1) GRCs =   185 (49.47%)
+phase1. met3       Overflow =   285 Max = 11 (GRCs =  1) GRCs =    81 (21.66%)
+phase1. met4       Overflow =    10 Max =  4 (GRCs =  1) GRCs =     4 (1.07%)
+phase1. met5       Overflow =     0 Max =  0 (GRCs =  0) GRCs =     0 (0.00%)
+
+phase1. Total Wire Length = 167180.67
+phase1. Layer li1 wire length = 0.00
+phase1. Layer met1 wire length = 196.34
+phase1. Layer met2 wire length = 82172.98
+phase1. Layer met3 wire length = 84077.33
+phase1. Layer met4 wire length = 734.03
+phase1. Layer met5 wire length = 0.00
+phase1. Total Number of Contacts = 25313
+phase1. Via L1M1_PR count = 10135
+phase1. Via M1M2_PR count = 9435
+phase1. Via M2M3_PR count = 5709
+phase1. Via M3M4_PR count = 34
+phase1. Via M4M5_PR count = 0
+phase1. completed.
+
+Start GR phase 2
+Mon Dec 14 02:09:51 2026
+Number of partitions: 1 (1 x 1)
+Size of partitions: 22 gCells x 17 gCells
+[rtAllParts] Elapsed real time: 0:00:00 
+[rtAllParts] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[updNetsDmd] Elapsed real time: 0:00:00 
+[updNetsDmd] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+Current Stage stats:
+[End of Phase2 Routing] Elapsed real time: 0:00:00 
+[End of Phase2 Routing] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of Phase2 Routing] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[End of Phase2 Routing] Total (MB): Used    0  Alloctr    0  Proc 5284 
+phase2. Routing result:
+phase2. Both Dirs: Dmd-Cap  =   812 Max = 24 GRCs =    94 (12.57%)
+phase2. H routing: Dmd-Cap  =   812 Max = 24 (GRCs =  2) GRCs =    93 (24.87%)
+phase2. V routing: Dmd-Cap  =     0 Max =  1 (GRCs =  1) GRCs =     1 (0.27%)
+phase2. Both Dirs: Overflow =   900 Max = 24 GRCs =   116 (15.51%)
+phase2. H routing: Overflow =   866 Max = 24 (GRCs =  2) GRCs =   103 (27.54%)
+phase2. V routing: Overflow =    33 Max = 12 (GRCs =  1) GRCs =    13 (3.48%)
+phase2. li1        Overflow =     0 Max =  0 (GRCs =  0) GRCs =     0 (0.00%)
+phase2. met1       Overflow =    13 Max = 12 (GRCs =  1) GRCs =     3 (0.80%)
+phase2. met2       Overflow =   856 Max = 24 (GRCs =  2) GRCs =    99 (26.47%)
+phase2. met3       Overflow =    20 Max =  3 (GRCs =  3) GRCs =    10 (2.67%)
+phase2. met4       Overflow =    10 Max =  4 (GRCs =  1) GRCs =     4 (1.07%)
+phase2. met5       Overflow =     0 Max =  0 (GRCs =  0) GRCs =     0 (0.00%)
+
+phase2. Total Wire Length = 187716.84
+phase2. Layer li1 wire length = 0.00
+phase2. Layer met1 wire length = 208.39
+phase2. Layer met2 wire length = 86680.51
+phase2. Layer met3 wire length = 100063.44
+phase2. Layer met4 wire length = 764.50
+phase2. Layer met5 wire length = 0.00
+phase2. Total Number of Contacts = 25456
+phase2. Via L1M1_PR count = 10130
+phase2. Via M1M2_PR count = 9428
+phase2. Via M2M3_PR count = 5865
+phase2. Via M3M4_PR count = 33
+phase2. Via M4M5_PR count = 0
+phase2. completed.
+
+Start GR phase 3
+Mon Dec 14 02:09:52 2026
+Number of partitions: 1 (1 x 1)
+Size of partitions: 22 gCells x 17 gCells
+[rtAllParts] Elapsed real time: 0:00:00 
+[rtAllParts] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[updNetsDmd] Elapsed real time: 0:00:00 
+[updNetsDmd] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+Current Stage stats:
+[End of Phase3 Routing] Elapsed real time: 0:00:00 
+[End of Phase3 Routing] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of Phase3 Routing] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[End of Phase3 Routing] Total (MB): Used    0  Alloctr    0  Proc 5284 
+phase3. Routing result:
+phase3. Both Dirs: Dmd-Cap  =   785 Max = 24 GRCs =   109 (14.57%)
+phase3. H routing: Dmd-Cap  =   785 Max = 24 (GRCs =  2) GRCs =   109 (29.14%)
+phase3. V routing: Dmd-Cap  =     0 Max =  0 (GRCs =  0) GRCs =     0 (0.00%)
+phase3. Both Dirs: Overflow =   900 Max = 24 GRCs =   146 (19.52%)
+phase3. H routing: Overflow =   833 Max = 24 (GRCs =  2) GRCs =   119 (31.82%)
+phase3. V routing: Overflow =    67 Max = 12 (GRCs =  1) GRCs =    27 (7.22%)
+phase3. li1        Overflow =     0 Max =  0 (GRCs =  0) GRCs =     0 (0.00%)
+phase3. met1       Overflow =    13 Max = 12 (GRCs =  1) GRCs =     3 (0.80%)
+phase3. met2       Overflow =   828 Max = 24 (GRCs =  2) GRCs =   116 (31.02%)
+phase3. met3       Overflow =    54 Max =  4 (GRCs =  4) GRCs =    24 (6.42%)
+phase3. met4       Overflow =     5 Max =  2 (GRCs =  2) GRCs =     3 (0.80%)
+phase3. met5       Overflow =     0 Max =  0 (GRCs =  0) GRCs =     0 (0.00%)
+
+phase3. Total Wire Length = 193071.28
+phase3. Layer li1 wire length = 0.00
+phase3. Layer met1 wire length = 170.63
+phase3. Layer met2 wire length = 84344.37
+phase3. Layer met3 wire length = 107983.18
+phase3. Layer met4 wire length = 573.11
+phase3. Layer met5 wire length = 0.00
+phase3. Total Number of Contacts = 25577
+phase3. Via L1M1_PR count = 10130
+phase3. Via M1M2_PR count = 9428
+phase3. Via M2M3_PR count = 5986
+phase3. Via M3M4_PR count = 33
+phase3. Via M4M5_PR count = 0
+phase3. completed.
+[End of Whole Chip Routing] Elapsed real time: 0:00:04 
+[End of Whole Chip Routing] Elapsed cpu  time: sys=0:00:00 usr=0:00:04 total=0:00:04
+[End of Whole Chip Routing] Stage (MB): Used    0  Alloctr    0  Proc  207 
+[End of Whole Chip Routing] Total (MB): Used    0  Alloctr    0  Proc 5284 
+
+Congestion utilization per direction:
+Average vertical track utilization   = 41.20 %
+Peak    vertical track utilization   = 96.30 %
+Average horizontal track utilization = 53.30 %
+Peak    horizontal track utilization = 152.17 %
+
+[End of Global Routing] Elapsed real time: 0:00:04 
+[End of Global Routing] Elapsed cpu  time: sys=0:00:00 usr=0:00:04 total=0:00:04
+[End of Global Routing] Stage (MB): Used    0  Alloctr    0  Proc  207 
+[End of Global Routing] Total (MB): Used    0  Alloctr    0  Proc 5284 
+Writing out congestion map...
+Updating congestion ...
+Updating congestion ...
+[DBOUT] Elapsed real time: 0:00:00 
+[DBOUT] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[DBOUT] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[DBOUT] Total (MB): Used    0  Alloctr    0  Proc 5284 
+[End of dbOut] Elapsed real time: 0:00:00 
+[End of dbOut] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of dbOut] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[End of dbOut] Total (MB): Used    0  Alloctr    0  Proc 5284 
+Information: Maximum hot spot size per layer
+	met3	12
+	met4	3
+	met5	0
+Maximum hot spot size is 12 
+CONG_HS metric is 1.269 
+
+
+****************************************
+Report : congestion
+Design : tt_um_ti_tbadc_cal
+Version: X-2025.06-SP2
+Date   : Mon Dec 14 02:09:53 2026
+****************************************
+
+Layer     |    overflow     |              # GRCs has
+Name      |  total  |  max  | overflow (%)      | max overflow
+---------------------------------------------------------------
+Both Dirs |     941 |    24 |     146  (19.52%) |       2
+H routing |     872 |    24 |     119  (31.82%) |       2
+V routing |      69 |    12 |      27  ( 7.22%) |       1
+
+1

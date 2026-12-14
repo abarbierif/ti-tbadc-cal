@@ -1,0 +1,80 @@
+****************************************
+Report : power
+        -significant_digits 2
+Design : tt_um_ti_tbadc_cal
+Version: X-2025.06-SP2
+Date   : Mon Dec 14 02:09:17 2026
+****************************************
+Information: Activity propagation will be performed for scenario default.
+Information: Doing activity propagation for mode 'default' and corner 'default' with effort level 'medium'. (POW-024)
+Information: Timer-derived activity data is cached on scenario default (POW-052)
+Infomation: Fast mode activity propagation power.rtl_activity_annotation setup is ignored. Always use accurate mode.
+Information: Running switching activity propagation in scalar mode!
+
+ **** Information : No. of simulation cycles = 7 ****
+Mode: default
+Corner: default
+Scenario: default
+Voltage: 1.80
+Temperature: 25.00
+
+Voltage Unit         : 1V
+Capacitance Unit     : 1pF
+Time Unit            : 1ns
+Temperature Unit     : 1C
+Dynamic Power Unit   : 1nW
+Leakage Power Unit   : 1nW
+
+Switched supply net power scaling:
+scaling for leakage power
+
+Supply nets:
+VPWR (power) probability 1.00 (default)
+VGND (ground) probability 1.00 (default)
+Warning: Power table extrapolation (extrapolation mode) for port CLK on cell frame_buffer_i_inst/genblk1[0].register_inst/dout_reg[6] for parameter Tinp. Lowest table value = 0.010000, highest table value = 1.500000, value = 0.000000 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port Q on cell frame_buffer_i_inst/genblk1[0].register_inst/dout_reg[6] for parameter Tinp. Lowest table value = 0.010000, highest table value = 1.500000, value = 0.000000 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port CLK on cell gain_offset_u/u_offset_full/genblk1[1].u_offset_correction/o_corrected_sample_o_reg[8] for parameter Tinp. Lowest table value = 0.010000, highest table value = 1.500000, value = 0.000000 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port Q on cell gain_offset_u/u_offset_full/genblk1[1].u_offset_correction/o_corrected_sample_o_reg[8] for parameter Tinp. Lowest table value = 0.010000, highest table value = 1.500000, value = 0.000000 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port Q_N on cell gain_offset_u/u_offset_full/genblk1[1].u_offset_correction/o_corrected_sample_o_reg[8] for parameter Tinp. Lowest table value = 0.010000, highest table value = 1.500000, value = 0.000000 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port CLK on cell frame_buffer_i_inst/genblk1[1].register_inst/dout_reg[7] for parameter Tinp. Lowest table value = 0.010000, highest table value = 1.500000, value = 0.000000 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port Q on cell frame_buffer_i_inst/genblk1[1].register_inst/dout_reg[7] for parameter Tinp. Lowest table value = 0.010000, highest table value = 1.500000, value = 0.000000 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port CLK on cell frame_buffer_o_inst/genblk1[2].register_inst/dout_reg[7] for parameter Tinp. Lowest table value = 0.010000, highest table value = 1.500000, value = 0.000000 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port Q on cell frame_buffer_o_inst/genblk1[2].register_inst/dout_reg[7] for parameter Tinp. Lowest table value = 0.010000, highest table value = 1.500000, value = 0.000000 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port CLK on cell frame_buffer_o_inst/onehot_shiftreg_inst/dout_reg[3] for parameter Tinp. Lowest table value = 0.010000, highest table value = 1.500000, value = 0.000000 (POW-046)
+Note - message 'POW-046' limit (10) exceeded. Remainder will be suppressed.
+Warning: Fall toggles on pin gain_offset_u/u_offset_full/genblk1[1].u_offset_correction/o_coeff_q_reg[4]/Q_N are impossible given input states; converted to rise toggles. (POW-069)
+Warning: Fall toggles on pin gain_offset_u/u_offset_full/genblk1[1].u_offset_correction/o_coeff_q_reg[6]/Q_N are impossible given input states; converted to rise toggles. (POW-069)
+Warning: Fall toggles on pin gain_offset_u/u_offset_full/genblk1[1].u_offset_correction/o_coeff_q_reg[8]/Q_N are impossible given input states; converted to rise toggles. (POW-069)
+Warning: Fall toggles on pin gain_offset_u/u_offset_full/genblk1[1].u_offset_correction/o_coeff_q_reg[10]/Q_N are impossible given input states; converted to rise toggles. (POW-069)
+Warning: Fall toggles on pin gain_offset_u/u_offset_full/genblk1[1].u_offset_correction/o_coeff_q_reg[12]/Q_N are impossible given input states; converted to rise toggles. (POW-069)
+Warning: Fall toggles on pin gain_offset_u/u_offset_full/genblk1[2].u_offset_correction/o_coeff_q_reg[4]/Q_N are impossible given input states; converted to rise toggles. (POW-069)
+Warning: Fall toggles on pin gain_offset_u/u_offset_full/genblk1[2].u_offset_correction/o_coeff_q_reg[6]/Q_N are impossible given input states; converted to rise toggles. (POW-069)
+Warning: Fall toggles on pin gain_offset_u/u_offset_full/genblk1[2].u_offset_correction/o_coeff_q_reg[8]/Q_N are impossible given input states; converted to rise toggles. (POW-069)
+Warning: Fall toggles on pin gain_offset_u/u_offset_full/genblk1[2].u_offset_correction/o_coeff_q_reg[10]/Q_N are impossible given input states; converted to rise toggles. (POW-069)
+Warning: Fall toggles on pin gain_offset_u/u_offset_full/genblk1[2].u_offset_correction/o_coeff_q_reg[12]/Q_N are impossible given input states; converted to rise toggles. (POW-069)
+Note - message 'POW-069' limit (10) exceeded. Remainder will be suppressed.
+
+  Cell Internal Power    = 1.57e+06 nW ( 96.7%)
+  Net Switching Power    = 5.40e+04 nW (  3.3%)
+Total Dynamic Power      = 1.62e+06 nW (100.0%)
+
+Cell Leakage Power       = 4.17e+01 nW
+
+
+  Attributes
+  ----------
+      u  -  User defined power group
+      i  -  Includes clock pin internal power
+
+Power Group         Internal Power        Switching Power          Leakage Power            Total Power    (   %  )    Attrs
+-----------------------------------------------------------------------------------------------------------------------------
+io_pad                    0.00e+00               0.00e+00               0.00e+00               0.00e+00    (  0.0%)         
+memory                    0.00e+00               0.00e+00               0.00e+00               0.00e+00    (  0.0%)         
+black_box                 0.00e+00               0.00e+00               0.00e+00               0.00e+00    (  0.0%)         
+clock_network             1.55e+06               0.00e+00               0.00e+00               1.55e+06    ( 95.9%)        i
+register                  2.38e+03               3.55e+03               1.32e+01               5.94e+03    (  0.4%)         
+sequential                0.00e+00               0.00e+00               0.00e+00               0.00e+00    (  0.0%)         
+combinational             1.03e+04               5.04e+04               2.85e+01               6.07e+04    (  3.7%)         
+-----------------------------------------------------------------------------------------------------------------------------
+Total                     1.57e+06 nW            5.40e+04 nW            4.17e+01 nW            1.62e+06 nW
+1

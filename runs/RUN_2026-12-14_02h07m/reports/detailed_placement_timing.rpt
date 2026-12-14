@@ -1,0 +1,142 @@
+****************************************
+Report : timing
+        -path_type full
+        -delay_type max
+        -max_paths 1
+        -report_by design
+Design : tt_um_ti_tbadc_cal
+Version: X-2025.06-SP2
+Date   : Mon Dec 14 02:12:52 2026
+****************************************
+
+  Startpoint: gain_offset_u/u_offset_full/genblk1[1].u_offset_correction/o_corrected_sample_o_reg[7] (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: skew_estimator_inst/vdl_code_o_reg[2][6] (rising edge-triggered flip-flop clocked by clk)
+  Mode: default
+  Corner: default
+  Scenario: default
+  Path Group: clk
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  gain_offset_u/u_offset_full/genblk1[1].u_offset_correction/o_corrected_sample_o_reg[7]/CLK (sky130_fd_sc_hd__dfxbp_1)
+                                                   0.00      0.00 r
+  gain_offset_u/u_offset_full/genblk1[1].u_offset_correction/o_corrected_sample_o_reg[7]/Q (sky130_fd_sc_hd__dfxbp_1)
+                                                   0.45      0.45 r
+  ctmi_14634/Y (sky130_fd_sc_hd__nand3_1)          0.19      0.64 f
+  ctmi_14633/Y (sky130_fd_sc_hd__nor2_1)           0.25      0.89 r
+  ctmi_14632/Y (sky130_fd_sc_hd__nand2_1)          0.14      1.03 f
+  ctmi_14631/Y (sky130_fd_sc_hd__nor2_1)           0.23      1.26 r
+  ctmi_14630/Y (sky130_fd_sc_hd__nand2_1)          0.14      1.40 f
+  ctmi_14638/Y (sky130_fd_sc_hd__nor2_1)           0.18      1.58 r
+  ctmi_14637/Y (sky130_fd_sc_hd__nand2_1)          0.12      1.70 f
+  ctmi_14636/Y (sky130_fd_sc_hd__nand2_1)          0.11      1.81 r
+  A1818/X (sky130_fd_sc_hd__a21o_1)                0.21      2.03 r
+  ctmi_14654/Y (sky130_fd_sc_hd__o21ai_1)          0.26      2.29 f
+  phfnr_buf_5312/Y (sky130_fd_sc_hd__clkinv_1)     0.12      2.41 r
+  skew_estimator_inst/sub_52_C58/ctmi_15992/Y (sky130_fd_sc_hd__nand2_1)
+                                                   0.09      2.50 f
+  skew_estimator_inst/sub_52_C58/U_14/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.41      2.91 f
+  skew_estimator_inst/sub_52_C58/U_17/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.42      3.33 f
+  skew_estimator_inst/sub_52_C58/U_19/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.41      3.74 f
+  skew_estimator_inst/sub_52_C58/U_22/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.41      4.15 f
+  skew_estimator_inst/sub_52_C58/U_24/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.42      4.57 f
+  skew_estimator_inst/sub_52_C58/U_27/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.41      4.98 f
+  skew_estimator_inst/sub_52_C58/U_29/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.55      5.53 f
+  phfnr_buf_5334/Y (sky130_fd_sc_hd__clkinv_1)     0.11      5.64 r
+  ctmi_14091/Y (sky130_fd_sc_hd__a31oi_1)          0.12      5.76 f
+  skew_estimator_inst/add_66/U_3/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.45      6.21 f
+  skew_estimator_inst/add_66/U_5/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.41      6.62 f
+  skew_estimator_inst/add_66/U_8/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.42      7.04 f
+  skew_estimator_inst/add_66/U_10/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.41      7.45 f
+  skew_estimator_inst/add_66/U_13/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.42      7.87 f
+  skew_estimator_inst/add_66/U_15/SUM (sky130_fd_sc_hd__fa_1)
+                                                   0.60      8.47 f
+  DP_OP_489_11054_62747_J1/U_11/SUM (sky130_fd_sc_hd__fa_1)
+                                                   0.62      9.09 r
+  DP_OP_489_11054_62747_J1/U_12/SUM (sky130_fd_sc_hd__fa_1)
+                                                   0.46      9.55 f
+  DP_OP_489_11054_62747_J1/U_52/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.46     10.00 f
+  DP_OP_489_11054_62747_J1/U_55/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.41     10.41 f
+  DP_OP_489_11054_62747_J1/U_57/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.41     10.82 f
+  DP_OP_489_11054_62747_J1/U_60/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.42     11.25 f
+  DP_OP_489_11054_62747_J1/U_62/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.42     11.67 f
+  DP_OP_489_11054_62747_J1/U_65/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.41     12.08 f
+  DP_OP_489_11054_62747_J1/U_67/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.43     12.50 f
+  DP_OP_489_11054_62747_J1/U_70/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.41     12.92 f
+  DP_OP_489_11054_62747_J1/U_72/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.42     13.34 f
+  DP_OP_489_11054_62747_J1/U_75/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.43     13.76 f
+  DP_OP_489_11054_62747_J1/U_77/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.43     14.19 f
+  DP_OP_489_11054_62747_J1/U_80/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.43     14.62 f
+  DP_OP_489_11054_62747_J1/U_82/SUM (sky130_fd_sc_hd__fa_1)
+                                                   0.62     15.24 f
+  A1805/X (sky130_fd_sc_hd__maj3_1)                0.43     15.67 f
+  DP_OP_489_11054_62747_J1/U_235/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.40     16.07 f
+  ctmi_2120/Y (sky130_fd_sc_hd__a2bb2oi_1)         0.23     16.30 r
+  ctmi_2119/Y (sky130_fd_sc_hd__a2bb2oi_1)         0.27     16.57 r
+  ctmi_2118/Y (sky130_fd_sc_hd__a2bb2oi_1)         0.25     16.82 f
+  ctmi_5712/Y (sky130_fd_sc_hd__nor3_1)            0.64     17.46 r
+  DP_OP_489_11054_62747_J1/ctmi_15722/Y (sky130_fd_sc_hd__nand4_1)
+                                                   0.22     17.68 f
+  DP_OP_489_11054_62747_J1/ctmi_15721/Y (sky130_fd_sc_hd__nor4_1)
+                                                   0.95     18.64 r
+  ctmi_14864/Y (sky130_fd_sc_hd__nor2_1)           0.25     18.89 f
+  ctmi_14871/Y (sky130_fd_sc_hd__o221ai_1)         0.20     19.09 r
+  ctmi_14874/Y (sky130_fd_sc_hd__a21oi_1)          0.14     19.22 f
+  ctmi_14888/Y (sky130_fd_sc_hd__o21ai_1)          0.13     19.36 r
+  ctmi_14887/Y (sky130_fd_sc_hd__o221ai_1)         0.19     19.55 f
+  ctmi_14885/X (sky130_fd_sc_hd__o31a_1)           0.16     19.71 f
+  ctmi_14884/Y (sky130_fd_sc_hd__o21ai_1)          0.18     19.89 r
+  ctmi_14894/Y (sky130_fd_sc_hd__a31oi_1)          0.08     19.97 f
+  ctmi_14893/Y (sky130_fd_sc_hd__o21ai_1)          0.14     20.11 r
+  ctmi_14896/Y (sky130_fd_sc_hd__a21oi_1)          0.09     20.20 f
+  ctmi_15700/Y (sky130_fd_sc_hd__a21boi_1)         0.17     20.37 f
+  ctmi_15701/Y (sky130_fd_sc_hd__nand3_1)          0.11     20.48 r
+  ctmi_15698/Y (sky130_fd_sc_hd__o21ai_1)          0.09     20.57 f
+  skew_estimator_inst/vdl_code_o_reg[2][6]/D (sky130_fd_sc_hd__dfxbp_1)
+                                                   0.00     20.57 f
+  data arrival time                                         20.57
+
+  clock clk (rise edge)                           40.00     40.00
+  clock network delay (ideal)                      0.00     40.00
+  skew_estimator_inst/vdl_code_o_reg[2][6]/CLK (sky130_fd_sc_hd__dfxbp_1)
+                                                   0.00     40.00 r
+  clock uncertainty                               -0.25     39.75
+  library setup time                              -0.13     39.62
+  data required time                                        39.62
+  ------------------------------------------------------------------------
+  data required time                                        39.62
+  data arrival time                                        -20.57
+  ------------------------------------------------------------------------
+  slack (MET)                                               19.05
+
+
+1
