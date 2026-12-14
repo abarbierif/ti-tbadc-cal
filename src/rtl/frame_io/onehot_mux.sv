@@ -2,7 +2,7 @@ module onehot_mux #(
   parameter WIDTH = 8,
   parameter NUM_INPUTS = 8
 )(
-  input  logic [WIDTH-1:0] din [NUM_INPUTS-1:0],
+  input  logic [WIDTH-1:0] din [0:NUM_INPUTS-1],
   input  logic [NUM_INPUTS-1:0] sel,
   output logic  [WIDTH-1:0] dout
 );

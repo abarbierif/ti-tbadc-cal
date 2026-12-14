@@ -8,13 +8,13 @@ module frame_buffer_i #(
   input  logic ivalid,
   input  logic iready,
   input  logic [WIDTH-1:0] din,
-  output logic [WIDTH-1:0] dout [NUM_INPUTS-1:0],
+  output logic [WIDTH-1:0] dout [0:NUM_INPUTS-1],
   output logic ovalid,
   output logic oready
 );
  
   logic [NUM_INPUTS-1:0] addr_sel;
-  logic [WIDTH-1:0] demux_dout [NUM_INPUTS-1:0]; 
+  logic [WIDTH-1:0] demux_dout [0:NUM_INPUTS-1]; 
   logic shift, clear;
 
   onehot_shiftreg #(.WIDTH(NUM_INPUTS)) onehot_shiftreg_inst(
@@ -35,7 +35,7 @@ module frame_buffer_i #(
     register #(.WIDTH(WIDTH)) register_inst(
       .clk(clk),
       .rst(rst || clear),
-      .en(addr_sel[i] && ~ovalid),
+      .en(addr_sel[i] && write && ivalid && oready),
       .din(demux_dout[i]),
       .dout(dout[i])
     );
@@ -45,7 +45,7 @@ module frame_buffer_i #(
     .clk(clk),
     .rst(rst),
     .write(write),
-    .frame_ready(addr_sel[NUM_INPUTS-1] && ivalid),
+    .frame_ready(addr_sel[NUM_INPUTS-1] && write && ivalid),
     .shift(shift),
     .iready(iready),
     .ivalid(ivalid),

@@ -7,14 +7,14 @@ module frame_buffer_o #(
   input  logic read,
   input  logic ivalid,
   input  logic iready,
-  input  logic [WIDTH-1:0] din [NUM_INPUTS-1:0],
+  input  logic [WIDTH-1:0] din [0:NUM_INPUTS-1],
   output logic [WIDTH-1:0] dout,
   output logic ovalid,
   output logic oready
 );
  
   logic [NUM_INPUTS-1:0] addr_sel;
-  logic [WIDTH-1:0] mux_din [NUM_INPUTS-1:0]; 
+  logic [WIDTH-1:0] mux_din [0:NUM_INPUTS-1]; 
   logic shift, clear;
   
   genvar i;
@@ -22,7 +22,7 @@ module frame_buffer_o #(
     register #(.WIDTH(WIDTH)) register_inst(
       .clk(clk),
       .rst(rst || clear),
-      .en(ivalid),
+      .en(ivalid && oready),
       .din(din[i]),
       .dout(mux_din[i])
     );
@@ -45,7 +45,7 @@ module frame_buffer_o #(
     .clk(clk),
     .rst(rst),
     .read(read),
-    .frame_ready(addr_sel[NUM_INPUTS-1] && iready),
+    .frame_ready(addr_sel[NUM_INPUTS-1] && read && iready),
     .shift(shift),
     .iready(iready),
     .ivalid(ivalid),

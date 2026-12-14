@@ -9,10 +9,10 @@ module onehot_shiftreg #(
 
   always_ff @(posedge clk) begin
     if(rst) begin
-      dout = 1'b1;
+      dout <= {{(WIDTH-1){1'b0}}, 1'b1};
     end else begin
       if(en) begin
-        dout = {dout[WIDTH-2:0], 1'b0};
+        dout <= {dout[WIDTH-2:0], 1'b0};
       end
     end
   end

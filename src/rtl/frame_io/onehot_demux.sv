@@ -4,7 +4,7 @@ module onehot_demux #(
 )(
   input logic [WIDTH-1:0] din,
   input logic [NUM_OUTPUTS-1:0] sel,
-  output logic [WIDTH-1:0] dout [NUM_OUTPUTS-1:0]
+  output logic [WIDTH-1:0] dout [0:NUM_OUTPUTS-1]
 );
 
   always_comb begin

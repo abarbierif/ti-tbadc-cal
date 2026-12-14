@@ -1,0 +1,387 @@
+\documentclass[tikz,border=14pt]{standalone}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath}
+\usetikzlibrary{arrows.meta,positioning,fit,calc,backgrounds,shapes.geometric}
+
+\renewcommand{\familydefault}{\sfdefault}
+
+\definecolor{chipbg}{RGB}{248,250,252}
+\definecolor{chipborder}{RGB}{51,65,85}
+\definecolor{modfill}{RGB}{239,246,255}
+\definecolor{modborder}{RGB}{37,99,235}
+\definecolor{gofill}{RGB}{238,242,255}
+\definecolor{goborder}{RGB}{79,70,229}
+\definecolor{subfill}{RGB}{255,255,255}
+\definecolor{subborder}{RGB}{148,163,184}
+\definecolor{skewfill}{RGB}{240,253,250}
+\definecolor{skewborder}{RGB}{13,148,136}
+\definecolor{gluefill}{RGB}{241,245,249}
+\definecolor{glueborder}{RGB}{71,85,105}
+\definecolor{extfill}{RGB}{250,245,255}
+\definecolor{extborder}{RGB}{126,34,206}
+\definecolor{wirectrl}{RGB}{71,85,105}
+\definecolor{wiredata}{RGB}{30,64,175}
+\definecolor{wirevdl}{RGB}{13,148,136}
+\definecolor{pinfill}{RGB}{241,245,249}
+
+\tikzset{
+  >=Stealth,
+  modbox/.style={
+    draw=modborder, fill=modfill, thick, rounded corners=4pt
+  },
+  gobox/.style={
+    draw=goborder, fill=gofill, thick, rounded corners=4pt
+  },
+  skewbox/.style={
+    draw=skewborder, fill=skewfill, thick, rounded corners=4pt
+  },
+  extbox/.style={
+    draw=extborder, fill=extfill, thick, dashed, rounded corners=5pt
+  },
+  subbox/.style={
+    draw=subborder, fill=subfill, semithick, rounded corners=2.5pt,
+    font=\tiny, align=center, inner sep=2.5pt
+  },
+  pinbox/.style={
+    draw=chipborder, fill=pinfill, semithick, rounded corners=2pt,
+    font=\scriptsize\ttfamily, minimum height=15pt, inner xsep=5pt, align=left
+  },
+  datawire/.style={
+    draw=wiredata, very thick, ->
+  },
+  ctrlwire/.style={
+    draw=wirectrl, thick, ->
+  },
+  vdlwire/.style={
+    draw=wirevdl, very thick, ->
+  },
+  extwire/.style={
+    draw=extborder, very thick, ->
+  },
+  wirelbl/.style={
+    font=\tiny\ttfamily, fill=chipbg, inner sep=1pt
+  },
+  portlbl/.style={
+    font=\tiny\ttfamily, text=chipborder, inner sep=1pt
+  }
+}
+
+\begin{document}
+\begin{tikzpicture}[x=1cm, y=1cm]
+
+  % ============================================================================
+  % Chip boundary (tt_um_ti_tbadc_cal)
+  % ============================================================================
+  \draw[draw=chipborder, fill=chipbg, very thick, rounded corners=6pt]
+    (1.9,-4.45) rectangle (25.1,8.8);
+  \node[anchor=north west, font=\large\bfseries, text=chipborder] at (2.2,8.6)
+    {\texttt{tt\_um\_ti\_tbadc\_cal} \normalfont\small --- Arquitectura del Calibrador Digital TI-ADC (4 canales, 8 bits)};
+  \node[anchor=north east, font=\footnotesize\ttfamily, text=chipborder] at (24.8,8.58)
+    {uio\_oe = 8'b1111\_0000};
+
+  % ============================================================================
+  % Left Pin Rail (Inputs)
+  % ============================================================================
+  \node[pinbox, anchor=east] (pin_ui_in)  at (1.4, 6.4) {ui\_in[7:0] (sample\_in)};
+  \node[pinbox, anchor=east] (pin_write)  at (1.4, 5.4) {uio\_in[0] (write)};
+  \node[pinbox, anchor=east] (pin_ivalid) at (1.4, 4.6) {uio\_in[1] (ivalid)};
+  \node[pinbox, anchor=east] (pin_read)   at (1.4, 2.2) {uio\_in[2] (read)};
+  \node[pinbox, anchor=east, draw=skewborder, fill=skewfill] (pin_outsel) at (1.4, 1.15)
+    {uio\_in[3] (out\_sel)};
+  \node[pinbox, anchor=east] (pin_clk)    at (1.4,-0.5) {clk (25 MHz)};
+  \node[pinbox, anchor=east] (pin_rstn)   at (1.4,-1.3) {rst\_n};
+
+  % ============================================================================
+  % Right Pin Rail (Outputs)
+  % ============================================================================
+  \node[pinbox, anchor=west] (pin_uo_out) at (25.6, 2.4) {uo\_out[7:0]};
+  \node[pinbox, anchor=west] (pin_uio6)   at (25.6, 5.2) {uio\_out[6] (sample\_ovalid)};
+  \node[pinbox, anchor=west, draw=skewborder, fill=skewfill] (pin_uio7) at (25.6,-2.1)
+    {uio\_out[7] (vdl\_ovalid)};
+  \node[pinbox, anchor=west] (pin_uio4)   at (25.6,-3.9) {uio\_out[4] (in\_ready)};
+  \node[pinbox, anchor=west, text=gray] (pin_uio5) at (25.6, 0.2)
+    {uio\_out[5] = 1'b0 (reservado)};
+
+  % ============================================================================
+  % Submodule 1: frame_buffer_i_inst
+  % ============================================================================
+  \draw[modbox] (2.8, 3.4) rectangle (8.1, 7.8);
+  \node[anchor=north, font=\small\bfseries\ttfamily, text=modborder] at (5.45, 7.72)
+    {frame\_buffer\_i\_inst};
+  \node[anchor=north, font=\tiny\ttfamily, text=chipborder] at (5.45, 7.32)
+    {Serial $\to$ Paralelo (4 $\times$ 8b)};
+
+  \node[subbox, minimum width=2.2cm, minimum height=0.85cm] (fbi_sr) at (4.15, 6.2)
+    {\texttt{onehot\_shiftreg}\\(4 bits)};
+  \node[subbox, minimum width=2.1cm, minimum height=0.85cm] (fbi_dmx) at (6.75, 6.2)
+    {\texttt{onehot\_demux}\\(1$\to$4 $\times$ 8b)};
+  \node[subbox, minimum width=2.1cm, minimum height=0.95cm] (fbi_reg) at (6.75, 4.65)
+    {\texttt{4$\times$register (8b)}\\en=\texttt{sel\&wr\&iv\&or}};
+  \node[subbox, minimum width=2.2cm, minimum height=0.95cm] (fbi_fsm) at (4.15, 4.65)
+    {\texttt{frame\_buffer\_i\_fsm}\\IDLE/WR/OVAL/CLR};
+
+  \draw[ctrlwire] (fbi_sr.east) -- (fbi_dmx.west);
+  \draw[ctrlwire] (fbi_dmx.south) -- (fbi_reg.north);
+  \draw[ctrlwire] (fbi_fsm.north) -- node[left, font=\tiny\ttfamily]{shift} (fbi_sr.south);
+
+  % ============================================================================
+  % Submodule 2: gain_offset_u
+  % ============================================================================
+  \draw[gobox] (10.3, 3.4) rectangle (15.4, 7.8);
+  \node[anchor=north, font=\small\bfseries\ttfamily, text=goborder] at (12.85, 7.72)
+    {gain\_offset\_u};
+  \node[anchor=north, font=\tiny\ttfamily, text=chipborder] at (12.85, 7.32)
+    {gain\_offset\_top (M=4, BATCH=1024)};
+
+  \node[subbox, minimum width=2.1cm, minimum height=0.85cm] (go_gain) at (11.55, 6.25)
+    {\texttt{gain\_full}\\(4 ch, S17.8)};
+  \node[subbox, minimum width=2.1cm, minimum height=0.85cm] (go_offs) at (14.15, 6.25)
+    {\texttt{offset\_full}\\(4 ch, S17.8)};
+  \node[subbox, minimum width=4.65cm, minimum height=0.72cm] (go_sat) at (12.85, 4.95)
+    {\texttt{half\_up\_shift(8)} + saturaci\'on \texttt{S8.0} ($-128..127$)};
+  \node[subbox, minimum width=4.65cm, minimum height=0.72cm] (go_ctrl) at (12.85, 3.95)
+    {Control \texttt{valid/ready} + \texttt{batch\_count[9:0]}};
+
+  \draw[datawire] (go_gain.east) -- (go_offs.west);
+  \draw[datawire] (go_offs.south) -- (14.15, 5.31);
+
+  % ============================================================================
+  % Submodule 3: frame_buffer_o_inst (Samples)
+  % ============================================================================
+  \draw[modbox] (17.8, 3.4) rectangle (22.7, 7.8);
+  \node[anchor=north, font=\small\bfseries\ttfamily, text=modborder] at (20.25, 7.72)
+    {frame\_buffer\_o\_inst};
+  \node[anchor=north, font=\tiny\ttfamily, text=chipborder] at (20.25, 7.32)
+    {Paralelo $\to$ Serial Muestras (4 $\times$ 8b)};
+
+  \node[subbox, minimum width=2.0cm, minimum height=0.85cm] (fbo_reg) at (19.05, 6.2)
+    {\texttt{4$\times$register (8b)}\\en=\texttt{iv\&or}};
+  \node[subbox, minimum width=2.0cm, minimum height=0.85cm] (fbo_mux) at (21.45, 6.2)
+    {\texttt{onehot\_mux}\\(4$\to$1 $\times$ 8b)};
+  \node[subbox, minimum width=2.0cm, minimum height=0.95cm] (fbo_sr) at (21.45, 4.65)
+    {\texttt{onehot\_shiftreg}\\(4 bits)};
+  \node[subbox, minimum width=2.0cm, minimum height=0.95cm] (fbo_fsm) at (19.05, 4.65)
+    {\texttt{frame\_buffer\_o\_fsm}\\iready=\texttt{1'b1}};
+
+  \draw[datawire] (fbo_reg.east) -- (fbo_mux.west);
+  \draw[ctrlwire] (fbo_sr.north) -- (fbo_mux.south);
+  \draw[ctrlwire] (fbo_fsm.east) -- (fbo_sr.west);
+  \node[font=\tiny\ttfamily, anchor=south] at (20.25, 4.68) {shift};
+
+  % ============================================================================
+  % Submodule 4: skew_estimator_inst
+  % ============================================================================
+  \draw[skewbox] (10.3, -3.25) rectangle (17.1, 0.85);
+  \node[anchor=north, font=\small\bfseries\ttfamily, text=skewborder] at (13.7, 0.77)
+    {skew\_estimator\_inst};
+  \node[anchor=north, font=\tiny\ttfamily, text=chipborder] at (13.7, 0.37)
+    {MAD ciego (M=4, DATA\_W=8, VDL\_W=8, WIN=1024)};
+
+  \node[subbox, minimum width=1.45cm, minimum height=1.15cm] (sk_mad) at (11.2, -0.8)
+    {\texttt{4$\times$MAD}\\+\texttt{x\_prev}};
+  \node[subbox, minimum width=1.45cm, minimum height=1.15cm] (sk_acc) at (12.85, -0.8)
+    {\texttt{4$\times$acc}\\18b};
+  \node[subbox, minimum width=1.5cm, minimum height=1.15cm] (sk_err) at (14.55, -0.8)
+    {\texttt{err[22:0]}\\sin div.};
+  \node[subbox, minimum width=1.45cm, minimum height=1.15cm] (sk_vdl) at (16.2, -0.8)
+    {\texttt{3$\times$VDL}\\8b (128)};
+
+  \draw[datawire] (sk_mad.east) -- (sk_acc.west);
+  \draw[datawire] (sk_acc.east) -- (sk_err.west);
+  \draw[vdlwire] (sk_err.east) -- (sk_vdl.west);
+
+  % ============================================================================
+  % Submodule 5: vdl_buffer_o_inst (VDL serial output)
+  % ============================================================================
+  \draw[modbox] (18.4, -3.25) rectangle (22.7, 0.85);
+  \node[anchor=north, font=\small\bfseries\ttfamily, text=modborder] at (20.55, 0.77)
+    {vdl\_buffer\_o\_inst};
+  \node[anchor=north, font=\tiny\ttfamily, text=chipborder] at (20.55, 0.37)
+    {Paralelo $\to$ Serial VDL (3 $\times$ 8b)};
+
+  \node[subbox, minimum width=1.8cm, minimum height=0.88cm] (vbo_reg) at (19.5, -0.65)
+    {\texttt{3$\times$reg (8b)}\\en=\texttt{iv\&or}};
+  \node[subbox, minimum width=1.8cm, minimum height=0.88cm] (vbo_mux) at (21.6, -0.65)
+    {\texttt{onehot\_mux}\\(3$\to$1 $\times$ 8b)};
+  \node[subbox, minimum width=1.8cm, minimum height=0.88cm] (vbo_fsm) at (19.5, -2.05)
+    {\texttt{fbo\_fsm}\\iready=\texttt{1'b1}};
+  \node[subbox, minimum width=1.8cm, minimum height=0.88cm] (vbo_sr) at (21.6, -2.05)
+    {\texttt{onehot\_sr}\\(3 bits)};
+
+  \draw[datawire] (vbo_reg.east) -- (vbo_mux.west);
+  \draw[ctrlwire] (vbo_sr.north) -- (vbo_mux.south);
+  \draw[ctrlwire] (vbo_fsm.east) -- (vbo_sr.west);
+
+  % ============================================================================
+  % Glue Logic: Read Demux, Skew Valid AND, Output 2:1 Mux
+  % ============================================================================
+  \node[subbox, draw=glueborder, fill=gluefill, minimum width=1.65cm, minimum height=0.9cm]
+    (rd_demux) at (8.4, 1.9) {\texttt{read} demux\\(\texttt{out\_sel})};
+
+  \node[subbox, draw=skewborder, fill=skewfill, minimum width=1.0cm, minimum height=0.52cm,
+    font=\scriptsize\bfseries] (sk_and) at (16.05, 2.55) {\&};
+
+  \node[trapezium, trapezium angle=70, shape border rotate=270,
+    draw=glueborder, fill=gluefill, thick, minimum width=1.25cm, minimum height=0.9cm,
+    font=\scriptsize\bfseries] (out_mux) at (24.0, 2.4) {Mux};
+  \node[font=\tiny\ttfamily, text=chipborder] at (23.77, 2.8) {0};
+  \node[font=\tiny\ttfamily, text=chipborder] at (23.77, 2.0) {1};
+
+  % ============================================================================
+  % Clock & Reset Distribution Box
+  % ============================================================================
+  \draw[draw=subborder, fill=white, rounded corners=3pt, dashed]
+    (2.8, -2.6) rectangle (8.8, -0.15);
+  \node[anchor=north west, font=\scriptsize\bfseries, text=chipborder] at (3.0, -0.25)
+    {Reloj y reset};
+  \node[anchor=west, font=\tiny\ttfamily, text=chipborder, align=left] at (3.0, -1.35)
+    {\texttt{clk} $\to$ todos los bloques\\
+     \texttt{!rst\_n} $\to$ buffers I/O\\
+     \texttt{rst\_n} $\to$ \texttt{gain\_offset}, \texttt{skew}};
+  \draw[ctrlwire] (pin_clk.east) -- (2.8, -0.5);
+  \draw[ctrlwire] (pin_rstn.east) -- (2.8, -1.3);
+
+  % ============================================================================
+  % Inter-module Connections & Pin Routing
+  % ============================================================================
+
+  % Left inputs -> frame_buffer_i
+  \draw[datawire] (pin_ui_in.east)  -- node[above, wirelbl, pos=0.52]{din[7:0]} (2.8, 6.4);
+  \draw[ctrlwire] (pin_write.east)  -- node[above, wirelbl, pos=0.52]{write}    (2.8, 5.4);
+  \draw[ctrlwire] (pin_ivalid.east) -- node[above, wirelbl, pos=0.52]{ivalid}   (2.8, 4.6);
+
+  % frame_buffer_i.oready -> uio_out[4]
+  \draw[ctrlwire] (2.8, 3.85) -- (2.35, 3.85) -- (2.35, -3.9) -- (pin_uio4.west)
+    node[pos=0.62, above, wirelbl]{in\_ready = frame\_buffer\_i\_oready};
+
+  % frame_buffer_i <-> gain_offset_u
+  \draw[datawire] (8.1, 6.4) -- (10.3, 6.4)
+    node[midway, above, wirelbl]{sample\_buffer[0:3]}
+    node[midway, below, wirelbl]{4$\times$S8.0};
+  \draw[ctrlwire] (8.1, 5.2) -- (10.3, 5.2)
+    node[midway, above, wirelbl]{fbi\_ovalid};
+  \draw[ctrlwire] (10.3, 4.4) -- (8.1, 4.4)
+    node[midway, above, wirelbl]{go\_oready};
+
+  % gain_offset_u <-> frame_buffer_o
+  \draw[datawire] (15.4, 6.4) -- (17.8, 6.4)
+    node[midway, above, wirelbl]{g\_o\_corrected[0:3]}
+    node[midway, below, wirelbl]{4$\times$S8.0};
+  \draw[ctrlwire] (15.4, 5.2) -- (17.8, 5.2)
+    node[midway, above, wirelbl]{go\_ovalid};
+  \draw[ctrlwire] (17.8, 4.4) -- (15.4, 4.4)
+    node[midway, above, wirelbl]{fbo\_oready};
+
+  % Tap g_o_corrected -> skew_estimator.sample_i
+  \draw[datawire] (16.75, 6.4) -- (16.75, 3.05) -- (9.65, 3.05) |- (10.3, -0.3);
+  \fill[wiredata] (16.75, 6.4) circle (1.6pt);
+  \node[portlbl, anchor=south east, fill=chipbg] at (10.2, -0.25) {sample\_i};
+
+  % AND gate: go_ovalid && fbo_oready -> skew_estimator.valid_i
+  \draw[vdlwire] (16.05, 5.2) -- (sk_and.north);
+  \fill[wirevdl] (16.05, 5.2) circle (1.6pt);
+  \draw[vdlwire] (17.15, 4.4) |- (sk_and.east);
+  \fill[wirevdl] (17.15, 4.4) circle (1.6pt);
+  \draw[vdlwire] (sk_and.south) -- (16.05, 2.05) -- (9.3, 2.05) |- (10.3, -1.6);
+  \node[portlbl, anchor=south east, fill=chipbg] at (10.2, -1.55) {valid\_i};
+
+  % read & out_sel -> Read Demux & Output Mux
+  \draw[ctrlwire] (pin_read.east) -| (rd_demux.north west);
+  \draw[vdlwire]  (pin_outsel.east) -- (7.0, 1.15) -- (7.0, 1.75) -- (rd_demux.west);
+  \draw[vdlwire]  (7.0, 1.15) -- node[pos=0.42, below, wirelbl]{out\_sel (0=muestras, 1=VDL)} (24.0, 1.15) -- (out_mux.south);
+  \fill[wirevdl] (7.0, 1.15) circle (1.6pt);
+
+  % Read Demux -> frame_buffer_o.read & vdl_buffer_o.read
+  \draw[ctrlwire] (rd_demux.east) -- (20.25, 1.9) -- (20.25, 3.4)
+    node[pos=0.35, above, wirelbl]{read \&\& !out\_sel};
+  \draw[ctrlwire] (rd_demux.south east) -- (20.55, 1.5) -- (20.55, 0.85)
+    node[pos=0.35, above, wirelbl]{read \&\& out\_sel};
+
+  % skew_estimator -> vdl_buffer_o
+  \draw[datawire] (17.1, -0.35) -- (18.4, -0.35)
+    node[midway, above, wirelbl]{vdl\_code\_o}
+    node[midway, below, wirelbl]{[2:0][7:0]};
+  \draw[vdlwire]  (17.1, -1.7) -- (18.4, -1.7)
+    node[midway, above, wirelbl]{valid\_o};
+
+  % frame_buffer_o -> Mux & uio_out[6]
+  \draw[datawire] (22.7, 6.4) -- (23.4, 6.4) |- (23.55, 2.8)
+    node[pos=0.35, right, wirelbl]{sample\_dout[7:0]};
+  \draw[ctrlwire] (22.7, 5.2) -- (pin_uio6.west)
+    node[pos=0.65, above, wirelbl]{sample\_ovalid};
+
+  % vdl_buffer_o -> Mux & uio_out[7]
+  \draw[datawire] (22.7, -0.35) -- (23.4, -0.35) |- (23.55, 2.0)
+    node[pos=0.52, right, wirelbl]{vdl\_dout[7:0]};
+  \draw[vdlwire]  (22.7, -2.1) -- (pin_uio7.west)
+    node[midway, above, wirelbl]{vdl\_ovalid (sostenido)};
+
+  % Mux -> uo_out[7:0]
+  \draw[datawire] (out_mux.east) -- (pin_uo_out.west);
+
+  % ============================================================================
+  % External Board Loop: TI-ADC + 3xVDLs + MCU
+  % ============================================================================
+  \draw[extbox] (30.5, -4.15) rectangle (35.5, 8.2);
+  \node[anchor=north, font=\small\bfseries, text=extborder] at (33.0, 8.05)
+    {Sistema Externo (Board)};
+
+  \node[subbox, draw=extborder, fill=white, minimum width=4.2cm, minimum height=2.2cm, font=\scriptsize]
+    (ext_adc) at (33.0, 6.0) {
+      \textbf{TI-ADC (4 canales, 8b)}\\
+      + \textbf{3$\times$VDLs} (ch 1..3)\\[3pt]
+      Muestrea se\~nal anal\'ogica\\
+      con retardo ajustado
+    };
+
+  \node[subbox, draw=extborder, fill=white, minimum width=4.2cm, minimum height=5.8cm, font=\scriptsize]
+    (ext_mcu) at (33.0, -0.6) {
+      \textbf{MCU / Controlador}\\[4pt]
+      1. Si \texttt{in\_ready=1}: env\'ia\\
+         4 bytes por \texttt{ui\_in}\\[4pt]
+      2. Con \texttt{out\_sel=0}:\\
+         si \texttt{sample\_ovalid=1},\\
+         lee 4 bytes calibrados\\[4pt]
+      3. Si \texttt{vdl\_ovalid=1}:\\
+         espera fin de trama,\\
+         pone \texttt{out\_sel=1},\\
+         lee 3 bytes VDL\\[4pt]
+      4. Actualiza las 3 VDLs\\
+         y vuelve a \texttt{out\_sel=0}
+    };
+
+  % Connections between right pins and MCU
+  \draw[extwire] (pin_uio6.east) -- (30.1, 5.2) |- (30.9, 1.3);
+  \draw[extwire] (pin_uo_out.east) -- (29.8, 2.4) |- (30.9, 0.3);
+  \draw[extwire] (pin_uio7.east) -- (30.1, -2.1) -- (30.9, -2.1);
+  \draw[extwire] (pin_uio4.east) -- (29.8, -3.9) |- (30.9, -3.1);
+
+  % MCU -> VDL update
+  \draw[extwire] (ext_mcu.north) -- node[right, font=\scriptsize\ttfamily, text=extborder]{VDL[2:0]} (ext_adc.south);
+
+  % Feedback over the top from ADC/MCU back to Left Pins
+  \draw[extwire] (ext_adc.north) -- (33.0, 9.45) -- (-2.6, 9.45) |- (pin_ui_in.west);
+  \node[anchor=south, font=\scriptsize\bfseries, text=extborder, fill=white, inner sep=2pt]
+    at (13.5, 9.52) {Muestras crudas S8.0 $\to$ \texttt{ui\_in[7:0]} + control \texttt{uio\_in[3:0]}};
+  \draw[extwire] (-2.6, 5.4) -- (pin_write.west);
+  \draw[extwire] (-2.6, 4.6) -- (pin_ivalid.west);
+  \draw[extwire] (-2.6, 2.2) -- (pin_read.west);
+  \draw[extwire] (-2.6, 1.15) -- (pin_outsel.west);
+
+  % ============================================================================
+  % Bottom Compact Pinout / Operation Strip
+  % ============================================================================
+  \draw[draw=chipborder, fill=pinfill, thick, rounded corners=4pt]
+    (1.9, -6.5) rectangle (35.5, -4.95);
+  \node[anchor=west, font=\scriptsize, text=chipborder, align=left, text width=33.0cm]
+    at (2.2, -5.72) {
+    \textbf{Operaci\'on del bloque (\texttt{uio\_oe = 8'b1111\_0000}):}
+    \textbf{Entrada:} \texttt{frame\_buffer\_i} deserializa 4 muestras \texttt{S8.0} cuando \texttt{in\_ready=1} (\texttt{uio\_out[4]}) y las entrega en paralelo a \texttt{gain\_offset\_u}.\\
+    \textbf{Calibraci\'on y Salida:} \texttt{gain\_offset\_u} corrige ganancia y offset en bloques de 1024 tramas; \texttt{skew\_estimator} acumula MAD cada 1024 tramas v\'alidas y actualiza 3 c\'odigos VDL.
+    Con \texttt{out\_sel=0} el MCU lee 4 muestras por \texttt{uo\_out[7:0]} (\texttt{sample\_ovalid}); con \texttt{out\_sel=1} lee los 3 c\'odigos VDL (\texttt{vdl\_ovalid}).
+  };
+
+\end{tikzpicture}
+\end{document}
