@@ -7,6 +7,7 @@ flow/fc/*.svf
 flow/fc/*.log
 flow/fc/*LIB
 flow/fc/fc_output.txt
+flow/fc/legalizer_debug_plots
 *.dlib/
 *.nlib/
 *.ndm
@@ -22,6 +23,7 @@ command.log
 fm_shell_command*.log
 formality*_svf/
 FM_WORK*/
+flow/lec/FM_INFO
 
 # ---- VCS / Verdi ----
 simv
