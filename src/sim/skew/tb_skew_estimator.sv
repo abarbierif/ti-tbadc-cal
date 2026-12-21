@@ -13,7 +13,6 @@ module tb_skew_estimator;
   localparam int DATA_W       = 8;
   localparam int VDL_W        = 8;
   localparam int WIN_LOG2     = 10;
-  localparam int NYQUIST_EVEN = 0;
 
   localparam int WIN_LEN = 1 << WIN_LOG2;
   localparam logic [VDL_W-1:0] VDL_MID = {1'b1, {(VDL_W-1){1'b0}}};
@@ -42,11 +41,10 @@ module tb_skew_estimator;
   longint unsigned frame_idx = 0;
 
   skew_estimator #(
-    .N_CHANNELS   (N_CHANNELS),
-    .DATA_W       (DATA_W),
-    .VDL_W        (VDL_W),
-    .WIN_LOG2     (WIN_LOG2),
-    .NYQUIST_EVEN (NYQUIST_EVEN)
+    .N_CHANNELS (N_CHANNELS),
+    .DATA_W     (DATA_W),
+    .VDL_W      (VDL_W),
+    .WIN_LOG2   (WIN_LOG2)
   ) dut (
     .clk        (clk),
     .rst_n      (rst_n),
@@ -151,16 +149,29 @@ module tb_skew_estimator;
       #1;
       if (valid_o === 1'b1) begin
         valid_o_pulses++;
-        if (valid_cnt != expected_valid_cycles) begin
-          $display("FAIL [timing]: premature valid_o at valid_cnt=%0d (expected %0d)",
-                   valid_cnt, expected_valid_cycles);
+        $display("FAIL [timing]: premature valid_o at valid_cnt=%0d (expected after %0d + 2 pipeline cycles)",
+                 valid_cnt, expected_valid_cycles);
+        err_cnt++;
+      end
+    end
+
+    // Flush pipeline cycles after the last valid_i of the window (Stage 1 + Stage 3a(2) + Stage 3b(N_CHANNELS))
+    for (int pipe_c = 0; pipe_c < 3 + N_CHANNELS; pipe_c++) begin
+      @(negedge clk);
+      valid_i = 1'b0;
+      for (int m = 0; m < N_CHANNELS; m++) begin
+        sample_drv[m] = '0;
+      end
+      @(posedge clk);
+      #1;
+      if (valid_o === 1'b1) begin
+        valid_o_pulses++;
+        if (pipe_c != 2 + N_CHANNELS) begin
+          $display("FAIL [timing]: valid_o arrived at pipe_c=%0d (expected pipe_c=%0d)", pipe_c, 2 + N_CHANNELS);
           err_cnt++;
         end
       end
     end
-
-    @(negedge clk);
-    valid_i = 1'b0;
 
     if (valid_o_pulses != 1) begin
       $display("FAIL [timing]: observed %0d valid_o pulses in window (expected 1)", valid_o_pulses);
