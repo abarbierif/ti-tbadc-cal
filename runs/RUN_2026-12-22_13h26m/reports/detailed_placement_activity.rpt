@@ -1,0 +1,31 @@
+****************************************
+Report : activity
+        -driver
+Design : tt_um_ti_tbadc_cal
+Version: X-2025.06-SP2
+Date   : Tue Dec 22 13:33:18 2026
+****************************************
+
+Ignoring unconnected drivers. To include unconnected drivers set 'power.ignore_unconnected_driver' to false.
+
+Scenario 'default' (mode 'default', corner 'default')
+
+Activity Type    primary-input          seq-pin         comb-pin     total
+--------------------------------------------------------------------------
+simulated          14 ( 87.5%)      24 (  1.2%)      15 (  0.0%)        53
+annotated           0 (  0.0%)       0 (  0.0%)       0 (  0.0%)         0
+inferred            0 (  0.0%)       0 (  0.0%)       0 (  0.0%)         0
+derived             2 ( 12.5%)       0 (  0.0%)   19835 ( 65.4%)     19837
+calculated          0 (  0.0%)    1916 ( 98.8%)   10472 ( 34.5%)     12388
+default             0 (  0.0%)       0 (  0.0%)       0 (  0.0%)         0
+--------------------------------------------------------------------------
+total              16 (100.0%)    1940 (100.0%)   30322 (100.0%)     32278
+
+Unlisted columns (all zeros):
+    primary-inout
+    icg-pin
+    tri-pin
+    no-func
+    no-driver
+
+1

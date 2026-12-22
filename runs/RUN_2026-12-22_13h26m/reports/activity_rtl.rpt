@@ -1,0 +1,30 @@
+Information: Timer using 1 threads
+Timing Update Started(Full_timing_update) : updateCount: 1 / Mem-peak : 506 MB / Date: Tue Dec 22 13:26:04 2026
+
+Information: Corner default: no PVT mismatches. (PVT-032)
+Timing Update Completed: Mem-peak: 509 MB / Date: Tue Dec 22 13:26:05 2026
+
+Warning: No valid clocks available in design 'tt_um_ti_tbadc_cal'. Setting clock frequency to 1 GHz. (POW-034)
+****************************************
+Report : activity
+        -rtl
+Design : tt_um_ti_tbadc_cal
+Version: X-2025.06-SP2
+Date   : Tue Dec 22 13:26:06 2026
+****************************************
+
+Scenario 'default' (mode 'default', corner 'default')
+
+Warning: Generic tech cell '*SEQGEN.1839103_001_2' is too complex and will be modeled as a black box cell. (POW-086)
+Warning: Generic tech cell '*SEQGEN.1839103_002_2' is too complex and will be modeled as a black box cell. (POW-086)
+Object Type        simulated          derived          default     total
+------------------------------------------------------------------------
+port             30 ( 69.8%)      13 ( 30.2%)       0 (  0.0%)        43
+seq-cell         24 (  1.4%)       0 (  0.0%)    1753 ( 98.6%)      1777
+tri-cell          0 (  0.0%)       0 (  0.0%)       0 (  0.0%)         0
+
+Unlisted columns (all zeros):
+    annotated
+    inferred
+    calculated
+1
