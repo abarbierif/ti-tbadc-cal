@@ -1,0 +1,820 @@
+****************************************
+Report : timing
+        -path_type full
+        -delay_type max
+        -max_paths 10
+        -report_by design
+Design : tt_um_ti_tbadc_cal
+Version: X-2025.06-SP2
+Date   : Tue Dec 22 11:11:58 2026
+****************************************
+
+  Startpoint: gain_offset_u/u_gain_full/genblk1[0].u_gain_correction/g_coeff_q_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gain_offset_u/u_gain_full/genblk1[0].u_gain_correction/g_coeff_q_reg[18] (rising edge-triggered flip-flop clocked by clk)
+  Mode: default
+  Corner: default
+  Scenario: default
+  Path Group: clk
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 1.34      1.34
+
+  gain_offset_u/u_gain_full/genblk1[0].u_gain_correction/g_coeff_q_reg[0]/CLK (sky130_fd_sc_hd__dfxtp_4)
+                                                   0.00      1.34 r
+  gain_offset_u/u_gain_full/genblk1[0].u_gain_correction/g_coeff_q_reg[0]/Q (sky130_fd_sc_hd__dfxtp_4)
+                                                   0.40      1.74 f
+  A9446/COUT (sky130_fd_sc_hd__fa_1)               0.38      2.12 f
+  gain_offset_u/u_gain_full/DP_OP_264_59863_62439_J2/U_8/COUT (sky130_fd_sc_hd__fah_1)
+                                                   0.27      2.38 f
+  gain_offset_u/u_gain_full/DP_OP_264_59863_62439_J2/U_11/COUT (sky130_fd_sc_hd__fah_1)
+                                                   0.29      2.67 f
+  gain_offset_u/u_gain_full/DP_OP_264_59863_62439_J2/U_13/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.42      3.10 f
+  ctmTdsLR_1_12709/X (sky130_fd_sc_hd__maj3_2)     0.33      3.43 f
+  gain_offset_u/u_gain_full/DP_OP_264_59863_62439_J2/U_18/COUT (sky130_fd_sc_hd__fa_2)
+                                                   0.35      3.78 f
+  gain_offset_u/u_gain_full/DP_OP_264_59863_62439_J2/U_21/COUT (sky130_fd_sc_hd__fa_2)
+                                                   0.37      4.14 f
+  ctmTdsLR_1_13025/Y (sky130_fd_sc_hd__o21ai_1)    0.10      4.24 r
+  ctmTdsLR_3_13027/Y (sky130_fd_sc_hd__nand2_1)    0.08      4.32 f
+  gain_offset_u/u_gain_full/DP_OP_264_59863_62439_J2/U_26/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.37      4.69 f
+  gain_offset_u/u_gain_full/DP_OP_264_59863_62439_J2/U_28/COUT (sky130_fd_sc_hd__fah_1)
+                                                   0.26      4.95 f
+  gain_offset_u/u_gain_full/DP_OP_264_59863_62439_J2/U_31/COUT (sky130_fd_sc_hd__fah_1)
+                                                   0.27      5.22 f
+  gain_offset_u/u_gain_full/DP_OP_264_59863_62439_J2/U_33/COUT (sky130_fd_sc_hd__fa_2)
+                                                   0.34      5.56 f
+  gain_offset_u/u_gain_full/DP_OP_264_59863_62439_J2/U_36/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.36      5.92 f
+  gain_offset_u/u_gain_full/DP_OP_264_59863_62439_J2/U_38/COUT (sky130_fd_sc_hd__fah_1)
+                                                   0.26      6.19 f
+  gain_offset_u/u_gain_full/DP_OP_264_59863_62439_J2/U_41/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.38      6.57 f
+  gain_offset_u/u_gain_full/DP_OP_264_59863_62439_J2/U_43/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.37      6.94 f
+  gain_offset_u/u_gain_full/DP_OP_264_59863_62439_J2/U_46/COUT (sky130_fd_sc_hd__fah_1)
+                                                   0.26      7.21 f
+  gain_offset_u/u_gain_full/DP_OP_264_59863_62439_J2/U_48/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.39      7.59 f
+  gain_offset_u/u_gain_full/DP_OP_264_59863_62439_J2/U_51/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.37      7.96 f
+  A9579/COUT (sky130_fd_sc_hd__fah_1)              0.26      8.23 f
+  A9580/COUT (sky130_fd_sc_hd__fa_1)               0.38      8.61 f
+  A9577/COUT (sky130_fd_sc_hd__fa_1)               0.40      9.00 f
+  ctmi_6088/Y (sky130_fd_sc_hd__a2bb2oi_1)         0.17      9.18 f
+  ctmi_6087/Y (sky130_fd_sc_hd__xnor2_1)           0.26      9.44 r
+  gain_offset_u/u_gain_full/ctmi_15636/X (sky130_fd_sc_hd__o31a_1)
+                                                   0.19      9.63 r
+  ctmi_6090/X (sky130_fd_sc_hd__or3_1)             0.16      9.79 r
+  phfnr_buf_11102/Y (sky130_fd_sc_hd__clkinv_4)    0.20      9.99 f
+  A7826/X (sky130_fd_sc_hd__a22o_1)                0.28     10.28 f
+  gain_offset_u/u_gain_full/SEQMAP_INST_5241/X (sky130_fd_sc_hd__and2_1)
+                                                   0.13     10.40 f
+  gain_offset_u/u_gain_full/genblk1[0].u_gain_correction/g_coeff_q_reg[18]/D (sky130_fd_sc_hd__dfxtp_4)
+                                                   0.00     10.41 f
+  data arrival time                                         10.41
+
+  clock clk (rise edge)                           10.00     10.00
+  clock network delay (propagated)                 0.70     10.70
+  gain_offset_u/u_gain_full/genblk1[0].u_gain_correction/g_coeff_q_reg[18]/CLK (sky130_fd_sc_hd__dfxtp_4)
+                                                   0.00     10.70 r
+  clock uncertainty                               -0.25     10.45
+  library setup time                              -0.06     10.38
+  data required time                                        10.38
+  ------------------------------------------------------------------------
+  data required time                                        10.38
+  data arrival time                                        -10.41
+  ------------------------------------------------------------------------
+  slack (VIOLATED)                                          -0.02
+
+
+
+  Startpoint: gain_offset_u/u_gain_full/genblk1[0].u_gain_correction/g_coeff_q_reg[9] (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gain_offset_u/u_gain_full/genblk1[0].u_gain_correction/g_corrected_sample_o_reg[14] (rising edge-triggered flip-flop clocked by clk)
+  Mode: default
+  Corner: default
+  Scenario: default
+  Path Group: clk
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 1.24      1.24
+
+  gain_offset_u/u_gain_full/genblk1[0].u_gain_correction/g_coeff_q_reg[9]/CLK (sky130_fd_sc_hd__dfxbp_1)
+                                                   0.00      1.24 r
+  gain_offset_u/u_gain_full/genblk1[0].u_gain_correction/g_coeff_q_reg[9]/Q_N (sky130_fd_sc_hd__dfxbp_1)
+                                                   0.45      1.69 f
+  gain_offset_u/u_gain_full/ctmi_15238/Y (sky130_fd_sc_hd__nor3_2)
+                                                   0.17      1.86 r
+  HFSBUF_66_12156/X (sky130_fd_sc_hd__clkbuf_1)    0.17      2.03 r
+  gain_offset_u/u_gain_full/ctmi_15237/Y (sky130_fd_sc_hd__nand2_1)
+                                                   0.12      2.15 f
+  gain_offset_u/u_gain_full/ctmi_15236/Y (sky130_fd_sc_hd__nor2_1)
+                                                   0.22      2.37 r
+  gain_offset_u/u_gain_full/ctmi_15257/X (sky130_fd_sc_hd__a21o_2)
+                                                   0.25      2.62 r
+  HFSINV_427_12207/Y (sky130_fd_sc_hd__clkinv_1)   0.24      2.85 f
+  A9462/COUT (sky130_fd_sc_hd__fa_1)               0.50      3.36 f
+  A9804/COUT (sky130_fd_sc_hd__fa_1)               0.39      3.75 f
+  A9803/COUT (sky130_fd_sc_hd__fa_1)               0.39      4.14 f
+  A9802/COUT (sky130_fd_sc_hd__fa_1)               0.39      4.53 f
+  A9801/SUM (sky130_fd_sc_hd__fa_1)                0.54      5.07 f
+  A8269/Y (sky130_fd_sc_hd__nand2_1)               0.10      5.17 r
+  A6904/Y (sky130_fd_sc_hd__o221ai_1)              0.14      5.31 f
+  gain_offset_u/u_gain_full/DP_OP_256_56783_62439_J2/U_205/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.43      5.74 f
+  gain_offset_u/u_gain_full/DP_OP_256_56783_62439_J2/U_208/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.40      6.14 f
+  gain_offset_u/u_gain_full/DP_OP_256_56783_62439_J2/U_210/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.40      6.53 f
+  gain_offset_u/u_gain_full/DP_OP_256_56783_62439_J2/U_213/COUT (sky130_fd_sc_hd__fa_2)
+                                                   0.35      6.89 f
+  gain_offset_u/u_gain_full/DP_OP_256_56783_62439_J2/U_215/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.38      7.27 f
+  gain_offset_u/u_gain_full/DP_OP_256_56783_62439_J2/U_218/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.39      7.66 f
+  gain_offset_u/u_gain_full/DP_OP_256_56783_62439_J2/U_220/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.39      8.06 f
+  gain_offset_u/u_gain_full/DP_OP_256_56783_62439_J2/U_223/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.39      8.45 f
+  gain_offset_u/u_gain_full/DP_OP_256_56783_62439_J2/U_225/COUT (sky130_fd_sc_hd__fa_2)
+                                                   0.35      8.80 f
+  gain_offset_u/u_gain_full/DP_OP_256_56783_62439_J2/U_228/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.39      9.19 f
+  gain_offset_u/u_gain_full/DP_OP_256_56783_62439_J2/U_230/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.40      9.59 f
+  gain_offset_u/u_gain_full/DP_OP_256_56783_62439_J2/U_233/SUM (sky130_fd_sc_hd__fa_1)
+                                                   0.44     10.03 f
+  A7729/X (sky130_fd_sc_hd__o22a_1)                0.16     10.19 f
+  gain_offset_u/u_gain_full/SEQMAP_INST_5119/X (sky130_fd_sc_hd__and2_1)
+                                                   0.14     10.33 f
+  gain_offset_u/u_gain_full/genblk1[0].u_gain_correction/g_corrected_sample_o_reg[14]/D (sky130_fd_sc_hd__dfxtp_4)
+                                                   0.00     10.34 f
+  data arrival time                                         10.34
+
+  clock clk (rise edge)                           10.00     10.00
+  clock network delay (propagated)                 0.67     10.67
+  gain_offset_u/u_gain_full/genblk1[0].u_gain_correction/g_corrected_sample_o_reg[14]/CLK (sky130_fd_sc_hd__dfxtp_4)
+                                                   0.00     10.67 r
+  clock uncertainty                               -0.25     10.42
+  library setup time                              -0.08     10.34
+  data required time                                        10.34
+  ------------------------------------------------------------------------
+  data required time                                        10.34
+  data arrival time                                        -10.34
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.00
+
+
+
+  Startpoint: gain_offset_u/u_gain_full/genblk1[0].u_gain_estimation/acumm_q_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gain_offset_u/u_gain_full/genblk1[0].u_gain_estimation/acumm_q_reg[30] (rising edge-triggered flip-flop clocked by clk)
+  Mode: default
+  Corner: default
+  Scenario: default
+  Path Group: clk
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 1.24      1.24
+
+  gain_offset_u/u_gain_full/genblk1[0].u_gain_estimation/acumm_q_reg[0]/CLK (sky130_fd_sc_hd__dfxtp_4)
+                                                   0.00      1.24 r
+  gain_offset_u/u_gain_full/genblk1[0].u_gain_estimation/acumm_q_reg[0]/Q (sky130_fd_sc_hd__dfxtp_4)
+                                                   0.40      1.64 f
+  gain_offset_u/u_gain_full/genblk1[0].u_gain_estimation/add_41/ctmi_3725/Y (sky130_fd_sc_hd__nand2_1)
+                                                   0.12      1.76 r
+  phfnr_buf_10963/Y (sky130_fd_sc_hd__inv_1)       0.06      1.82 f
+  A9339/COUT (sky130_fd_sc_hd__fa_1)               0.36      2.18 f
+  A8941/COUT (sky130_fd_sc_hd__fah_1)              0.27      2.44 f
+  A8563/COUT (sky130_fd_sc_hd__fa_1)               0.38      2.82 f
+  A8937/COUT (sky130_fd_sc_hd__fa_1)               0.38      3.20 f
+  A8561/COUT (sky130_fd_sc_hd__fah_1)              0.30      3.50 f
+  A8929/COUT (sky130_fd_sc_hd__fa_1)               0.39      3.89 f
+  A8625/COUT (sky130_fd_sc_hd__fa_1)               0.41      4.30 f
+  A8927/COUT (sky130_fd_sc_hd__fa_1)               0.39      4.69 f
+  A8631/COUT (sky130_fd_sc_hd__fa_1)               0.39      5.08 f
+  A8901/COUT (sky130_fd_sc_hd__fa_1)               0.38      5.46 f
+  A8633/COUT (sky130_fd_sc_hd__fa_1)               0.41      5.87 f
+  A9025/COUT (sky130_fd_sc_hd__fa_1)               0.39      6.26 f
+  A8635/COUT (sky130_fd_sc_hd__fa_1)               0.39      6.65 f
+  A9029/COUT (sky130_fd_sc_hd__fa_1)               0.39      7.05 f
+  A8641/COUT (sky130_fd_sc_hd__fa_1)               0.40      7.44 f
+  A9031/COUT (sky130_fd_sc_hd__fa_1)               0.39      7.83 f
+  A8647/COUT (sky130_fd_sc_hd__fa_1)               0.38      8.22 f
+  A9033/COUT (sky130_fd_sc_hd__fa_1)               0.38      8.60 f
+  A8653/COUT (sky130_fd_sc_hd__fa_1)               0.38      8.98 f
+  A9035/COUT (sky130_fd_sc_hd__fah_1)              0.29      9.27 f
+  gain_offset_u/u_gain_full/genblk1[0].u_gain_estimation/add_41/ctmi_3703/Y (sky130_fd_sc_hd__nand2_1)
+                                                   0.15      9.42 r
+  gain_offset_u/u_gain_full/genblk1[0].u_gain_estimation/add_41/ctmi_3702/Y (sky130_fd_sc_hd__nor2b_2)
+                                                   0.08      9.51 f
+  gain_offset_u/u_gain_full/genblk1[0].u_gain_estimation/add_41/ctmi_3701/Y (sky130_fd_sc_hd__nand2_2)
+                                                   0.09      9.60 r
+  gain_offset_u/u_gain_full/genblk1[0].u_gain_estimation/add_41/ctmi_3700/Y (sky130_fd_sc_hd__nor2b_1)
+                                                   0.08      9.68 f
+  gain_offset_u/u_gain_full/genblk1[0].u_gain_estimation/add_41/ctmi_3699/Y (sky130_fd_sc_hd__nand2_2)
+                                                   0.09      9.76 r
+  gain_offset_u/u_gain_full/genblk1[0].u_gain_estimation/add_41/ctmi_3698/Y (sky130_fd_sc_hd__nor2b_2)
+                                                   0.08      9.84 f
+  gain_offset_u/u_gain_full/genblk1[0].u_gain_estimation/add_41/ctmi_3697/Y (sky130_fd_sc_hd__nand2_1)
+                                                   0.12      9.96 r
+  gain_offset_u/u_gain_full/genblk1[0].u_gain_estimation/add_41/ctmi_3696/Y (sky130_fd_sc_hd__nor2b_2)
+                                                   0.07     10.03 f
+  gain_offset_u/u_gain_full/genblk1[0].u_gain_estimation/add_41/ctmi_3695/Y (sky130_fd_sc_hd__nand2_1)
+                                                   0.10     10.14 r
+  gain_offset_u/u_gain_full/genblk1[0].u_gain_estimation/add_41/ctmi_3694/Y (sky130_fd_sc_hd__xnor2_1)
+                                                   0.09     10.23 f
+  A7977/X (sky130_fd_sc_hd__a22o_1)                0.22     10.45 f
+  gain_offset_u/u_gain_full/SEQMAP_INST_6107/X (sky130_fd_sc_hd__and2_1)
+                                                   0.13     10.58 f
+  gain_offset_u/u_gain_full/genblk1[0].u_gain_estimation/acumm_q_reg[30]/D (sky130_fd_sc_hd__dfxtp_4)
+                                                   0.00     10.58 f
+  data arrival time                                         10.58
+
+  clock clk (rise edge)                           10.00     10.00
+  clock network delay (propagated)                 0.90     10.90
+  gain_offset_u/u_gain_full/genblk1[0].u_gain_estimation/acumm_q_reg[30]/CLK (sky130_fd_sc_hd__dfxtp_4)
+                                                   0.00     10.90 r
+  clock uncertainty                               -0.25     10.65
+  library setup time                              -0.06     10.59
+  data required time                                        10.59
+  ------------------------------------------------------------------------
+  data required time                                        10.59
+  data arrival time                                        -10.58
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.01
+
+
+
+  Startpoint: gain_offset_u/u_gain_full/genblk1[3].u_gain_estimation/acumm_q_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gain_offset_u/u_gain_full/genblk1[3].u_gain_estimation/acumm_q_reg[29] (rising edge-triggered flip-flop clocked by clk)
+  Mode: default
+  Corner: default
+  Scenario: default
+  Path Group: clk
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.72      0.72
+
+  gain_offset_u/u_gain_full/genblk1[3].u_gain_estimation/acumm_q_reg[0]/CLK (sky130_fd_sc_hd__dfxtp_4)
+                                                   0.00      0.72 r
+  gain_offset_u/u_gain_full/genblk1[3].u_gain_estimation/acumm_q_reg[0]/Q (sky130_fd_sc_hd__dfxtp_4)
+                                                   0.39      1.11 f
+  gain_offset_u/u_gain_full/genblk1[3].u_gain_estimation/add_41/ctmi_3359/Y (sky130_fd_sc_hd__nand2_1)
+                                                   0.09      1.20 r
+  phfnr_buf_10970/Y (sky130_fd_sc_hd__inv_1)       0.06      1.25 f
+  A9261/COUT (sky130_fd_sc_hd__fa_1)               0.36      1.62 f
+  A8953/COUT (sky130_fd_sc_hd__fah_1)              0.28      1.90 f
+  A8539/COUT (sky130_fd_sc_hd__fa_1)               0.39      2.29 f
+  A8959/COUT (sky130_fd_sc_hd__fa_1)               0.42      2.71 f
+  A8545/COUT (sky130_fd_sc_hd__fah_1)              0.28      2.99 f
+  A8965/COUT (sky130_fd_sc_hd__fa_1)               0.41      3.40 f
+  A8547/COUT (sky130_fd_sc_hd__fa_2)               0.34      3.73 f
+  copt_gre_mt_inst_14796/X (sky130_fd_sc_hd__buf_4)
+                                                   0.20      3.94 f
+  A8971/COUT (sky130_fd_sc_hd__fa_2)               0.39      4.33 f
+  A8549/COUT (sky130_fd_sc_hd__fa_1)               0.41      4.73 f
+  A8973/COUT (sky130_fd_sc_hd__fa_1)               0.40      5.13 f
+  A8551/COUT (sky130_fd_sc_hd__fa_1)               0.41      5.54 f
+  A8977/COUT (sky130_fd_sc_hd__fa_1)               0.39      5.93 f
+  A8553/COUT (sky130_fd_sc_hd__fa_1)               0.40      6.33 f
+  A8979/COUT (sky130_fd_sc_hd__fa_1)               0.42      6.75 f
+  A8555/COUT (sky130_fd_sc_hd__fa_1)               0.43      7.18 f
+  A8981/COUT (sky130_fd_sc_hd__fa_1)               0.41      7.58 f
+  A8557/COUT (sky130_fd_sc_hd__fa_1)               0.39      7.98 f
+  A8983/COUT (sky130_fd_sc_hd__fa_1)               0.40      8.38 f
+  A8559/COUT (sky130_fd_sc_hd__fa_1)               0.40      8.78 f
+  A8985/COUT (sky130_fd_sc_hd__fa_2)               0.39      9.16 f
+  gain_offset_u/u_gain_full/genblk1[3].u_gain_estimation/add_41/ctmi_3337/Y (sky130_fd_sc_hd__nand2_1)
+                                                   0.11      9.28 r
+  gain_offset_u/u_gain_full/genblk1[3].u_gain_estimation/add_41/ctmi_3336/Y (sky130_fd_sc_hd__nor2b_1)
+                                                   0.09      9.36 f
+  gain_offset_u/u_gain_full/genblk1[3].u_gain_estimation/add_41/ctmi_3335/Y (sky130_fd_sc_hd__nand2_2)
+                                                   0.09      9.46 r
+  gain_offset_u/u_gain_full/genblk1[3].u_gain_estimation/add_41/ctmi_3334/Y (sky130_fd_sc_hd__nor2b_2)
+                                                   0.07      9.53 f
+  gain_offset_u/u_gain_full/genblk1[3].u_gain_estimation/add_41/ctmi_3333/Y (sky130_fd_sc_hd__nand2_2)
+                                                   0.10      9.62 r
+  gain_offset_u/u_gain_full/genblk1[3].u_gain_estimation/add_41/ctmi_3332/Y (sky130_fd_sc_hd__nor2b_1)
+                                                   0.07      9.70 f
+  gain_offset_u/u_gain_full/genblk1[3].u_gain_estimation/add_41/ctmi_3331/Y (sky130_fd_sc_hd__nand2_1)
+                                                   0.14      9.83 r
+  gain_offset_u/u_gain_full/genblk1[3].u_gain_estimation/add_41/ctmi_3330/Y (sky130_fd_sc_hd__nor2b_1)
+                                                   0.09      9.92 f
+  ctmi_6078/X (sky130_fd_sc_hd__o2bb2a_2)          0.28     10.20 f
+  A7962/X (sky130_fd_sc_hd__a22o_1)                0.23     10.44 f
+  gain_offset_u/u_gain_full/SEQMAP_INST_7120/X (sky130_fd_sc_hd__and2_1)
+                                                   0.13     10.57 f
+  gain_offset_u/u_gain_full/genblk1[3].u_gain_estimation/acumm_q_reg[29]/D (sky130_fd_sc_hd__dfxtp_4)
+                                                   0.00     10.57 f
+  data arrival time                                         10.57
+
+  clock clk (rise edge)                           10.00     10.00
+  clock network delay (propagated)                 0.90     10.90
+  gain_offset_u/u_gain_full/genblk1[3].u_gain_estimation/acumm_q_reg[29]/CLK (sky130_fd_sc_hd__dfxtp_4)
+                                                   0.00     10.90 r
+  clock uncertainty                               -0.25     10.65
+  library setup time                              -0.06     10.59
+  data required time                                        10.59
+  ------------------------------------------------------------------------
+  data required time                                        10.59
+  data arrival time                                        -10.57
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.02
+
+
+
+  Startpoint: gain_offset_u/u_gain_full/genblk1[1].u_gain_correction/error_q_reg[6] (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gain_offset_u/u_gain_full/genblk1[1].u_gain_correction/g_coeff_q_reg[9] (rising edge-triggered flip-flop clocked by clk)
+  Mode: default
+  Corner: default
+  Scenario: default
+  Path Group: clk
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 1.21      1.21
+
+  gain_offset_u/u_gain_full/genblk1[1].u_gain_correction/error_q_reg[6]/CLK (sky130_fd_sc_hd__dfxtp_4)
+                                                   0.00      1.21 r
+  gain_offset_u/u_gain_full/genblk1[1].u_gain_correction/error_q_reg[6]/Q (sky130_fd_sc_hd__dfxtp_4)
+                                                   0.39      1.61 f
+  A9449/COUT (sky130_fd_sc_hd__fa_2)               0.39      1.99 f
+  gain_offset_u/u_gain_full/DP_OP_265_59863_62439_J2/U_8/COUT (sky130_fd_sc_hd__fah_1)
+                                                   0.25      2.24 f
+  gain_offset_u/u_gain_full/DP_OP_265_59863_62439_J2/U_11/COUT (sky130_fd_sc_hd__fah_1)
+                                                   0.27      2.52 f
+  gain_offset_u/u_gain_full/DP_OP_265_59863_62439_J2/U_13/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.37      2.89 f
+  gain_offset_u/u_gain_full/DP_OP_265_59863_62439_J2/U_16/COUT (sky130_fd_sc_hd__fah_1)
+                                                   0.27      3.16 f
+  gain_offset_u/u_gain_full/DP_OP_265_59863_62439_J2/U_18/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.37      3.53 f
+  gain_offset_u/u_gain_full/DP_OP_265_59863_62439_J2/U_21/COUT (sky130_fd_sc_hd__fah_1)
+                                                   0.30      3.83 f
+  ctmTdsLR_1_13030/Y (sky130_fd_sc_hd__o21ai_1)    0.10      3.92 r
+  ctmTdsLR_3_13032/Y (sky130_fd_sc_hd__nand2_1)    0.07      4.00 f
+  gain_offset_u/u_gain_full/DP_OP_265_59863_62439_J2/U_26/COUT (sky130_fd_sc_hd__fah_1)
+                                                   0.30      4.30 f
+  gain_offset_u/u_gain_full/DP_OP_265_59863_62439_J2/U_28/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.39      4.69 f
+  gain_offset_u/u_gain_full/DP_OP_265_59863_62439_J2/U_31/COUT (sky130_fd_sc_hd__fah_1)
+                                                   0.27      4.97 f
+  gain_offset_u/u_gain_full/DP_OP_265_59863_62439_J2/U_33/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.40      5.36 f
+  gain_offset_u/u_gain_full/DP_OP_265_59863_62439_J2/U_36/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.39      5.75 f
+  gain_offset_u/u_gain_full/DP_OP_265_59863_62439_J2/U_38/COUT (sky130_fd_sc_hd__fah_1)
+                                                   0.27      6.02 f
+  gain_offset_u/u_gain_full/DP_OP_265_59863_62439_J2/U_41/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.38      6.40 f
+  gain_offset_u/u_gain_full/DP_OP_265_59863_62439_J2/U_43/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.37      6.77 f
+  gain_offset_u/u_gain_full/DP_OP_265_59863_62439_J2/U_46/COUT (sky130_fd_sc_hd__fah_1)
+                                                   0.27      7.05 f
+  gain_offset_u/u_gain_full/DP_OP_265_59863_62439_J2/U_48/COUT (sky130_fd_sc_hd__fa_2)
+                                                   0.35      7.39 f
+  gain_offset_u/u_gain_full/DP_OP_265_59863_62439_J2/U_51/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.37      7.76 f
+  A9585/COUT (sky130_fd_sc_hd__fah_1)              0.27      8.03 f
+  A9586/COUT (sky130_fd_sc_hd__fa_1)               0.39      8.43 f
+  A9583/COUT (sky130_fd_sc_hd__fa_1)               0.39      8.82 f
+  ctmi_6093/Y (sky130_fd_sc_hd__a2bb2oi_1)         0.25      9.07 r
+  ctmi_6092/Y (sky130_fd_sc_hd__xnor2_2)           0.18      9.26 r
+  gain_offset_u/u_gain_full/ctmi_15687/X (sky130_fd_sc_hd__o31a_1)
+                                                   0.19      9.45 r
+  ctmi_6095/X (sky130_fd_sc_hd__or3_1)             0.16      9.61 r
+  phfnr_buf_11103/Y (sky130_fd_sc_hd__clkinv_4)    0.24      9.86 f
+  A7855/X (sky130_fd_sc_hd__a22o_2)                0.35     10.20 f
+  gain_offset_u/u_gain_full/SEQMAP_INST_5446/X (sky130_fd_sc_hd__and2_1)
+                                                   0.15     10.35 f
+  gain_offset_u/u_gain_full/genblk1[1].u_gain_correction/g_coeff_q_reg[9]/D (sky130_fd_sc_hd__dfxbp_1)
+                                                   0.00     10.35 f
+  data arrival time                                         10.35
+
+  clock clk (rise edge)                           10.00     10.00
+  clock network delay (propagated)                 0.70     10.70
+  gain_offset_u/u_gain_full/genblk1[1].u_gain_correction/g_coeff_q_reg[9]/CLK (sky130_fd_sc_hd__dfxbp_1)
+                                                   0.00     10.70 r
+  clock uncertainty                               -0.25     10.45
+  library setup time                              -0.07     10.38
+  data required time                                        10.38
+  ------------------------------------------------------------------------
+  data required time                                        10.38
+  data arrival time                                        -10.35
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.02
+
+
+
+  Startpoint: gain_offset_u/u_gain_full/genblk1[0].u_gain_estimation/acumm_q_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gain_offset_u/u_gain_full/genblk1[0].u_gain_estimation/acumm_q_reg[29] (rising edge-triggered flip-flop clocked by clk)
+  Mode: default
+  Corner: default
+  Scenario: default
+  Path Group: clk
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 1.24      1.24
+
+  gain_offset_u/u_gain_full/genblk1[0].u_gain_estimation/acumm_q_reg[0]/CLK (sky130_fd_sc_hd__dfxtp_4)
+                                                   0.00      1.24 r
+  gain_offset_u/u_gain_full/genblk1[0].u_gain_estimation/acumm_q_reg[0]/Q (sky130_fd_sc_hd__dfxtp_4)
+                                                   0.40      1.64 f
+  gain_offset_u/u_gain_full/genblk1[0].u_gain_estimation/add_41/ctmi_3725/Y (sky130_fd_sc_hd__nand2_1)
+                                                   0.12      1.76 r
+  phfnr_buf_10963/Y (sky130_fd_sc_hd__inv_1)       0.06      1.82 f
+  A9339/COUT (sky130_fd_sc_hd__fa_1)               0.36      2.18 f
+  A8941/COUT (sky130_fd_sc_hd__fah_1)              0.27      2.44 f
+  A8563/COUT (sky130_fd_sc_hd__fa_1)               0.38      2.82 f
+  A8937/COUT (sky130_fd_sc_hd__fa_1)               0.38      3.20 f
+  A8561/COUT (sky130_fd_sc_hd__fah_1)              0.30      3.50 f
+  A8929/COUT (sky130_fd_sc_hd__fa_1)               0.39      3.89 f
+  A8625/COUT (sky130_fd_sc_hd__fa_1)               0.41      4.30 f
+  A8927/COUT (sky130_fd_sc_hd__fa_1)               0.39      4.69 f
+  A8631/COUT (sky130_fd_sc_hd__fa_1)               0.39      5.08 f
+  A8901/COUT (sky130_fd_sc_hd__fa_1)               0.38      5.46 f
+  A8633/COUT (sky130_fd_sc_hd__fa_1)               0.41      5.87 f
+  A9025/COUT (sky130_fd_sc_hd__fa_1)               0.39      6.26 f
+  A8635/COUT (sky130_fd_sc_hd__fa_1)               0.39      6.65 f
+  A9029/COUT (sky130_fd_sc_hd__fa_1)               0.39      7.05 f
+  A8641/COUT (sky130_fd_sc_hd__fa_1)               0.40      7.44 f
+  A9031/COUT (sky130_fd_sc_hd__fa_1)               0.39      7.83 f
+  A8647/COUT (sky130_fd_sc_hd__fa_1)               0.38      8.22 f
+  A9033/COUT (sky130_fd_sc_hd__fa_1)               0.38      8.60 f
+  A8653/COUT (sky130_fd_sc_hd__fa_1)               0.38      8.98 f
+  A9035/COUT (sky130_fd_sc_hd__fah_1)              0.29      9.27 f
+  gain_offset_u/u_gain_full/genblk1[0].u_gain_estimation/add_41/ctmi_3703/Y (sky130_fd_sc_hd__nand2_1)
+                                                   0.15      9.42 r
+  gain_offset_u/u_gain_full/genblk1[0].u_gain_estimation/add_41/ctmi_3702/Y (sky130_fd_sc_hd__nor2b_2)
+                                                   0.08      9.51 f
+  gain_offset_u/u_gain_full/genblk1[0].u_gain_estimation/add_41/ctmi_3701/Y (sky130_fd_sc_hd__nand2_2)
+                                                   0.09      9.60 r
+  gain_offset_u/u_gain_full/genblk1[0].u_gain_estimation/add_41/ctmi_3700/Y (sky130_fd_sc_hd__nor2b_1)
+                                                   0.08      9.68 f
+  gain_offset_u/u_gain_full/genblk1[0].u_gain_estimation/add_41/ctmi_3699/Y (sky130_fd_sc_hd__nand2_2)
+                                                   0.09      9.76 r
+  gain_offset_u/u_gain_full/genblk1[0].u_gain_estimation/add_41/ctmi_3698/Y (sky130_fd_sc_hd__nor2b_2)
+                                                   0.08      9.84 f
+  gain_offset_u/u_gain_full/genblk1[0].u_gain_estimation/add_41/ctmi_3697/Y (sky130_fd_sc_hd__nand2_1)
+                                                   0.12      9.96 r
+  gain_offset_u/u_gain_full/genblk1[0].u_gain_estimation/add_41/ctmi_3696/Y (sky130_fd_sc_hd__nor2b_2)
+                                                   0.07     10.03 f
+  ctmi_6060/Y (sky130_fd_sc_hd__a2bb2oi_2)         0.14     10.18 f
+  A7963/X (sky130_fd_sc_hd__a22o_1)                0.25     10.43 f
+  gain_offset_u/u_gain_full/SEQMAP_INST_6109/X (sky130_fd_sc_hd__and2_1)
+                                                   0.13     10.56 f
+  gain_offset_u/u_gain_full/genblk1[0].u_gain_estimation/acumm_q_reg[29]/D (sky130_fd_sc_hd__dfxtp_4)
+                                                   0.00     10.56 f
+  data arrival time                                         10.56
+
+  clock clk (rise edge)                           10.00     10.00
+  clock network delay (propagated)                 0.90     10.90
+  gain_offset_u/u_gain_full/genblk1[0].u_gain_estimation/acumm_q_reg[29]/CLK (sky130_fd_sc_hd__dfxtp_4)
+                                                   0.00     10.90 r
+  clock uncertainty                               -0.25     10.65
+  library setup time                              -0.06     10.59
+  data required time                                        10.59
+  ------------------------------------------------------------------------
+  data required time                                        10.59
+  data arrival time                                        -10.56
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.03
+
+
+
+  Startpoint: gain_offset_u/u_gain_full/genblk1[0].u_gain_correction/g_coeff_q_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gain_offset_u/u_gain_full/genblk1[0].u_gain_correction/g_coeff_q_reg[19] (rising edge-triggered flip-flop clocked by clk)
+  Mode: default
+  Corner: default
+  Scenario: default
+  Path Group: clk
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 1.34      1.34
+
+  gain_offset_u/u_gain_full/genblk1[0].u_gain_correction/g_coeff_q_reg[0]/CLK (sky130_fd_sc_hd__dfxtp_4)
+                                                   0.00      1.34 r
+  gain_offset_u/u_gain_full/genblk1[0].u_gain_correction/g_coeff_q_reg[0]/Q (sky130_fd_sc_hd__dfxtp_4)
+                                                   0.40      1.74 f
+  A9446/COUT (sky130_fd_sc_hd__fa_1)               0.38      2.12 f
+  gain_offset_u/u_gain_full/DP_OP_264_59863_62439_J2/U_8/COUT (sky130_fd_sc_hd__fah_1)
+                                                   0.27      2.38 f
+  gain_offset_u/u_gain_full/DP_OP_264_59863_62439_J2/U_11/COUT (sky130_fd_sc_hd__fah_1)
+                                                   0.29      2.67 f
+  gain_offset_u/u_gain_full/DP_OP_264_59863_62439_J2/U_13/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.42      3.10 f
+  ctmTdsLR_1_12709/X (sky130_fd_sc_hd__maj3_2)     0.33      3.43 f
+  gain_offset_u/u_gain_full/DP_OP_264_59863_62439_J2/U_18/COUT (sky130_fd_sc_hd__fa_2)
+                                                   0.35      3.78 f
+  gain_offset_u/u_gain_full/DP_OP_264_59863_62439_J2/U_21/COUT (sky130_fd_sc_hd__fa_2)
+                                                   0.37      4.14 f
+  ctmTdsLR_1_13025/Y (sky130_fd_sc_hd__o21ai_1)    0.10      4.24 r
+  ctmTdsLR_3_13027/Y (sky130_fd_sc_hd__nand2_1)    0.08      4.32 f
+  gain_offset_u/u_gain_full/DP_OP_264_59863_62439_J2/U_26/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.37      4.69 f
+  gain_offset_u/u_gain_full/DP_OP_264_59863_62439_J2/U_28/COUT (sky130_fd_sc_hd__fah_1)
+                                                   0.26      4.95 f
+  gain_offset_u/u_gain_full/DP_OP_264_59863_62439_J2/U_31/COUT (sky130_fd_sc_hd__fah_1)
+                                                   0.27      5.22 f
+  gain_offset_u/u_gain_full/DP_OP_264_59863_62439_J2/U_33/COUT (sky130_fd_sc_hd__fa_2)
+                                                   0.34      5.56 f
+  gain_offset_u/u_gain_full/DP_OP_264_59863_62439_J2/U_36/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.36      5.92 f
+  gain_offset_u/u_gain_full/DP_OP_264_59863_62439_J2/U_38/COUT (sky130_fd_sc_hd__fah_1)
+                                                   0.26      6.19 f
+  gain_offset_u/u_gain_full/DP_OP_264_59863_62439_J2/U_41/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.38      6.57 f
+  gain_offset_u/u_gain_full/DP_OP_264_59863_62439_J2/U_43/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.37      6.94 f
+  gain_offset_u/u_gain_full/DP_OP_264_59863_62439_J2/U_46/COUT (sky130_fd_sc_hd__fah_1)
+                                                   0.26      7.21 f
+  gain_offset_u/u_gain_full/DP_OP_264_59863_62439_J2/U_48/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.39      7.59 f
+  gain_offset_u/u_gain_full/DP_OP_264_59863_62439_J2/U_51/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.37      7.96 f
+  A9579/COUT (sky130_fd_sc_hd__fah_1)              0.26      8.23 f
+  A9580/COUT (sky130_fd_sc_hd__fa_1)               0.38      8.61 f
+  A9577/COUT (sky130_fd_sc_hd__fa_1)               0.40      9.00 f
+  ctmi_6088/Y (sky130_fd_sc_hd__a2bb2oi_1)         0.17      9.18 f
+  ctmi_6087/Y (sky130_fd_sc_hd__xnor2_1)           0.26      9.44 r
+  gain_offset_u/u_gain_full/ctmi_15635/Y (sky130_fd_sc_hd__a31oi_1)
+                                                   0.07      9.52 f
+  ctmi_6090/X (sky130_fd_sc_hd__or3_1)             0.38      9.89 f
+  ctmi_6089/X (sky130_fd_sc_hd__o2bb2a_1)          0.31     10.20 f
+  gain_offset_u/u_gain_full/SEQMAP_INST_5239/X (sky130_fd_sc_hd__and2_1)
+                                                   0.15     10.35 f
+  gain_offset_u/u_gain_full/genblk1[0].u_gain_correction/g_coeff_q_reg[19]/D (sky130_fd_sc_hd__dfxbp_1)
+                                                   0.00     10.35 f
+  data arrival time                                         10.35
+
+  clock clk (rise edge)                           10.00     10.00
+  clock network delay (propagated)                 0.70     10.70
+  gain_offset_u/u_gain_full/genblk1[0].u_gain_correction/g_coeff_q_reg[19]/CLK (sky130_fd_sc_hd__dfxbp_1)
+                                                   0.00     10.70 r
+  clock uncertainty                               -0.25     10.45
+  library setup time                              -0.07     10.38
+  data required time                                        10.38
+  ------------------------------------------------------------------------
+  data required time                                        10.38
+  data arrival time                                        -10.35
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.03
+
+
+
+  Startpoint: gain_offset_u/u_gain_full/genblk1[0].u_gain_estimation/acumm_q_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gain_offset_u/u_gain_full/genblk1[0].u_gain_estimation/g_estimation_o_reg[23] (rising edge-triggered flip-flop clocked by clk)
+  Mode: default
+  Corner: default
+  Scenario: default
+  Path Group: clk
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 1.24      1.24
+
+  gain_offset_u/u_gain_full/genblk1[0].u_gain_estimation/acumm_q_reg[0]/CLK (sky130_fd_sc_hd__dfxtp_4)
+                                                   0.00      1.24 r
+  gain_offset_u/u_gain_full/genblk1[0].u_gain_estimation/acumm_q_reg[0]/Q (sky130_fd_sc_hd__dfxtp_4)
+                                                   0.40      1.64 f
+  gain_offset_u/u_gain_full/genblk1[0].u_gain_estimation/add_41/ctmi_3725/Y (sky130_fd_sc_hd__nand2_1)
+                                                   0.12      1.76 r
+  phfnr_buf_10963/Y (sky130_fd_sc_hd__inv_1)       0.06      1.82 f
+  A9339/COUT (sky130_fd_sc_hd__fa_1)               0.36      2.18 f
+  A8941/COUT (sky130_fd_sc_hd__fah_1)              0.27      2.44 f
+  A8563/COUT (sky130_fd_sc_hd__fa_1)               0.38      2.82 f
+  A8937/COUT (sky130_fd_sc_hd__fa_1)               0.38      3.20 f
+  A8561/COUT (sky130_fd_sc_hd__fah_1)              0.30      3.50 f
+  A8929/COUT (sky130_fd_sc_hd__fa_1)               0.39      3.89 f
+  A8625/COUT (sky130_fd_sc_hd__fa_1)               0.41      4.30 f
+  A8927/COUT (sky130_fd_sc_hd__fa_1)               0.39      4.69 f
+  A8631/COUT (sky130_fd_sc_hd__fa_1)               0.39      5.08 f
+  A8901/COUT (sky130_fd_sc_hd__fa_1)               0.38      5.46 f
+  A8633/COUT (sky130_fd_sc_hd__fa_1)               0.41      5.87 f
+  A9025/COUT (sky130_fd_sc_hd__fa_1)               0.39      6.26 f
+  A8635/COUT (sky130_fd_sc_hd__fa_1)               0.39      6.65 f
+  A9029/COUT (sky130_fd_sc_hd__fa_1)               0.39      7.05 f
+  A8641/COUT (sky130_fd_sc_hd__fa_1)               0.40      7.44 f
+  A9031/COUT (sky130_fd_sc_hd__fa_1)               0.39      7.83 f
+  A8647/COUT (sky130_fd_sc_hd__fa_1)               0.38      8.22 f
+  A9033/COUT (sky130_fd_sc_hd__fa_1)               0.38      8.60 f
+  A8653/COUT (sky130_fd_sc_hd__fa_1)               0.38      8.98 f
+  A9035/COUT (sky130_fd_sc_hd__fah_1)              0.29      9.27 f
+  gain_offset_u/u_gain_full/genblk1[0].u_gain_estimation/add_41/ctmi_3703/Y (sky130_fd_sc_hd__nand2_1)
+                                                   0.15      9.42 r
+  gain_offset_u/u_gain_full/genblk1[0].u_gain_estimation/add_41/ctmi_3702/Y (sky130_fd_sc_hd__nor2b_2)
+                                                   0.08      9.51 f
+  gain_offset_u/u_gain_full/genblk1[0].u_gain_estimation/add_41/ctmi_3701/Y (sky130_fd_sc_hd__nand2_2)
+                                                   0.09      9.60 r
+  gain_offset_u/u_gain_full/genblk1[0].u_gain_estimation/add_41/ctmi_3700/Y (sky130_fd_sc_hd__nor2b_1)
+                                                   0.08      9.68 f
+  gain_offset_u/u_gain_full/genblk1[0].u_gain_estimation/add_41/ctmi_3699/Y (sky130_fd_sc_hd__nand2_2)
+                                                   0.09      9.76 r
+  gain_offset_u/u_gain_full/genblk1[0].u_gain_estimation/add_41/ctmi_3698/Y (sky130_fd_sc_hd__nor2b_2)
+                                                   0.08      9.84 f
+  gain_offset_u/u_gain_full/genblk1[0].u_gain_estimation/add_41/ctmi_3697/Y (sky130_fd_sc_hd__nand2_1)
+                                                   0.12      9.96 r
+  gain_offset_u/u_gain_full/genblk1[0].u_gain_estimation/add_41/ctmi_3696/Y (sky130_fd_sc_hd__nor2b_2)
+                                                   0.07     10.03 f
+  gain_offset_u/u_gain_full/genblk1[0].u_gain_estimation/add_41/ctmi_3695/Y (sky130_fd_sc_hd__nand2_1)
+                                                   0.10     10.14 r
+  gain_offset_u/u_gain_full/genblk1[0].u_gain_estimation/add_41/ctmi_3694/Y (sky130_fd_sc_hd__xnor2_1)
+                                                   0.09     10.23 f
+  A7976/X (sky130_fd_sc_hd__o22a_1)                0.20     10.43 f
+  gain_offset_u/u_gain_full/SEQMAP_INST_5863/X (sky130_fd_sc_hd__and2_1)
+                                                   0.13     10.56 f
+  gain_offset_u/u_gain_full/genblk1[0].u_gain_estimation/g_estimation_o_reg[23]/D (sky130_fd_sc_hd__dfxtp_4)
+                                                   0.00     10.56 f
+  data arrival time                                         10.56
+
+  clock clk (rise edge)                           10.00     10.00
+  clock network delay (propagated)                 0.90     10.90
+  gain_offset_u/u_gain_full/genblk1[0].u_gain_estimation/g_estimation_o_reg[23]/CLK (sky130_fd_sc_hd__dfxtp_4)
+                                                   0.00     10.90 r
+  clock uncertainty                               -0.25     10.65
+  library setup time                              -0.06     10.59
+  data required time                                        10.59
+  ------------------------------------------------------------------------
+  data required time                                        10.59
+  data arrival time                                        -10.56
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.03
+
+
+
+  Startpoint: gain_offset_u/u_gain_full/genblk1[3].u_gain_estimation/filter_q_reg[4] (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gain_offset_u/u_gain_full/genblk1[3].u_gain_estimation/power_q_reg[20] (rising edge-triggered flip-flop clocked by clk)
+  Mode: default
+  Corner: default
+  Scenario: default
+  Path Group: clk
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.90      0.90
+
+  gain_offset_u/u_gain_full/genblk1[3].u_gain_estimation/filter_q_reg[4]/CLK (sky130_fd_sc_hd__dfxtp_4)
+                                                   0.00      0.90 r
+  gain_offset_u/u_gain_full/genblk1[3].u_gain_estimation/filter_q_reg[4]/Q (sky130_fd_sc_hd__dfxtp_4)
+                                                   0.41      1.31 f
+  HFSBUF_685_12243/X (sky130_fd_sc_hd__buf_8)      0.12      1.43 f
+  gain_offset_u/u_gain_full/DP_OP_263_59322_62439_J2/ctmi_2218/X (sky130_fd_sc_hd__and2_1)
+                                                   0.67      2.10 f
+  ctmi_12015/X (sky130_fd_sc_hd__and2_1)           0.18      2.28 f
+  gain_offset_u/u_gain_full/DP_OP_263_59322_62439_J2/U_365/SUM (sky130_fd_sc_hd__fa_1)
+                                                   0.49      2.77 f
+  ctmTdsLR_2_12817/Y (sky130_fd_sc_hd__a22oi_1)    0.19      2.96 r
+  ctmTdsLR_1_13052/Y (sky130_fd_sc_hd__nand2_1)    0.07      3.03 f
+  ctmTdsLR_2_13053/X (sky130_fd_sc_hd__maj3_1)     0.37      3.40 f
+  ctmTdsLR_1_13061/X (sky130_fd_sc_hd__maj3_1)     0.40      3.79 f
+  ctmTdsLR_1_13082/X (sky130_fd_sc_hd__o21a_1)     0.14      3.93 f
+  A11708/Y (sky130_fd_sc_hd__a21oi_2)              0.16      4.09 r
+  A11711/X (sky130_fd_sc_hd__a2bb2o_1)             0.37      4.47 f
+  A8879/COUT (sky130_fd_sc_hd__fa_2)               0.44      4.91 f
+  A11639/Y (sky130_fd_sc_hd__o211ai_2)             0.23      5.14 r
+  A11642/Y (sky130_fd_sc_hd__a31oi_1)              0.13      5.27 f
+  ZBUF_2_inst_13602/X (sky130_fd_sc_hd__clkbuf_1)
+                                                   0.13      5.40 f
+  A8891/COUT (sky130_fd_sc_hd__fa_1)               0.51      5.91 f
+  A11723/Y (sky130_fd_sc_hd__nand3b_1)             0.21      6.12 f
+  A11725/Y (sky130_fd_sc_hd__o2111ai_1)            0.10      6.23 r
+  HFSBUF_32_12578/X (sky130_fd_sc_hd__buf_4)       0.16      6.39 r
+  A11726/Y (sky130_fd_sc_hd__nand2_2)              0.09      6.48 f
+  A8689/COUT (sky130_fd_sc_hd__fa_1)               0.55      7.03 f
+  A8859/COUT (sky130_fd_sc_hd__fa_1)               0.48      7.51 f
+  A8685/COUT (sky130_fd_sc_hd__fa_1)               0.52      8.03 f
+  A11655/Y (sky130_fd_sc_hd__o211ai_2)             0.23      8.26 r
+  A11658/Y (sky130_fd_sc_hd__a31oi_1)              0.17      8.42 f
+  A8743/COUT (sky130_fd_sc_hd__fa_1)               0.54      8.97 f
+  A11763/Y (sky130_fd_sc_hd__o211ai_2)             0.22      9.19 r
+  A11765/X (sky130_fd_sc_hd__and3_1)               0.21      9.40 r
+  A11766/Y (sky130_fd_sc_hd__nor2_1)               0.07      9.47 f
+  A8909/COUT (sky130_fd_sc_hd__fa_1)               0.44      9.90 f
+  ctmTdsLR_1_14575/Y (sky130_fd_sc_hd__xnor2_1)    0.15     10.05 f
+  A7990/X (sky130_fd_sc_hd__o22a_1)                0.17     10.22 f
+  gain_offset_u/u_gain_full/SEQMAP_INST_7054/X (sky130_fd_sc_hd__and2_1)
+                                                   0.13     10.36 f
+  gain_offset_u/u_gain_full/genblk1[3].u_gain_estimation/power_q_reg[20]/D (sky130_fd_sc_hd__dfxtp_4)
+                                                   0.00     10.36 f
+  data arrival time                                         10.36
+
+  clock clk (rise edge)                           10.00     10.00
+  clock network delay (propagated)                 0.72     10.72
+  gain_offset_u/u_gain_full/genblk1[3].u_gain_estimation/power_q_reg[20]/CLK (sky130_fd_sc_hd__dfxtp_4)
+                                                   0.00     10.72 r
+  clock uncertainty                               -0.25     10.47
+  library setup time                              -0.07     10.40
+  data required time                                        10.40
+  ------------------------------------------------------------------------
+  data required time                                        10.40
+  data arrival time                                        -10.36
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.04
+
+
+
+  Startpoint: gain_offset_u/u_offset_full/genblk1[2].u_offset_correction/error_q_reg[11] (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gain_offset_u/u_offset_full/genblk1[2].u_offset_correction/o_coeff_q_reg[7] (rising edge-triggered flip-flop clocked by clk)
+  Mode: default
+  Corner: default
+  Scenario: default
+  Path Group: clk
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.74      0.74
+
+  gain_offset_u/u_offset_full/genblk1[2].u_offset_correction/error_q_reg[11]/CLK (sky130_fd_sc_hd__dfxtp_4)
+                                                   0.00      0.74 r
+  gain_offset_u/u_offset_full/genblk1[2].u_offset_correction/error_q_reg[11]/Q (sky130_fd_sc_hd__dfxtp_4)
+                                                   0.42      1.16 f
+  A9419/COUT (sky130_fd_sc_hd__fa_1)               0.44      1.60 f
+  DP_OP_395_12101_62747_J1/U_7/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.41      2.01 f
+  DP_OP_395_12101_62747_J1/U_10/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.45      2.46 f
+  DP_OP_395_12101_62747_J1/U_12/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.41      2.88 f
+  DP_OP_395_12101_62747_J1/U_15/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.39      3.26 f
+  DP_OP_395_12101_62747_J1/U_17/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.40      3.66 f
+  DP_OP_395_12101_62747_J1/U_20/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.39      4.05 f
+  DP_OP_395_12101_62747_J1/U_22/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.50      4.56 f
+  copt_gre_mt_inst_14883/X (sky130_fd_sc_hd__buf_2)
+                                                   0.24      4.80 f
+  DP_OP_395_12101_62747_J1/U_25/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.40      5.20 f
+  DP_OP_395_12101_62747_J1/U_27/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.44      5.64 f
+  DP_OP_395_12101_62747_J1/U_30/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.40      6.05 f
+  DP_OP_395_12101_62747_J1/U_32/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.39      6.44 f
+  DP_OP_395_12101_62747_J1/U_35/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.39      6.83 f
+  DP_OP_395_12101_62747_J1/U_37/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.39      7.22 f
+  DP_OP_395_12101_62747_J1/U_40/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.40      7.61 f
+  DP_OP_395_12101_62747_J1/U_42/COUT (sky130_fd_sc_hd__fa_1)
+                                                   0.39      8.01 f
+  A9637/COUT (sky130_fd_sc_hd__fa_1)               0.39      8.39 f
+  A9634/COUT (sky130_fd_sc_hd__fa_1)               0.39      8.79 f
+  A8168/Y (sky130_fd_sc_hd__nor2_1)                0.15      8.94 r
+  A7521/X (sky130_fd_sc_hd__o2bb2a_2)              0.24      9.18 f
+  DP_OP_395_12101_62747_J1/ctmi_20083/Y (sky130_fd_sc_hd__a21oi_1)
+                                                   0.14      9.32 r
+  ctmi_19198/Y (sky130_fd_sc_hd__nor2_1)           0.09      9.41 f
+  ctmi_6026/Y (sky130_fd_sc_hd__nand2b_1)          0.16      9.58 r
+  phfnr_buf_11100/Y (sky130_fd_sc_hd__clkinv_4)    0.21      9.79 f
+  A7689/X (sky130_fd_sc_hd__a22o_1)                0.36     10.15 f
+  SEQMAP_INST_9830/X (sky130_fd_sc_hd__and2_1)     0.14     10.28 f
+  gain_offset_u/u_offset_full/genblk1[2].u_offset_correction/o_coeff_q_reg[7]/D (sky130_fd_sc_hd__dfxtp_4)
+                                                   0.00     10.28 f
+  data arrival time                                         10.28
+
+  clock clk (rise edge)                           10.00     10.00
+  clock network delay (propagated)                 0.64     10.64
+  gain_offset_u/u_offset_full/genblk1[2].u_offset_correction/o_coeff_q_reg[7]/CLK (sky130_fd_sc_hd__dfxtp_4)
+                                                   0.00     10.64 r
+  clock uncertainty                               -0.25     10.39
+  library setup time                              -0.06     10.33
+  data required time                                        10.33
+  ------------------------------------------------------------------------
+  data required time                                        10.33
+  data arrival time                                        -10.28
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.04
+
+
+1

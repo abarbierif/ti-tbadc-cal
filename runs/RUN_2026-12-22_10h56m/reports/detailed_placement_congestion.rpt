@@ -1,0 +1,17 @@
+Warning: The congestion map is out dated. Specify -rerun_global_router option to regenerate one.
+
+****************************************
+Report : congestion
+Design : tt_um_ti_tbadc_cal
+Version: X-2025.06-SP2
+Date   : Tue Dec 22 11:04:02 2026
+****************************************
+
+Layer     |    overflow     |              # GRCs has
+Name      |  total  |  max  | overflow (%)      | max overflow
+---------------------------------------------------------------
+Both Dirs |     369 |    18 |      70  ( 9.36%) |       1
+H routing |     174 |    11 |      53  (14.17%) |       1
+V routing |     195 |    18 |      17  ( 4.55%) |       1
+
+1

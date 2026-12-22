@@ -1,0 +1,78 @@
+****************************************
+Report : power
+        -significant_digits 2
+Design : tt_um_ti_tbadc_cal
+Version: X-2025.06-SP2
+Date   : Tue Dec 22 11:03:57 2026
+****************************************
+Information: Activity propagation will be performed for scenario default.
+Information: Doing activity propagation for mode 'default' and corner 'default' with effort level 'medium'. (POW-024)
+Information: Timer-derived activity data is cached on scenario default (POW-052)
+Infomation: Fast mode activity propagation power.rtl_activity_annotation setup is ignored. Always use accurate mode.
+Information: Running switching activity propagation in scalar mode!
+
+ **** Information : No. of simulation cycles = 7 ****
+Mode: default
+Corner: default
+Scenario: default
+Voltage: 1.80
+Temperature: 25.00
+
+Voltage Unit         : 1V
+Capacitance Unit     : 1pF
+Time Unit            : 1ns
+Temperature Unit     : 1C
+Dynamic Power Unit   : 1nW
+Leakage Power Unit   : 1nW
+
+Switched supply net power scaling:
+scaling for leakage power
+
+Supply nets:
+VPWR (power) probability 1.00 (default)
+VGND (ground) probability 1.00 (default)
+Warning: Power table extrapolation (extrapolation mode) for port CLK on cell skew_estimator_inst/win_done_q_reg for parameter Tinp. Lowest table value = 0.010000, highest table value = 1.500000, value = 0.000000 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port Q on cell skew_estimator_inst/win_done_q_reg for parameter Tinp. Lowest table value = 0.010000, highest table value = 1.500000, value = 0.000000 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port Q_N on cell skew_estimator_inst/win_done_q_reg for parameter Tinp. Lowest table value = 0.010000, highest table value = 1.500000, value = 0.000000 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port CLK on cell frame_buffer_i_inst/genblk1[0].register_inst/dout_reg[6] for parameter Tinp. Lowest table value = 0.010000, highest table value = 1.500000, value = 0.000000 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port Q on cell frame_buffer_i_inst/genblk1[0].register_inst/dout_reg[6] for parameter Tinp. Lowest table value = 0.010000, highest table value = 1.500000, value = 0.000000 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port CLK on cell frame_buffer_o_inst/genblk1[1].register_inst/dout_reg[6] for parameter Tinp. Lowest table value = 0.010000, highest table value = 1.500000, value = 0.000000 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port Q on cell frame_buffer_o_inst/genblk1[1].register_inst/dout_reg[6] for parameter Tinp. Lowest table value = 0.010000, highest table value = 1.500000, value = 0.000000 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port CLK on cell gain_offset_u/u_gain_full/genblk1[1].u_gain_estimation/g_estimation_o_reg[22] for parameter Tinp. Lowest table value = 0.010000, highest table value = 1.500000, value = 0.000000 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port CLK on cell vdl_buffer_o_inst/genblk1[1].register_inst/dout_reg[6] for parameter Tinp. Lowest table value = 0.010000, highest table value = 1.500000, value = 0.000000 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port CLK on cell vdl_buffer_o_inst/genblk1[2].register_inst/dout_reg[6] for parameter Tinp. Lowest table value = 0.010000, highest table value = 1.500000, value = 0.000000 (POW-046)
+Warning: Fall toggles on pin vdl_buffer_o_inst/onehot_shiftreg_inst/dout_reg[1]/Q are impossible given input states; converted to rise toggles. (POW-069)
+Warning: Fall toggles on pin vdl_buffer_o_inst/onehot_shiftreg_inst/dout_reg[0]/Q are impossible given input states; converted to rise toggles. (POW-069)
+Warning: Rise toggles on pin skew_estimator_inst/vdl_code_o_reg[2][7]/Q are impossible given input states; converted to fall toggles. (POW-069)
+Warning: Fall toggles on pin skew_estimator_inst/vdl_code_o_reg[0][6]/Q are impossible given input states; converted to rise toggles. (POW-069)
+Warning: Fall toggles on pin skew_estimator_inst/win_cnt_reg[8]/Q_N are impossible given input states; converted to rise toggles. (POW-069)
+Warning: Fall toggles on pin skew_estimator_inst/win_cnt_reg[7]/Q_N are impossible given input states; converted to rise toggles. (POW-069)
+Warning: Fall toggles on pin skew_estimator_inst/win_cnt_reg[6]/Q_N are impossible given input states; converted to rise toggles. (POW-069)
+Warning: Fall toggles on pin skew_estimator_inst/acc_win_reg[3][16]/Q_N are impossible given input states; converted to rise toggles. (POW-069)
+Warning: Fall toggles on pin skew_estimator_inst/acc_win_reg[3][15]/Q_N are impossible given input states; converted to rise toggles. (POW-069)
+Warning: Fall toggles on pin skew_estimator_inst/acc_win_reg[3][14]/Q_N are impossible given input states; converted to rise toggles. (POW-069)
+
+  Cell Internal Power    = 1.85e+06 nW ( 94.4%)
+  Net Switching Power    = 1.09e+05 nW (  5.6%)
+Total Dynamic Power      = 1.96e+06 nW (100.0%)
+
+Cell Leakage Power       = 5.22e+01 nW
+
+
+  Attributes
+  ----------
+      u  -  User defined power group
+      i  -  Includes clock pin internal power
+
+Power Group         Internal Power        Switching Power          Leakage Power            Total Power    (   %  )    Attrs
+-----------------------------------------------------------------------------------------------------------------------------
+io_pad                    0.00e+00               0.00e+00               0.00e+00               0.00e+00    (  0.0%)         
+memory                    0.00e+00               0.00e+00               0.00e+00               0.00e+00    (  0.0%)         
+black_box                 0.00e+00               0.00e+00               0.00e+00               0.00e+00    (  0.0%)         
+clock_network             1.79e+06               0.00e+00               0.00e+00               1.79e+06    ( 91.7%)        i
+register                  1.02e+04               1.07e+04               1.53e+01               2.10e+04    (  1.1%)         
+sequential                0.00e+00               0.00e+00               0.00e+00               0.00e+00    (  0.0%)         
+combinational             4.41e+04               9.81e+04               3.69e+01               1.42e+05    (  7.3%)         
+-----------------------------------------------------------------------------------------------------------------------------
+Total                     1.85e+06 nW            1.09e+05 nW            5.22e+01 nW            1.96e+06 nW
+1

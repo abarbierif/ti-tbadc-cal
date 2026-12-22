@@ -1,0 +1,331 @@
+****************************************
+Report : reference
+Design : tt_um_ti_tbadc_cal
+Version: X-2025.06-SP2
+Date   : Tue Dec 22 10:58:24 2026
+****************************************
+
+Attributes
+    b - black-box (unknown)
+    h - hierarchical
+    n - noncombinational
+    u - contains unmapped logic
+    E - extracted timing model
+    Q - Quick timing model (QTM)
+    s - synthetic operator
+
+
+Reference          Library       Unit Area   Count    Total Area   Attributes
+--------------------------------------------------------------------------------
+sky130_fd_sc_hd__a211o_1
+                   sky130_fd_sc_hd
+                                      8.76       2         17.52   
+sky130_fd_sc_hd__a211oi_1
+                   sky130_fd_sc_hd
+                                      7.51       4         30.03   
+sky130_fd_sc_hd__a21bo_2
+                   sky130_fd_sc_hd
+                                     10.01       3         30.03   
+sky130_fd_sc_hd__a21boi_1
+                   sky130_fd_sc_hd
+                                      7.51      12         90.09   
+sky130_fd_sc_hd__a21o_1
+                   sky130_fd_sc_hd
+                                      7.51      26        195.19   
+sky130_fd_sc_hd__a21o_2
+                   sky130_fd_sc_hd
+                                      8.76       3         26.28   
+sky130_fd_sc_hd__a21oi_1
+                   sky130_fd_sc_hd
+                                      5.00     126        630.60   
+sky130_fd_sc_hd__a21oi_2
+                   sky130_fd_sc_hd
+                                      8.76      25        218.96   
+sky130_fd_sc_hd__a221o_1
+                   sky130_fd_sc_hd
+                                     10.01       9         90.09   
+sky130_fd_sc_hd__a221o_2
+                   sky130_fd_sc_hd
+                                     11.26       2         22.52   
+sky130_fd_sc_hd__a221oi_1
+                   sky130_fd_sc_hd
+                                      8.76       1          8.76   
+sky130_fd_sc_hd__a222oi_1
+                   sky130_fd_sc_hd
+                                     10.01      10        100.10   
+sky130_fd_sc_hd__a22o_1
+                   sky130_fd_sc_hd
+                                      8.76     771       6752.73   
+sky130_fd_sc_hd__a22o_2
+                   sky130_fd_sc_hd
+                                     10.01       4         40.04   
+sky130_fd_sc_hd__a22oi_1
+                   sky130_fd_sc_hd
+                                      7.51      74        555.53   
+sky130_fd_sc_hd__a2bb2o_1
+                   sky130_fd_sc_hd
+                                     10.01       5         50.05   
+sky130_fd_sc_hd__a2bb2o_2
+                   sky130_fd_sc_hd
+                                     11.26       5         56.30   
+sky130_fd_sc_hd__a2bb2oi_1
+                   sky130_fd_sc_hd
+                                      8.76      15        131.38   
+sky130_fd_sc_hd__a31oi_1
+                   sky130_fd_sc_hd
+                                      6.26      30        187.68   
+sky130_fd_sc_hd__a31oi_2
+                   sky130_fd_sc_hd
+                                     12.51       3         37.54   
+sky130_fd_sc_hd__a32o_1
+                   sky130_fd_sc_hd
+                                     10.01       3         30.03   
+sky130_fd_sc_hd__a32oi_1
+                   sky130_fd_sc_hd
+                                      8.76       3         26.28   
+sky130_fd_sc_hd__a41o_1
+                   sky130_fd_sc_hd
+                                     10.01       1         10.01   
+sky130_fd_sc_hd__and2_1
+                   sky130_fd_sc_hd
+                                      6.26    2447      15308.43   
+sky130_fd_sc_hd__and2_2
+                   sky130_fd_sc_hd
+                                      7.51       3         22.52   
+sky130_fd_sc_hd__and2_4
+                   sky130_fd_sc_hd
+                                      8.76       3         26.28   
+sky130_fd_sc_hd__and2b_1
+                   sky130_fd_sc_hd
+                                      7.51      38        285.27   
+sky130_fd_sc_hd__and2b_2
+                   sky130_fd_sc_hd
+                                      8.76       2         17.52   
+sky130_fd_sc_hd__and2b_4
+                   sky130_fd_sc_hd
+                                     10.01       2         20.02   
+sky130_fd_sc_hd__and3_1
+                   sky130_fd_sc_hd
+                                      6.26       5         31.28   
+sky130_fd_sc_hd__and3_2
+                   sky130_fd_sc_hd
+                                      7.51       1          7.51   
+sky130_fd_sc_hd__and3b_1
+                   sky130_fd_sc_hd
+                                      8.76       3         26.28   
+sky130_fd_sc_hd__and4b_1
+                   sky130_fd_sc_hd
+                                     10.01       1         10.01   
+sky130_fd_sc_hd__and4bb_2
+                   sky130_fd_sc_hd
+                                     12.51       1         12.51   
+sky130_fd_sc_hd__clkinv_1
+                   sky130_fd_sc_hd
+                                      3.75     106        397.88   
+sky130_fd_sc_hd__clkinv_4
+                   sky130_fd_sc_hd
+                                      8.76       4         35.03   
+sky130_fd_sc_hd__dfxbp_1
+                   sky130_fd_sc_hd
+                                     23.77     190       4516.83   n
+sky130_fd_sc_hd__dfxbp_2
+                   sky130_fd_sc_hd
+                                     26.28      17        446.68   n
+sky130_fd_sc_hd__dfxtp_1
+                   sky130_fd_sc_hd
+                                     20.02     757      15154.53   n
+sky130_fd_sc_hd__dfxtp_2
+                   sky130_fd_sc_hd
+                                     21.27     729      15506.12   n
+sky130_fd_sc_hd__dfxtp_4
+                   sky130_fd_sc_hd
+                                     23.77      71       1687.87   n
+sky130_fd_sc_hd__fa_1
+                   sky130_fd_sc_hd
+                                     20.02    1428      28587.42   
+sky130_fd_sc_hd__fa_2
+                   sky130_fd_sc_hd
+                                     22.52      12        270.26   
+sky130_fd_sc_hd__ha_1
+                   sky130_fd_sc_hd
+                                     12.51     178       2227.14   
+sky130_fd_sc_hd__inv_12
+                   sky130_fd_sc_hd
+                                     16.27       1         16.27   
+sky130_fd_sc_hd__inv_16
+                   sky130_fd_sc_hd
+                                     20.02       1         20.02   
+sky130_fd_sc_hd__inv_2
+                   sky130_fd_sc_hd
+                                      3.75     505       1895.57   
+sky130_fd_sc_hd__inv_4
+                   sky130_fd_sc_hd
+                                      6.26      15         93.84   
+sky130_fd_sc_hd__inv_8
+                   sky130_fd_sc_hd
+                                     11.26       4         45.04   
+sky130_fd_sc_hd__maj3_1
+                   sky130_fd_sc_hd
+                                     10.01      21        210.20   
+sky130_fd_sc_hd__mux2_2
+                   sky130_fd_sc_hd
+                                     11.26       2         22.52   
+sky130_fd_sc_hd__mux2i_1
+                   sky130_fd_sc_hd
+                                     10.01       5         50.05   
+sky130_fd_sc_hd__nand2_1
+                   sky130_fd_sc_hd
+                                      3.75     598       2244.65   
+sky130_fd_sc_hd__nand2_2
+                   sky130_fd_sc_hd
+                                      6.26      14         87.58   
+sky130_fd_sc_hd__nand2b_1
+                   sky130_fd_sc_hd
+                                      6.26      69        431.66   
+sky130_fd_sc_hd__nand3_1
+                   sky130_fd_sc_hd
+                                      5.00      38        190.18   
+sky130_fd_sc_hd__nand3_2
+                   sky130_fd_sc_hd
+                                     10.01       2         20.02   
+sky130_fd_sc_hd__nand3_4
+                   sky130_fd_sc_hd
+                                     17.52       1         17.52   
+sky130_fd_sc_hd__nand3b_1
+                   sky130_fd_sc_hd
+                                      7.51       4         30.03   
+sky130_fd_sc_hd__nand3b_2
+                   sky130_fd_sc_hd
+                                     11.26       1         11.26   
+sky130_fd_sc_hd__nand4_1
+                   sky130_fd_sc_hd
+                                      6.26       5         31.28   
+sky130_fd_sc_hd__nor2_1
+                   sky130_fd_sc_hd
+                                      3.75     247        927.14   
+sky130_fd_sc_hd__nor2_2
+                   sky130_fd_sc_hd
+                                      6.26       4         25.02   
+sky130_fd_sc_hd__nor2_4
+                   sky130_fd_sc_hd
+                                     11.26       8         90.09   
+sky130_fd_sc_hd__nor2_8
+                   sky130_fd_sc_hd
+                                     20.02       3         60.06   
+sky130_fd_sc_hd__nor2b_1
+                   sky130_fd_sc_hd
+                                      6.26      36        225.22   
+sky130_fd_sc_hd__nor3_1
+                   sky130_fd_sc_hd
+                                      5.00      13         65.06   
+sky130_fd_sc_hd__nor3_2
+                   sky130_fd_sc_hd
+                                     10.01       4         40.04   
+sky130_fd_sc_hd__nor3b_1
+                   sky130_fd_sc_hd
+                                      7.51       2         15.01   
+sky130_fd_sc_hd__nor4_2
+                   sky130_fd_sc_hd
+                                     12.51       1         12.51   
+sky130_fd_sc_hd__o2111ai_1
+                   sky130_fd_sc_hd
+                                      8.76       2         17.52   
+sky130_fd_sc_hd__o211ai_1
+                   sky130_fd_sc_hd
+                                      7.51      10         75.07   
+sky130_fd_sc_hd__o21a_1
+                   sky130_fd_sc_hd
+                                      7.51      51        382.87   
+sky130_fd_sc_hd__o21a_2
+                   sky130_fd_sc_hd
+                                      8.76       6         52.55   
+sky130_fd_sc_hd__o21ai_1
+                   sky130_fd_sc_hd
+                                      5.00     172        860.83   
+sky130_fd_sc_hd__o21ai_2
+                   sky130_fd_sc_hd
+                                      8.76      18        157.65   
+sky130_fd_sc_hd__o21ai_4
+                   sky130_fd_sc_hd
+                                     16.27       1         16.27   
+sky130_fd_sc_hd__o21ba_2
+                   sky130_fd_sc_hd
+                                     10.01       1         10.01   
+sky130_fd_sc_hd__o21bai_1
+                   sky130_fd_sc_hd
+                                      7.51       5         37.54   
+sky130_fd_sc_hd__o221a_2
+                   sky130_fd_sc_hd
+                                     11.26       2         22.52   
+sky130_fd_sc_hd__o221ai_1
+                   sky130_fd_sc_hd
+                                      8.76     192       1681.61   
+sky130_fd_sc_hd__o22a_1
+                   sky130_fd_sc_hd
+                                      8.76     910       7970.14   
+sky130_fd_sc_hd__o22ai_1
+                   sky130_fd_sc_hd
+                                      6.26      29        181.42   
+sky130_fd_sc_hd__o22ai_2
+                   sky130_fd_sc_hd
+                                     12.51       4         50.05   
+sky130_fd_sc_hd__o2bb2a_1
+                   sky130_fd_sc_hd
+                                     10.01     109       1091.05   
+sky130_fd_sc_hd__o2bb2a_2
+                   sky130_fd_sc_hd
+                                     11.26      31        349.08   
+sky130_fd_sc_hd__o2bb2ai_1
+                   sky130_fd_sc_hd
+                                      8.76       8         70.07   
+sky130_fd_sc_hd__o31a_1
+                   sky130_fd_sc_hd
+                                      8.76      20        175.17   
+sky130_fd_sc_hd__o31a_2
+                   sky130_fd_sc_hd
+                                     10.01       4         40.04   
+sky130_fd_sc_hd__o31ai_1
+                   sky130_fd_sc_hd
+                                      7.51       1          7.51   
+sky130_fd_sc_hd__o32a_1
+                   sky130_fd_sc_hd
+                                     10.01      10        100.10   
+sky130_fd_sc_hd__o32a_2
+                   sky130_fd_sc_hd
+                                     11.26       1         11.26   
+sky130_fd_sc_hd__o32ai_1
+                   sky130_fd_sc_hd
+                                      8.76       1          8.76   
+sky130_fd_sc_hd__or2_1
+                   sky130_fd_sc_hd
+                                      6.26      38        237.73   
+sky130_fd_sc_hd__or2_2
+                   sky130_fd_sc_hd
+                                      6.26      36        225.22   
+sky130_fd_sc_hd__or2_4
+                   sky130_fd_sc_hd
+                                      8.76       1          8.76   
+sky130_fd_sc_hd__or2b_2
+                   sky130_fd_sc_hd
+                                      8.76      29        253.99   
+sky130_fd_sc_hd__or2b_4
+                   sky130_fd_sc_hd
+                                     11.26       1         11.26   
+sky130_fd_sc_hd__or3_1
+                   sky130_fd_sc_hd
+                                      6.26       6         37.54   
+sky130_fd_sc_hd__or3b_2
+                   sky130_fd_sc_hd
+                                      8.76       1          8.76   
+sky130_fd_sc_hd__or4_1
+                   sky130_fd_sc_hd
+                                      7.51       1          7.51   
+sky130_fd_sc_hd__xnor2_1
+                   sky130_fd_sc_hd
+                                      8.76      97        849.56   
+sky130_fd_sc_hd__xor2_1
+                   sky130_fd_sc_hd
+                                      8.76      30        262.75   
+--------------------------------------------------------------------------------
+Total 103 references                                   116085.08
+1

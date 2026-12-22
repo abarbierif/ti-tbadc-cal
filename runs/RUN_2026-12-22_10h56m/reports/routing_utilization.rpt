@@ -1,0 +1,26 @@
+****************************************
+Report : report_utilization
+Design : tt_um_ti_tbadc_cal
+Version: X-2025.06-SP2
+Date   : Tue Dec 22 11:15:48 2026
+****************************************
+Utilization Ratio:			0.3707
+Utilization options:
+ - Area calculation based on:		site_row of block tt_um_ti_tbadc_cal
+ - Categories of objects excluded:	hard_macros macro_keepouts soft_macros io_cells hard_blockages 
+Total Area:				345814.1632
+Total Capacity Area:			345814.1632
+Total Area of cells:			128201.7056
+Area of excluded objects:
+ - hard_macros         :		0.0000
+ - macro_keepouts      :		0.0000
+ - soft_macros         :		0.0000
+ - io_cells            :		0.0000
+ - hard_blockages      :		0.0000
+Total Area of excluded objects:		0.0000
+Ratio of excluded objects:		0.0000
+
+Utilization of site-rows with:
+ - Site 'unithd':				0.3707
+
+0.3707

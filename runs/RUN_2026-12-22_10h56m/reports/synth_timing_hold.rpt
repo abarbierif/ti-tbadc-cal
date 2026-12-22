@@ -1,0 +1,390 @@
+****************************************
+Report : timing
+        -path_type full
+        -delay_type min
+        -max_paths 10
+        -report_by design
+Design : tt_um_ti_tbadc_cal
+Version: X-2025.06-SP2
+Date   : Tue Dec 22 10:58:24 2026
+****************************************
+
+  Startpoint: frame_buffer_i_inst/onehot_shiftreg_inst/dout_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: frame_buffer_i_inst/onehot_shiftreg_inst/dout_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Mode: default
+  Corner: default
+  Scenario: default
+  Path Group: clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  frame_buffer_i_inst/onehot_shiftreg_inst/dout_reg[0]/CLK (sky130_fd_sc_hd__dfxbp_1)
+                                                   0.00      0.00 r
+  frame_buffer_i_inst/onehot_shiftreg_inst/dout_reg[0]/Q_N (sky130_fd_sc_hd__dfxbp_1)
+                                                   0.35      0.35 r
+  A6290/Y (sky130_fd_sc_hd__o21bai_1)              0.06      0.41 f
+  frame_buffer_i_inst/onehot_shiftreg_inst/dout_reg[0]/D (sky130_fd_sc_hd__dfxbp_1)
+                                                   0.00      0.41 f
+  data arrival time                                          0.41
+
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+  frame_buffer_i_inst/onehot_shiftreg_inst/dout_reg[0]/CLK (sky130_fd_sc_hd__dfxbp_1)
+                                                   0.00      0.00 r
+  clock uncertainty                                0.25      0.25
+  library hold time                               -0.06      0.19
+  data required time                                         0.19
+  ------------------------------------------------------------------------
+  data required time                                         0.19
+  data arrival time                                         -0.41
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.22
+
+
+
+  Startpoint: frame_buffer_o_inst/onehot_shiftreg_inst/dout_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: frame_buffer_o_inst/onehot_shiftreg_inst/dout_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Mode: default
+  Corner: default
+  Scenario: default
+  Path Group: clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  frame_buffer_o_inst/onehot_shiftreg_inst/dout_reg[0]/CLK (sky130_fd_sc_hd__dfxbp_1)
+                                                   0.00      0.00 r
+  frame_buffer_o_inst/onehot_shiftreg_inst/dout_reg[0]/Q_N (sky130_fd_sc_hd__dfxbp_1)
+                                                   0.37      0.37 r
+  A6289/Y (sky130_fd_sc_hd__o21bai_1)              0.06      0.43 f
+  frame_buffer_o_inst/onehot_shiftreg_inst/dout_reg[0]/D (sky130_fd_sc_hd__dfxbp_1)
+                                                   0.00      0.43 f
+  data arrival time                                          0.43
+
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+  frame_buffer_o_inst/onehot_shiftreg_inst/dout_reg[0]/CLK (sky130_fd_sc_hd__dfxbp_1)
+                                                   0.00      0.00 r
+  clock uncertainty                                0.25      0.25
+  library hold time                               -0.06      0.19
+  data required time                                         0.19
+  ------------------------------------------------------------------------
+  data required time                                         0.19
+  data arrival time                                         -0.43
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.24
+
+
+
+  Startpoint: vdl_buffer_o_inst/onehot_shiftreg_inst/dout_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: vdl_buffer_o_inst/onehot_shiftreg_inst/dout_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Mode: default
+  Corner: default
+  Scenario: default
+  Path Group: clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  vdl_buffer_o_inst/onehot_shiftreg_inst/dout_reg[0]/CLK (sky130_fd_sc_hd__dfxbp_1)
+                                                   0.00      0.00 r
+  vdl_buffer_o_inst/onehot_shiftreg_inst/dout_reg[0]/Q_N (sky130_fd_sc_hd__dfxbp_1)
+                                                   0.38      0.38 f
+  A6277/Y (sky130_fd_sc_hd__o21bai_1)              0.12      0.51 r
+  vdl_buffer_o_inst/onehot_shiftreg_inst/dout_reg[0]/D (sky130_fd_sc_hd__dfxbp_1)
+                                                   0.00      0.51 r
+  data arrival time                                          0.51
+
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+  vdl_buffer_o_inst/onehot_shiftreg_inst/dout_reg[0]/CLK (sky130_fd_sc_hd__dfxbp_1)
+                                                   0.00      0.00 r
+  clock uncertainty                                0.25      0.25
+  library hold time                               -0.04      0.21
+  data required time                                         0.21
+  ------------------------------------------------------------------------
+  data required time                                         0.21
+  data arrival time                                         -0.51
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.30
+
+
+
+  Startpoint: gain_offset_u/u_gain_full/u_reference/stage_q_reg[1] (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: gain_offset_u/u_gain_full/u_reference/stage_q_reg[1] (rising edge-triggered flip-flop clocked by clk)
+  Mode: default
+  Corner: default
+  Scenario: default
+  Path Group: clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  gain_offset_u/u_gain_full/u_reference/stage_q_reg[1]/CLK (sky130_fd_sc_hd__dfxtp_1)
+                                                   0.00      0.00 r
+  gain_offset_u/u_gain_full/u_reference/stage_q_reg[1]/Q (sky130_fd_sc_hd__dfxtp_1)
+                                                   0.31      0.31 r
+  gain_offset_u/u_gain_full/ctmi_15809/X (sky130_fd_sc_hd__a21o_1)
+                                                   0.10      0.41 r
+  gain_offset_u/u_gain_full/SEQMAP_INST_5029/X (sky130_fd_sc_hd__and2_1)
+                                                   0.10      0.52 r
+  gain_offset_u/u_gain_full/u_reference/stage_q_reg[1]/D (sky130_fd_sc_hd__dfxtp_1)
+                                                   0.00      0.52 r
+  data arrival time                                          0.52
+
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+  gain_offset_u/u_gain_full/u_reference/stage_q_reg[1]/CLK (sky130_fd_sc_hd__dfxtp_1)
+                                                   0.00      0.00 r
+  clock uncertainty                                0.25      0.25
+  library hold time                               -0.04      0.21
+  data required time                                         0.21
+  ------------------------------------------------------------------------
+  data required time                                         0.21
+  data arrival time                                         -0.52
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.30
+
+
+
+  Startpoint: skew_estimator_inst/acc_win_reg[1][10] (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: skew_estimator_inst/sum_grp_q_reg[1][10] (rising edge-triggered flip-flop clocked by clk)
+  Mode: default
+  Corner: default
+  Scenario: default
+  Path Group: clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  skew_estimator_inst/acc_win_reg[1][10]/CLK (sky130_fd_sc_hd__dfxbp_1)
+                                                   0.00      0.00 r
+  skew_estimator_inst/acc_win_reg[1][10]/Q (sky130_fd_sc_hd__dfxbp_1)
+                                                   0.30      0.30 r
+  ctmi_19746/X (sky130_fd_sc_hd__o22a_1)           0.12      0.42 r
+  SEQMAP_INST_8126/X (sky130_fd_sc_hd__and2_1)     0.10      0.53 r
+  skew_estimator_inst/sum_grp_q_reg[1][10]/D (sky130_fd_sc_hd__dfxtp_1)
+                                                   0.00      0.53 r
+  data arrival time                                          0.53
+
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+  skew_estimator_inst/sum_grp_q_reg[1][10]/CLK (sky130_fd_sc_hd__dfxtp_1)
+                                                   0.00      0.00 r
+  clock uncertainty                                0.25      0.25
+  library hold time                               -0.04      0.21
+  data required time                                         0.21
+  ------------------------------------------------------------------------
+  data required time                                         0.21
+  data arrival time                                         -0.53
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.31
+
+
+
+  Startpoint: skew_estimator_inst/acc_win_reg[1][13] (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: skew_estimator_inst/sum_grp_q_reg[1][13] (rising edge-triggered flip-flop clocked by clk)
+  Mode: default
+  Corner: default
+  Scenario: default
+  Path Group: clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  skew_estimator_inst/acc_win_reg[1][13]/CLK (sky130_fd_sc_hd__dfxbp_1)
+                                                   0.00      0.00 r
+  skew_estimator_inst/acc_win_reg[1][13]/Q (sky130_fd_sc_hd__dfxbp_1)
+                                                   0.30      0.30 r
+  ctmi_19743/X (sky130_fd_sc_hd__o22a_1)           0.12      0.42 r
+  SEQMAP_INST_8120/X (sky130_fd_sc_hd__and2_1)     0.11      0.53 r
+  skew_estimator_inst/sum_grp_q_reg[1][13]/D (sky130_fd_sc_hd__dfxtp_2)
+                                                   0.00      0.53 r
+  data arrival time                                          0.53
+
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+  skew_estimator_inst/sum_grp_q_reg[1][13]/CLK (sky130_fd_sc_hd__dfxtp_2)
+                                                   0.00      0.00 r
+  clock uncertainty                                0.25      0.25
+  library hold time                               -0.04      0.21
+  data required time                                         0.21
+  ------------------------------------------------------------------------
+  data required time                                         0.21
+  data arrival time                                         -0.53
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.32
+
+
+
+  Startpoint: skew_estimator_inst/acc_win_reg[1][14] (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: skew_estimator_inst/sum_grp_q_reg[1][14] (rising edge-triggered flip-flop clocked by clk)
+  Mode: default
+  Corner: default
+  Scenario: default
+  Path Group: clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  skew_estimator_inst/acc_win_reg[1][14]/CLK (sky130_fd_sc_hd__dfxbp_1)
+                                                   0.00      0.00 r
+  skew_estimator_inst/acc_win_reg[1][14]/Q (sky130_fd_sc_hd__dfxbp_1)
+                                                   0.30      0.30 r
+  ctmi_19742/X (sky130_fd_sc_hd__o22a_1)           0.12      0.42 r
+  SEQMAP_INST_8118/X (sky130_fd_sc_hd__and2_1)     0.10      0.53 r
+  skew_estimator_inst/sum_grp_q_reg[1][14]/D (sky130_fd_sc_hd__dfxtp_2)
+                                                   0.00      0.53 r
+  data arrival time                                          0.53
+
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+  skew_estimator_inst/sum_grp_q_reg[1][14]/CLK (sky130_fd_sc_hd__dfxtp_2)
+                                                   0.00      0.00 r
+  clock uncertainty                                0.25      0.25
+  library hold time                               -0.04      0.21
+  data required time                                         0.21
+  ------------------------------------------------------------------------
+  data required time                                         0.21
+  data arrival time                                         -0.53
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.32
+
+
+
+  Startpoint: skew_estimator_inst/acc_win_reg[1][11] (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: skew_estimator_inst/sum_grp_q_reg[1][11] (rising edge-triggered flip-flop clocked by clk)
+  Mode: default
+  Corner: default
+  Scenario: default
+  Path Group: clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  skew_estimator_inst/acc_win_reg[1][11]/CLK (sky130_fd_sc_hd__dfxbp_1)
+                                                   0.00      0.00 r
+  skew_estimator_inst/acc_win_reg[1][11]/Q (sky130_fd_sc_hd__dfxbp_1)
+                                                   0.31      0.31 r
+  ctmi_19745/X (sky130_fd_sc_hd__o22a_1)           0.12      0.42 r
+  SEQMAP_INST_8124/X (sky130_fd_sc_hd__and2_1)     0.10      0.53 r
+  skew_estimator_inst/sum_grp_q_reg[1][11]/D (sky130_fd_sc_hd__dfxtp_1)
+                                                   0.00      0.53 r
+  data arrival time                                          0.53
+
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+  skew_estimator_inst/sum_grp_q_reg[1][11]/CLK (sky130_fd_sc_hd__dfxtp_1)
+                                                   0.00      0.00 r
+  clock uncertainty                                0.25      0.25
+  library hold time                               -0.04      0.21
+  data required time                                         0.21
+  ------------------------------------------------------------------------
+  data required time                                         0.21
+  data arrival time                                         -0.53
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.32
+
+
+
+  Startpoint: skew_estimator_inst/acc_win_reg[3][14] (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: skew_estimator_inst/acc_win_reg[2][14] (rising edge-triggered flip-flop clocked by clk)
+  Mode: default
+  Corner: default
+  Scenario: default
+  Path Group: clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  skew_estimator_inst/acc_win_reg[3][14]/CLK (sky130_fd_sc_hd__dfxbp_1)
+                                                   0.00      0.00 r
+  skew_estimator_inst/acc_win_reg[3][14]/Q_N (sky130_fd_sc_hd__dfxbp_1)
+                                                   0.35      0.35 r
+  ctmi_18741/Y (sky130_fd_sc_hd__o21ai_1)          0.05      0.40 f
+  SEQMAP_INST_7865/X (sky130_fd_sc_hd__and2_1)     0.12      0.52 f
+  skew_estimator_inst/acc_win_reg[2][14]/D (sky130_fd_sc_hd__dfxtp_2)
+                                                   0.00      0.52 f
+  data arrival time                                          0.52
+
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+  skew_estimator_inst/acc_win_reg[2][14]/CLK (sky130_fd_sc_hd__dfxtp_2)
+                                                   0.00      0.00 r
+  clock uncertainty                                0.25      0.25
+  library hold time                               -0.05      0.20
+  data required time                                         0.20
+  ------------------------------------------------------------------------
+  data required time                                         0.20
+  data arrival time                                         -0.52
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.32
+
+
+
+  Startpoint: skew_estimator_inst/acc_win_reg[1][12] (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: skew_estimator_inst/sum_grp_q_reg[1][12] (rising edge-triggered flip-flop clocked by clk)
+  Mode: default
+  Corner: default
+  Scenario: default
+  Path Group: clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  skew_estimator_inst/acc_win_reg[1][12]/CLK (sky130_fd_sc_hd__dfxbp_1)
+                                                   0.00      0.00 r
+  skew_estimator_inst/acc_win_reg[1][12]/Q (sky130_fd_sc_hd__dfxbp_1)
+                                                   0.30      0.30 r
+  ctmi_19744/X (sky130_fd_sc_hd__o22a_1)           0.12      0.42 r
+  SEQMAP_INST_8122/X (sky130_fd_sc_hd__and2_1)     0.11      0.53 r
+  skew_estimator_inst/sum_grp_q_reg[1][12]/D (sky130_fd_sc_hd__dfxtp_1)
+                                                   0.00      0.53 r
+  data arrival time                                          0.53
+
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+  skew_estimator_inst/sum_grp_q_reg[1][12]/CLK (sky130_fd_sc_hd__dfxtp_1)
+                                                   0.00      0.00 r
+  clock uncertainty                                0.25      0.25
+  library hold time                               -0.04      0.21
+  data required time                                         0.21
+  ------------------------------------------------------------------------
+  data required time                                         0.21
+  data arrival time                                         -0.53
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.32
+
+
+1

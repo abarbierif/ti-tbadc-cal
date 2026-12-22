@@ -1,5 +1,5 @@
-# TTSKY26c: 80.0 MHz / 12.50 ns
-set TT_CLK_PERIOD 12.50
+# TTSKY26c: 100.0 MHz / 10 ns
+set TT_CLK_PERIOD 10.0
 set TT_IO_DELAY [expr {0.1 * ${TT_CLK_PERIOD}}]
 
 create_clock -name clk -period ${TT_CLK_PERIOD} [get_ports clk]
