@@ -1,0 +1,39 @@
+Information: The command 'check_pg_connectivity' cleared the undo history. (UNDO-016)
+Checking secondary net through power switch is enabled. 
+Secondary net will be checked together from primary net. They will be treated as the same net
+Primary Net : VGND    Secondary Net:
+Primary Net : VPWR    Secondary Net:
+Loading cell instances...
+Number of Standard Cells: 50708
+Number of Macro Cells: 0
+Number of IO Pad Cells: 0
+Number of Blocks: 0
+Loading P/G wires and vias...
+Number of VGND Wires: 112
+Number of VGND Vias: 5022
+Number of VGND Terminals: 0
+**************Verify net VGND connectivity*****************
+  Number of floating wires: 1
+  Number of floating vias: 0
+  Number of floating std cells: 325
+  Number of floating hard macros: 0
+  Number of floating I/O pads: 0
+  Number of floating terminals: 0
+  Number of floating hierarchical blocks: 0
+************************************************************
+Loading cell instances...
+Loading P/G wires and vias...
+Number of VPWR Wires: 112
+Number of VPWR Vias: 5076
+Number of VPWR Terminals: 0
+**************Verify net VPWR connectivity*****************
+  Number of floating wires: 0
+  Number of floating vias: 0
+  Number of floating std cells: 0
+  Number of floating hard macros: 0
+  Number of floating I/O pads: 0
+  Number of floating terminals: 0
+  Number of floating hierarchical blocks: 0
+************************************************************
+Overall runtime: 1 seconds.
+{PATH_6820_187}
