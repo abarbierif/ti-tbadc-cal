@@ -1,0 +1,23 @@
+****************************************
+Report : area
+Design : tt_um_ti_tbadc_cal
+Version: X-2025.06-SP2
+Date   : Tue Dec 22 02:49:45 2026
+****************************************
+
+Number of ports:                          209
+Number of nets:                         12646
+Number of cells:                        10587
+Number of combinational cells:           8823
+Number of sequential cells:              1764
+Number of macros/black boxes:               0
+Number of buf/inv:                       1179
+Number of references:                     109
+
+Combinational area:                  79110.87
+Buf/Inv area:                         6195.94
+Noncombinational area:               36557.56
+Macro/Black Box area:                    0.00
+
+Total cell area:                    115668.44
+1

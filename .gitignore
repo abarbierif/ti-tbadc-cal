@@ -65,3 +65,13 @@ flow/**/reports/
 # ---- PrimeTime ----
 pt_shell_command*.log
 parasitics_command.log
+
+# GL simulation: builds per mode and patched model copies
+sim_build*/
+src/sim/**/gl_models/
+src/sim/**/activity.saif
+
+# FC / ICV / precheck runs
+flow/fc/.graph_data.txt
+flow/icv/out_*/
+flow/tt_precheck/work/
