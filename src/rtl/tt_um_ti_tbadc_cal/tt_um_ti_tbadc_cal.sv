@@ -98,8 +98,7 @@ module tt_um_ti_tbadc_cal (
     .N_CHANNELS(NUM_ADC),
     .DATA_W(SAMPLE_WIDTH),
     .VDL_W(VDL_W),
-    .WIN_LOG2(SKEW_WIN_LOG2),
-    .NYQUIST_EVEN(0)
+    .WIN_LOG2(SKEW_WIN_LOG2)
   ) skew_estimator_inst (
     .clk(clk),
     .rst_n(rst_n),
