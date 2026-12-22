@@ -1,0 +1,53 @@
+****************************************
+Report : constraint
+        -all_violators
+Design : tt_um_ti_tbadc_cal
+Version: X-2025.06-SP2
+Date   : Tue Dec 22 02:49:43 2026
+****************************************
+
+   late_timing
+   -----------
+
+Information: The stitching and editing of coupling caps is turned OFF for design 'tt_um_ti_tbadc_cal_LIB:tt_um_ti_tbadc_cal.design'. (TIM-125)
+Information: Design Average RC for design tt_um_ti_tbadc_cal  (NEX-011)
+Information: r = 0.587976 ohm/um, via_r = 3.894684 ohm/cut, c = 0.153128 ff/um, cc = 0.000000 ff/um (X dir) (NEX-017)
+Information: r = 0.423303 ohm/um, via_r = 3.776549 ohm/cut, c = 0.200659 ff/um, cc = 0.000000 ff/um (Y dir) (NEX-017)
+Information: The RC mode used is VR for design 'tt_um_ti_tbadc_cal'. (NEX-022)
+Information: Update timing completed net estimation for all the timing graph nets (TIM-111)
+Information: Net estimation statistics: timing graph nets = 12480, routed nets = 0, across physical hierarchy nets = 0, parasitics cached nets = 12479, delay annotated nets = 0, parasitics annotated nets = 0, multi-voltage nets = 0. (TIM-112)
+Endpoint                         Path Delay     Path Required       CRP    Slack Group    Scenario
+----------------------------------------------------------------------------------------------------------
+No paths.
+
+   early_timing
+   -----------
+
+Endpoint                         Path Delay     Path Required       CRP    Slack Group    Scenario
+----------------------------------------------------------------------------------------------------------
+No paths.
+
+   Mode: default Corner: default
+   Scenario: default
+  ---------------------------------------------------------------------------
+   Number of max_transition violation(s): 0
+
+   Mode: default Corner: default
+   Scenario: default
+  ---------------------------------------------------------------------------
+   Number of max_capacitance violation(s): 0
+
+
+   Mode: default Corner: default
+   Scenario: default
+  ---------------------------------------------------------------------------
+   Number of min_capacitance violation(s): 0
+
+  Mode: default
+  Corner: default
+  Scenario: default
+
+  ---------------------------------------------------------------------------
+   Number of min_pulse_width violation(s): 0
+   Total number of violation(s): 0
+1
