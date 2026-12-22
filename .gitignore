@@ -45,6 +45,7 @@ sim_build/
 results.xml
 __pycache__/
 *.pyc
+sys*
 
 # ---- Verilator lint ----
 obj_dir/
