@@ -1,0 +1,36 @@
+Information: Using 1 threads for LVS
+[Check Short] Stage 1	Elapsed =    0:00:00, CPU =    0:00:00
+[Check Short] Stage 1-2	Elapsed =    0:00:00, CPU =    0:00:00
+[Check Short] Stage 2	Elapsed =    0:00:00, CPU =    0:00:00
+[Check Short] Stage 2-2	Elapsed =    0:00:04, CPU =    0:00:04
+[Check Short] Stage 3	Elapsed =    0:00:04, CPU =    0:00:04
+[Check Short] End	Elapsed =    0:00:04, CPU =    0:00:04
+[Check Net] Init	Elapsed =    0:00:04, CPU =    0:00:04
+Warning: Port VGND have no valid pin shapes. Skip this port. (RT-203)
+Warning: Port VPWR have no valid pin shapes. Skip this port. (RT-203)
+[Check Net] 10% 	Elapsed =    0:00:06, CPU =    0:00:06
+[Check Net] 20% 	Elapsed =    0:00:06, CPU =    0:00:06
+[Check Net] 30% 	Elapsed =    0:00:06, CPU =    0:00:06
+[Check Net] 40% 	Elapsed =    0:00:07, CPU =    0:00:07
+[Check Net] 50% 	Elapsed =    0:00:07, CPU =    0:00:07
+[Check Net] 60% 	Elapsed =    0:00:07, CPU =    0:00:07
+[Check Net] 70% 	Elapsed =    0:00:07, CPU =    0:00:07
+[Check Net] 80% 	Elapsed =    0:00:07, CPU =    0:00:07
+[Check Net] 90% 	Elapsed =    0:00:07, CPU =    0:00:07
+[Check Net] All nets are submitted.
+[Check Net] 100%	Elapsed =    0:00:07, CPU =    0:00:07
+Information: Detected open violation for Net VGND. BBox: (2.760 2.720)(682.640 511.600). (RT-585)
+
+===============================================================
+    Maximum number of violations is set to 100
+    Abort checking when more than 100 violations are found
+    All violations might not be found.
+===============================================================
+Total number of input nets is 12512.
+Total number of short violations is 0.
+Total number of open nets is 1.
+Open nets are VGND 
+Total number of floating route violations is 0.
+
+Elapsed =    0:00:07, CPU =    0:00:07
+1

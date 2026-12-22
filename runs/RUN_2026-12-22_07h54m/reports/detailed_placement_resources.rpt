@@ -1,0 +1,1206 @@
+Warning: Option "-hierarchy" should not be used when "module_list" is not specified (RPT-008)
+****************************************
+Report : report_resources
+Design : tt_um_ti_tbadc_cal
+Version: X-2025.06-SP2
+Date   : Tue Dec 22 08:01:23 2026
+****************************************
+-----------------------------
+ Design : tt_um_ti_tbadc_cal 
+-----------------------------
+
+ Cell : gain_offset_u/add_51_C56 
+---------------------------------
+
+   Module                :  DW01_add_J1_H24_D1                              
+   Parameters            :  width=9                                         
+   Current Implementation:  pparch(area)                                    
+   Contained Operations  :  gain_offset_u/add_51_C56(gain_offset_top.sv:51) 
+   Has Tree              :  No                                              
+   Area                  :  167.66                                          
+
+ Cell : gain_offset_u/add_51_C56_G2 
+------------------------------------
+
+   Module                :  DW01_add_J1_H25_D1                                 
+   Parameters            :  width=9                                            
+   Current Implementation:  pparch(area)                                       
+   Contained Operations  :  gain_offset_u/add_51_C56_G2(gain_offset_top.sv:51) 
+   Has Tree              :  No                                                 
+   Area                  :  167.66                                             
+
+ Cell : gain_offset_u/add_51_C56_G3 
+------------------------------------
+
+   Module                :  DW01_add_J1_H26_D1                                 
+   Parameters            :  width=9                                            
+   Current Implementation:  pparch(area)                                       
+   Contained Operations  :  gain_offset_u/add_51_C56_G3(gain_offset_top.sv:51) 
+   Has Tree              :  No                                                 
+   Area                  :  167.66                                             
+
+ Cell : gain_offset_u/add_51_C56_G4 
+------------------------------------
+
+   Module                :  DW01_add_J1_H27_D1                                 
+   Parameters            :  width=9                                            
+   Current Implementation:  pparch(area)                                       
+   Contained Operations  :  gain_offset_u/add_51_C56_G4(gain_offset_top.sv:51) 
+   Has Tree              :  No                                                 
+   Area                  :  167.66                                             
+
+ Cell : gain_offset_u/add_95 
+-----------------------------
+
+   Module                :  DW01_add_J1_H28_D1                          
+   Parameters            :  width=10                                    
+   Current Implementation:  pparch(area)                                
+   Contained Operations  :  gain_offset_u/add_95(gain_offset_top.sv:95) 
+   Has Tree              :  No                                          
+   Area                  :  175.17                                      
+
+ Cell : gain_offset_u/gt_57 
+----------------------------
+
+   Module                :  DW01_cmp2_J1_H1_D1                         
+   Parameters            :  width=9                                    
+   Current Implementation:  pparch(area)                               
+   Contained Operations  :  gain_offset_u/gt_57(gain_offset_top.sv:57) 
+   Has Tree              :  No                                         
+   Area                  :  67.56                                      
+
+ Cell : gain_offset_u/gt_57_G2 
+-------------------------------
+
+   Module                :  DW01_cmp2_J1_H18_D1                           
+   Parameters            :  width=9                                       
+   Current Implementation:  pparch(area)                                  
+   Contained Operations  :  gain_offset_u/gt_57_G2(gain_offset_top.sv:57) 
+   Has Tree              :  No                                            
+   Area                  :  67.56                                         
+
+ Cell : gain_offset_u/gt_57_G3 
+-------------------------------
+
+   Module                :  DW01_cmp2_J1_H20_D1                           
+   Parameters            :  width=9                                       
+   Current Implementation:  pparch(area)                                  
+   Contained Operations  :  gain_offset_u/gt_57_G3(gain_offset_top.sv:57) 
+   Has Tree              :  No                                            
+   Area                  :  67.56                                         
+
+ Cell : gain_offset_u/gt_57_G4 
+-------------------------------
+
+   Module                :  DW01_cmp2_J1_H22_D1                           
+   Parameters            :  width=9                                       
+   Current Implementation:  pparch(area)                                  
+   Contained Operations  :  gain_offset_u/gt_57_G4(gain_offset_top.sv:57) 
+   Has Tree              :  No                                            
+   Area                  :  67.56                                         
+
+ Cell : gain_offset_u/lt_57 
+----------------------------
+
+   Module                :  DW01_cmp2_J1_H17_D1                        
+   Parameters            :  width=9                                    
+   Current Implementation:  pparch(area)                               
+   Contained Operations  :  gain_offset_u/lt_57(gain_offset_top.sv:57) 
+   Has Tree              :  No                                         
+   Area                  :  42.54                                      
+
+ Cell : gain_offset_u/lt_57_G2 
+-------------------------------
+
+   Module                :  DW01_cmp2_J1_H19_D1                           
+   Parameters            :  width=9                                       
+   Current Implementation:  pparch(area)                                  
+   Contained Operations  :  gain_offset_u/lt_57_G2(gain_offset_top.sv:57) 
+   Has Tree              :  No                                            
+   Area                  :  42.54                                         
+
+ Cell : gain_offset_u/lt_57_G3 
+-------------------------------
+
+   Module                :  DW01_cmp2_J1_H21_D1                           
+   Parameters            :  width=9                                       
+   Current Implementation:  pparch(area)                                  
+   Contained Operations  :  gain_offset_u/lt_57_G3(gain_offset_top.sv:57) 
+   Has Tree              :  No                                            
+   Area                  :  42.54                                         
+
+ Cell : gain_offset_u/lt_57_G4 
+-------------------------------
+
+   Module                :  DW01_cmp2_J1_H23_D1                           
+   Parameters            :  width=9                                       
+   Current Implementation:  pparch(area)                                  
+   Contained Operations  :  gain_offset_u/lt_57_G4(gain_offset_top.sv:57) 
+   Has Tree              :  No                                            
+   Area                  :  42.54                                         
+
+ Cell : gain_offset_u/sub_90 
+-----------------------------
+
+   Module                :  DW01_sub_J1_H29_D1                          
+   Parameters            :  width=3                                     
+   Current Implementation:  pparch(area)                                
+   Contained Operations  :  gain_offset_u/sub_90(gain_offset_top.sv:90) 
+   Has Tree              :  No                                          
+   Area                  :  48.80                                       
+
+ Cell : gain_offset_u/u_offset_full/genblk1[0].u_offset_correction/add_40_C48 
+------------------------------------------------------------------------------
+
+   Module                :  DW01_add_J1_H40_D1                                                                             
+   Parameters            :  width=14                                                                                       
+   Current Implementation:  pparch(area)                                                                                   
+   Contained Operations  :  gain_offset_u/u_offset_full/genblk1[0].u_offset_correction/add_40_C48(offset_correction.sv:40) 
+   Has Tree              :  No                                                                                             
+   Area                  :  256.50                                                                                         
+
+ Cell : gain_offset_u/u_offset_full/genblk1[0].u_offset_correction/add_50 
+--------------------------------------------------------------------------
+
+   Module                :  DW01_add_J1_H41_D1                                                                         
+   Parameters            :  width=17                                                                                   
+   Current Implementation:  pparch(area)                                                                               
+   Contained Operations  :  gain_offset_u/u_offset_full/genblk1[0].u_offset_correction/add_50(offset_correction.sv:50) 
+   Has Tree              :  No                                                                                         
+   Area                  :  456.69                                                                                     
+
+ Cell : gain_offset_u/u_offset_full/genblk1[0].u_offset_correction/sub_44 
+--------------------------------------------------------------------------
+
+   Module                :  DW01_sub_J1_H39_D1                                                                         
+   Parameters            :  width=30                                                                                   
+   Current Implementation:  pparch(area)                                                                               
+   Contained Operations  :  gain_offset_u/u_offset_full/genblk1[0].u_offset_correction/sub_44(offset_correction.sv:44) 
+   Has Tree              :  No                                                                                         
+   Area                  :  898.36                                                                                     
+
+ Cell : gain_offset_u/u_offset_full/genblk1[0].u_offset_estimation/add_35 
+--------------------------------------------------------------------------
+
+   Module                :  DW01_add_J1_H30_D1                                                                         
+   Parameters            :  width=27                                                                                   
+   Current Implementation:  pparch(area)                                                                               
+   Contained Operations  :  gain_offset_u/u_offset_full/genblk1[0].u_offset_estimation/add_35(offset_estimation.sv:35) 
+   Has Tree              :  No                                                                                         
+   Area                  :  739.46                                                                                     
+
+ Cell : gain_offset_u/u_offset_full/genblk1[1].u_offset_correction/add_40_C48 
+------------------------------------------------------------------------------
+
+   Module                :  DW01_add_J1_H43_D1                                                                             
+   Parameters            :  width=14                                                                                       
+   Current Implementation:  pparch(area)                                                                                   
+   Contained Operations  :  gain_offset_u/u_offset_full/genblk1[1].u_offset_correction/add_40_C48(offset_correction.sv:40) 
+   Has Tree              :  No                                                                                             
+   Area                  :  256.50                                                                                         
+
+ Cell : gain_offset_u/u_offset_full/genblk1[1].u_offset_correction/add_50 
+--------------------------------------------------------------------------
+
+   Module                :  DW01_add_J1_H44_D1                                                                         
+   Parameters            :  width=17                                                                                   
+   Current Implementation:  pparch(area)                                                                               
+   Contained Operations  :  gain_offset_u/u_offset_full/genblk1[1].u_offset_correction/add_50(offset_correction.sv:50) 
+   Has Tree              :  No                                                                                         
+   Area                  :  456.69                                                                                     
+
+ Cell : gain_offset_u/u_offset_full/genblk1[1].u_offset_correction/sub_44 
+--------------------------------------------------------------------------
+
+   Module                :  DW01_sub_J1_H42_D1                                                                         
+   Parameters            :  width=30                                                                                   
+   Current Implementation:  pparch(area)                                                                               
+   Contained Operations  :  gain_offset_u/u_offset_full/genblk1[1].u_offset_correction/sub_44(offset_correction.sv:44) 
+   Has Tree              :  No                                                                                         
+   Area                  :  898.36                                                                                     
+
+ Cell : gain_offset_u/u_offset_full/genblk1[1].u_offset_estimation/add_35 
+--------------------------------------------------------------------------
+
+   Module                :  DW01_add_J1_H31_D1                                                                         
+   Parameters            :  width=27                                                                                   
+   Current Implementation:  pparch(area)                                                                               
+   Contained Operations  :  gain_offset_u/u_offset_full/genblk1[1].u_offset_estimation/add_35(offset_estimation.sv:35) 
+   Has Tree              :  No                                                                                         
+   Area                  :  739.46                                                                                     
+
+ Cell : gain_offset_u/u_offset_full/genblk1[2].u_offset_correction/add_40_C48 
+------------------------------------------------------------------------------
+
+   Module                :  DW01_add_J1_H46_D1                                                                             
+   Parameters            :  width=14                                                                                       
+   Current Implementation:  pparch(area)                                                                                   
+   Contained Operations  :  gain_offset_u/u_offset_full/genblk1[2].u_offset_correction/add_40_C48(offset_correction.sv:40) 
+   Has Tree              :  No                                                                                             
+   Area                  :  256.50                                                                                         
+
+ Cell : gain_offset_u/u_offset_full/genblk1[2].u_offset_correction/add_50 
+--------------------------------------------------------------------------
+
+   Module                :  DW01_add_J1_H47_D1                                                                         
+   Parameters            :  width=17                                                                                   
+   Current Implementation:  pparch(area)                                                                               
+   Contained Operations  :  gain_offset_u/u_offset_full/genblk1[2].u_offset_correction/add_50(offset_correction.sv:50) 
+   Has Tree              :  No                                                                                         
+   Area                  :  456.69                                                                                     
+
+ Cell : gain_offset_u/u_offset_full/genblk1[2].u_offset_correction/sub_44 
+--------------------------------------------------------------------------
+
+   Module                :  DW01_sub_J1_H45_D1                                                                         
+   Parameters            :  width=30                                                                                   
+   Current Implementation:  pparch(area)                                                                               
+   Contained Operations  :  gain_offset_u/u_offset_full/genblk1[2].u_offset_correction/sub_44(offset_correction.sv:44) 
+   Has Tree              :  No                                                                                         
+   Area                  :  898.36                                                                                     
+
+ Cell : gain_offset_u/u_offset_full/genblk1[2].u_offset_estimation/add_35 
+--------------------------------------------------------------------------
+
+   Module                :  DW01_add_J1_H32_D1                                                                         
+   Parameters            :  width=27                                                                                   
+   Current Implementation:  pparch(area)                                                                               
+   Contained Operations  :  gain_offset_u/u_offset_full/genblk1[2].u_offset_estimation/add_35(offset_estimation.sv:35) 
+   Has Tree              :  No                                                                                         
+   Area                  :  739.46                                                                                     
+
+ Cell : gain_offset_u/u_offset_full/genblk1[3].u_offset_correction/add_40_C48 
+------------------------------------------------------------------------------
+
+   Module                :  DW01_add_J1_H49_D1                                                                             
+   Parameters            :  width=14                                                                                       
+   Current Implementation:  pparch(area)                                                                                   
+   Contained Operations  :  gain_offset_u/u_offset_full/genblk1[3].u_offset_correction/add_40_C48(offset_correction.sv:40) 
+   Has Tree              :  No                                                                                             
+   Area                  :  256.50                                                                                         
+
+ Cell : gain_offset_u/u_offset_full/genblk1[3].u_offset_correction/add_50 
+--------------------------------------------------------------------------
+
+   Module                :  DW01_add_J1_H50_D1                                                                         
+   Parameters            :  width=17                                                                                   
+   Current Implementation:  pparch(area)                                                                               
+   Contained Operations  :  gain_offset_u/u_offset_full/genblk1[3].u_offset_correction/add_50(offset_correction.sv:50) 
+   Has Tree              :  No                                                                                         
+   Area                  :  456.69                                                                                     
+
+ Cell : gain_offset_u/u_offset_full/genblk1[3].u_offset_correction/sub_44 
+--------------------------------------------------------------------------
+
+   Module                :  DW01_sub_J1_H48_D1                                                                         
+   Parameters            :  width=30                                                                                   
+   Current Implementation:  pparch(area)                                                                               
+   Contained Operations  :  gain_offset_u/u_offset_full/genblk1[3].u_offset_correction/sub_44(offset_correction.sv:44) 
+   Has Tree              :  No                                                                                         
+   Area                  :  898.36                                                                                     
+
+ Cell : gain_offset_u/u_offset_full/genblk1[3].u_offset_estimation/add_35 
+--------------------------------------------------------------------------
+
+   Module                :  DW01_add_J1_H33_D1                                                                         
+   Parameters            :  width=27                                                                                   
+   Current Implementation:  pparch(area)                                                                               
+   Contained Operations  :  gain_offset_u/u_offset_full/genblk1[3].u_offset_estimation/add_35(offset_estimation.sv:35) 
+   Has Tree              :  No                                                                                         
+   Area                  :  739.46                                                                                     
+
+ Cell : gain_offset_u/u_offset_full/u_reference/add_38 
+-------------------------------------------------------
+
+   Module                :  DW01_add_J1_H38_D1                                              
+   Parameters            :  width=29                                                        
+   Current Implementation:  pparch(area)                                                    
+   Contained Operations  :  gain_offset_u/u_offset_full/u_reference/add_38(reference.sv:38) 
+   Has Tree              :  No                                                              
+   Area                  :  745.72                                                          
+
+ Cell : gain_offset_u/u_offset_full/u_reference/add_38_G2 
+----------------------------------------------------------
+
+   Module                :  DW01_add_J1_H36_D1                                                 
+   Parameters            :  width=29                                                           
+   Current Implementation:  pparch(area)                                                       
+   Contained Operations  :  gain_offset_u/u_offset_full/u_reference/add_38_G2(reference.sv:38) 
+   Has Tree              :  No                                                                 
+   Area                  :  745.72                                                             
+
+ Cell : gain_offset_u/u_offset_full/u_reference/add_73 
+-------------------------------------------------------
+
+   Module                :  DW01_add_J1_H37_D1                                              
+   Parameters            :  width=2                                                         
+   Current Implementation:  pparch(area)                                                    
+   Contained Operations  :  gain_offset_u/u_offset_full/u_reference/add_73(reference.sv:73) 
+   Has Tree              :  No                                                              
+   Area                  :  30.03                                                           
+
+ Cell : gain_offset_u/u_offset_full/u_reference/lt_68 
+------------------------------------------------------
+
+   Module                :  DW01_cmp2_J1_H35_D1                                            
+   Parameters            :  width=32                                                       
+   Current Implementation:  pparch(area)                                                   
+   Contained Operations  :  gain_offset_u/u_offset_full/u_reference/lt_68(reference.sv:68) 
+   Has Tree              :  No                                                             
+   Area                  :  380.36                                                         
+
+ Cell : gain_offset_u/u_offset_full/u_reference/srl_68 
+-------------------------------------------------------
+
+   Module                :  DW_rash_J1_H34_D1                                               
+   Parameters            :  A_width=32                                                      
+                            SH_width=2                                                      
+   Current Implementation:  str(area)                                                       
+   Contained Operations  :  gain_offset_u/u_offset_full/u_reference/srl_68(reference.sv:68) 
+   Has Tree              :  No                                                              
+   Area                  :  11.26                                                           
+
+ Cell : skew_estimator_inst/add_104 
+------------------------------------
+
+   Module                :  DW01_add_J1_H4_D1                                  
+   Parameters            :  width=18                                           
+   Current Implementation:  pparch(area)                                       
+   Contained Operations  :  skew_estimator_inst/add_104(skew_estimator.sv:104) 
+   Has Tree              :  No                                                 
+   Area                  :  381.62                                             
+
+ Cell : skew_estimator_inst/add_104_I2 
+---------------------------------------
+
+   Module                :  DW01_add_J1_H3_D1                                     
+   Parameters            :  width=18                                              
+   Current Implementation:  pparch(area)                                          
+   Contained Operations  :  skew_estimator_inst/add_104_I2(skew_estimator.sv:104) 
+   Has Tree              :  No                                                    
+   Area                  :  381.62                                                
+
+ Cell : skew_estimator_inst/add_104_I3 
+---------------------------------------
+
+   Module                :  DW01_add_J1_H2_D1                                     
+   Parameters            :  width=18                                              
+   Current Implementation:  pparch(area)                                          
+   Contained Operations  :  skew_estimator_inst/add_104_I3(skew_estimator.sv:104) 
+   Has Tree              :  No                                                    
+   Area                  :  381.62                                                
+
+ Cell : skew_estimator_inst/add_104_I4 
+---------------------------------------
+
+   Module                :  DW01_add_J1_H0_D1                                     
+   Parameters            :  width=18                                              
+   Current Implementation:  pparch(area)                                          
+   Contained Operations  :  skew_estimator_inst/add_104_I4(skew_estimator.sv:104) 
+   Has Tree              :  No                                                    
+   Area                  :  381.62                                                
+
+ Cell : skew_estimator_inst/add_129 
+------------------------------------
+
+   Module                :  DW01_add_J1_H16_D1                                 
+   Parameters            :  width=8                                            
+   Current Implementation:  pparch(area)                                       
+   Contained Operations  :  skew_estimator_inst/add_129(skew_estimator.sv:129) 
+   Has Tree              :  No                                                 
+   Area                  :  138.88                                             
+
+ Cell : skew_estimator_inst/add_167 
+------------------------------------
+
+   Module                :  DW01_add_J1_H14_D1                                 
+   Parameters            :  width=10                                           
+   Current Implementation:  pparch(area)                                       
+   Contained Operations  :  skew_estimator_inst/add_167(skew_estimator.sv:167) 
+   Has Tree              :  No                                                 
+   Area                  :  175.17                                             
+
+ Cell : skew_estimator_inst/add_198 
+------------------------------------
+
+   Module                :  DW01_add_J1_H13_D1                                 
+   Parameters            :  width=2                                            
+   Current Implementation:  pparch(area)                                       
+   Contained Operations  :  skew_estimator_inst/add_198(skew_estimator.sv:198) 
+   Has Tree              :  No                                                 
+   Area                  :  30.03                                              
+
+ Cell : skew_estimator_inst/add_72_C77 
+---------------------------------------
+
+   Module                :  DW01_add_J1_H12_D1                                   
+   Parameters            :  width=8                                              
+   Current Implementation:  pparch(area)                                         
+   Contained Operations  :  skew_estimator_inst/add_72_C77(skew_estimator.sv:72) 
+   Has Tree              :  No                                                   
+   Area                  :  138.88                                               
+
+ Cell : skew_estimator_inst/add_72_C77_G2 
+------------------------------------------
+
+   Module                :  DW01_add_J1_H11_D1                                      
+   Parameters            :  width=8                                                 
+   Current Implementation:  pparch(area)                                            
+   Contained Operations  :  skew_estimator_inst/add_72_C77_G2(skew_estimator.sv:72) 
+   Has Tree              :  No                                                      
+   Area                  :  138.88                                                  
+
+ Cell : skew_estimator_inst/add_72_C77_G3 
+------------------------------------------
+
+   Module                :  DW01_add_J1_H10_D1                                      
+   Parameters            :  width=8                                                 
+   Current Implementation:  pparch(area)                                            
+   Contained Operations  :  skew_estimator_inst/add_72_C77_G3(skew_estimator.sv:72) 
+   Has Tree              :  No                                                      
+   Area                  :  138.88                                                  
+
+ Cell : skew_estimator_inst/add_72_C79 
+---------------------------------------
+
+   Module                :  DW01_add_J1_H9_D1                                    
+   Parameters            :  width=8                                              
+   Current Implementation:  pparch(area)                                         
+   Contained Operations  :  skew_estimator_inst/add_72_C79(skew_estimator.sv:72) 
+   Has Tree              :  No                                                   
+   Area                  :  138.88                                               
+
+ Cell : skew_estimator_inst/sub_131 
+------------------------------------
+
+   Module                :  DW01_sub_J1_H15_D1                                 
+   Parameters            :  width=8                                            
+   Current Implementation:  pparch(area)                                       
+   Contained Operations  :  skew_estimator_inst/sub_131(skew_estimator.sv:131) 
+   Has Tree              :  No                                                 
+   Area                  :  153.90                                             
+
+ Cell : skew_estimator_inst/sub_71_C77 
+---------------------------------------
+
+   Module                :  DW01_sub_J1_H8_D1                                    
+   Parameters            :  width=9                                              
+   Current Implementation:  pparch(area)                                         
+   Contained Operations  :  skew_estimator_inst/sub_71_C77(skew_estimator.sv:71) 
+   Has Tree              :  No                                                   
+   Area                  :  252.74                                               
+
+ Cell : skew_estimator_inst/sub_71_C77_G2 
+------------------------------------------
+
+   Module                :  DW01_sub_J1_H7_D1                                       
+   Parameters            :  width=9                                                 
+   Current Implementation:  pparch(area)                                            
+   Contained Operations  :  skew_estimator_inst/sub_71_C77_G2(skew_estimator.sv:71) 
+   Has Tree              :  No                                                      
+   Area                  :  252.74                                                  
+
+ Cell : skew_estimator_inst/sub_71_C77_G3 
+------------------------------------------
+
+   Module                :  DW01_sub_J1_H6_D1                                       
+   Parameters            :  width=9                                                 
+   Current Implementation:  pparch(area)                                            
+   Contained Operations  :  skew_estimator_inst/sub_71_C77_G3(skew_estimator.sv:71) 
+   Has Tree              :  No                                                      
+   Area                  :  252.74                                                  
+
+ Cell : skew_estimator_inst/sub_71_C79 
+---------------------------------------
+
+   Module                :  DW01_sub_J1_H5_D1                                    
+   Parameters            :  width=9                                              
+   Current Implementation:  pparch(area)                                         
+   Contained Operations  :  skew_estimator_inst/sub_71_C79(skew_estimator.sv:71) 
+   Has Tree              :  No                                                   
+   Area                  :  252.74                                               
+
+ Cell : DP_OP_391_50392_62747_J1 
+---------------------------------
+
+   Module                :  DP_OP_391_50392_62747_J1_H51_D0                    
+   Current Implementation:  str(area)                                          
+   Contained Operations  :  skew_estimator_inst/add_122(skew_estimator.sv:122) 
+                            skew_estimator_inst/sub_122(skew_estimator.sv:122) 
+   Has Tree              :  Yes                                                
+   Area                  :  1029.74                                            
+
+                 Data                                                       
+   Var     Type  Class     Width  Expression                                
+  --------------------------------------------------------------------------
+   PI_0    PI    Signed       23                                            
+   PI_1    PI    Unsigned     20                                            
+   PI_2    PI    Unsigned     20                                            
+   PO_0    PO    Signed       23  PI_0 + PI_1 - PI_2 (skew_estimator.sv:122) 
+  --------------------------------------------------------------------------
+
+ Cell : DP_OP_392_37561_62747_J1 
+---------------------------------
+
+   Module                :  DP_OP_392_37561_62747_J1_H52_D0                      
+   Current Implementation:  str(area)                                            
+   Contained Operations  :  skew_estimator_inst/add_187(skew_estimator.sv:187)   
+                            skew_estimator_inst/add_187_2(skew_estimator.sv:187) 
+                            skew_estimator_inst/add_187_3(skew_estimator.sv:187) 
+   Has Tree              :  Yes                                                  
+   Area                  :  1186.14                                              
+
+                 Data                                                       
+   Var     Type  Class     Width  Expression                                
+  --------------------------------------------------------------------------
+   PI_0    PI    Unsigned     18                                            
+   PI_1    PI    Unsigned     18                                            
+   PI_2    PI    Unsigned     18                                            
+   PI_3    PI    Unsigned     18                                            
+   PO_0    PO    Unsigned     20  PI_0 + PI_1 + PI_2 + PI_3 (skew_estimator.sv:187) 
+  --------------------------------------------------------------------------
+
+ Cell : DP_OP_393_12101_62747_J1 
+---------------------------------
+
+   Module                :  DP_OP_393_12101_62747_J1_H53_D0                                                                
+   Current Implementation:  str(area)                                                                                      
+   Contained Operations  :  gain_offset_u/u_offset_full/genblk1[0].u_offset_correction/add_40_C46(offset_correction.sv:40) 
+                            gain_offset_u/u_offset_full/genblk1[0].u_offset_correction/add_46(offset_correction.sv:46)     
+                            gain_offset_u/u_offset_full/genblk1[0].u_offset_correction/gt_60(offset_correction.sv:60)      
+                            gain_offset_u/u_offset_full/genblk1[0].u_offset_correction/gt_64(offset_correction.sv:64)      
+                            gain_offset_u/u_offset_full/genblk1[0].u_offset_correction/lt_60(offset_correction.sv:60)      
+                            gain_offset_u/u_offset_full/genblk1[0].u_offset_correction/lt_64(offset_correction.sv:64)      
+   Has Tree              :  No                                                                                             
+   Area                  :  1421.36                                                                                        
+
+                 Data                                                       
+   Var     Type  Class     Width  Expression                                
+  --------------------------------------------------------------------------
+   PI_0    PI    Signed       19                                            
+   PI_1    PI    Unsigned      1                                            
+   PI_2    PI    Signed       18                                            
+   PO_0    PO    Signed       20  PI_2 + PI_0 + PI_1 (offset_correction.sv:40 offset_correction.sv:46) 
+   PO_1    PO    Signed        1  PO_0 < $signed(18'b101000000000000000) (offset_correction.sv:60 offset_correction.sv:64) 
+   PO_2    PO    Signed        1  PO_0 > $signed(18'b011000000000000000) (offset_correction.sv:60 offset_correction.sv:64) 
+  --------------------------------------------------------------------------
+
+ Cell : DP_OP_394_12101_62747_J1 
+---------------------------------
+
+   Module                :  DP_OP_394_12101_62747_J1_H54_D0                                                                
+   Current Implementation:  str(area)                                                                                      
+   Contained Operations  :  gain_offset_u/u_offset_full/genblk1[1].u_offset_correction/add_40_C46(offset_correction.sv:40) 
+                            gain_offset_u/u_offset_full/genblk1[1].u_offset_correction/add_46(offset_correction.sv:46)     
+                            gain_offset_u/u_offset_full/genblk1[1].u_offset_correction/gt_60(offset_correction.sv:60)      
+                            gain_offset_u/u_offset_full/genblk1[1].u_offset_correction/gt_64(offset_correction.sv:64)      
+                            gain_offset_u/u_offset_full/genblk1[1].u_offset_correction/lt_60(offset_correction.sv:60)      
+                            gain_offset_u/u_offset_full/genblk1[1].u_offset_correction/lt_64(offset_correction.sv:64)      
+   Has Tree              :  No                                                                                             
+   Area                  :  1421.36                                                                                        
+
+                 Data                                                       
+   Var     Type  Class     Width  Expression                                
+  --------------------------------------------------------------------------
+   PI_0    PI    Signed       19                                            
+   PI_1    PI    Unsigned      1                                            
+   PI_2    PI    Signed       18                                            
+   PO_0    PO    Signed       20  PI_2 + PI_0 + PI_1 (offset_correction.sv:40 offset_correction.sv:46) 
+   PO_1    PO    Signed        1  PO_0 < $signed(18'b101000000000000000) (offset_correction.sv:60 offset_correction.sv:64) 
+   PO_2    PO    Signed        1  PO_0 > $signed(18'b011000000000000000) (offset_correction.sv:60 offset_correction.sv:64) 
+  --------------------------------------------------------------------------
+
+ Cell : DP_OP_395_12101_62747_J1 
+---------------------------------
+
+   Module                :  DP_OP_395_12101_62747_J1_H55_D0                                                                
+   Current Implementation:  str(area)                                                                                      
+   Contained Operations  :  gain_offset_u/u_offset_full/genblk1[2].u_offset_correction/add_40_C46(offset_correction.sv:40) 
+                            gain_offset_u/u_offset_full/genblk1[2].u_offset_correction/add_46(offset_correction.sv:46)     
+                            gain_offset_u/u_offset_full/genblk1[2].u_offset_correction/gt_60(offset_correction.sv:60)      
+                            gain_offset_u/u_offset_full/genblk1[2].u_offset_correction/gt_64(offset_correction.sv:64)      
+                            gain_offset_u/u_offset_full/genblk1[2].u_offset_correction/lt_60(offset_correction.sv:60)      
+                            gain_offset_u/u_offset_full/genblk1[2].u_offset_correction/lt_64(offset_correction.sv:64)      
+   Has Tree              :  No                                                                                             
+   Area                  :  1421.36                                                                                        
+
+                 Data                                                       
+   Var     Type  Class     Width  Expression                                
+  --------------------------------------------------------------------------
+   PI_0    PI    Signed       19                                            
+   PI_1    PI    Unsigned      1                                            
+   PI_2    PI    Signed       18                                            
+   PO_0    PO    Signed       20  PI_2 + PI_0 + PI_1 (offset_correction.sv:40 offset_correction.sv:46) 
+   PO_1    PO    Signed        1  PO_0 < $signed(18'b101000000000000000) (offset_correction.sv:60 offset_correction.sv:64) 
+   PO_2    PO    Signed        1  PO_0 > $signed(18'b011000000000000000) (offset_correction.sv:60 offset_correction.sv:64) 
+  --------------------------------------------------------------------------
+
+ Cell : DP_OP_396_12101_62747_J1 
+---------------------------------
+
+   Module                :  DP_OP_396_12101_62747_J1_H56_D0                                                                
+   Current Implementation:  str(area)                                                                                      
+   Contained Operations  :  gain_offset_u/u_offset_full/genblk1[3].u_offset_correction/add_40_C46(offset_correction.sv:40) 
+                            gain_offset_u/u_offset_full/genblk1[3].u_offset_correction/add_46(offset_correction.sv:46)     
+                            gain_offset_u/u_offset_full/genblk1[3].u_offset_correction/gt_60(offset_correction.sv:60)      
+                            gain_offset_u/u_offset_full/genblk1[3].u_offset_correction/gt_64(offset_correction.sv:64)      
+                            gain_offset_u/u_offset_full/genblk1[3].u_offset_correction/lt_60(offset_correction.sv:60)      
+                            gain_offset_u/u_offset_full/genblk1[3].u_offset_correction/lt_64(offset_correction.sv:64)      
+   Has Tree              :  No                                                                                             
+   Area                  :  1421.36                                                                                        
+
+                 Data                                                       
+   Var     Type  Class     Width  Expression                                
+  --------------------------------------------------------------------------
+   PI_0    PI    Signed       19                                            
+   PI_1    PI    Unsigned      1                                            
+   PI_2    PI    Signed       18                                            
+   PO_0    PO    Signed       20  PI_2 + PI_0 + PI_1 (offset_correction.sv:40 offset_correction.sv:46) 
+   PO_1    PO    Signed        1  PO_0 < $signed(18'b101000000000000000) (offset_correction.sv:60 offset_correction.sv:64) 
+   PO_2    PO    Signed        1  PO_0 > $signed(18'b011000000000000000) (offset_correction.sv:60 offset_correction.sv:64) 
+  --------------------------------------------------------------------------
+
+----------------------------------------------------------------------------
+ Design : gain_full_N_CHANNELS4_ADC_WORD_W8_MU_G3_BATCH_S1024_CORRECTED_W17 
+----------------------------------------------------------------------------
+
+ Cell : gain_offset_u/u_gain_full/genblk1[0].u_gain_correction/add_42_C50 
+--------------------------------------------------------------------------
+
+   Module                :  DW01_add_J2_H10_D1                                             
+   Parameters            :  width=13                                                       
+   Current Implementation:  pparch(area)                                                   
+   Contained Operations  :  genblk1[0].u_gain_correction/add_42_C50(gain_correction.sv:42) 
+   Has Tree              :  No                                                             
+   Area                  :  240.23                                                         
+
+ Cell : gain_offset_u/u_gain_full/genblk1[0].u_gain_correction/gt_62 
+---------------------------------------------------------------------
+
+   Module                :  DW01_cmp2_J2_H3_D1                                        
+   Parameters            :  width=24                                                  
+   Current Implementation:  pparch(area)                                              
+   Contained Operations  :  genblk1[0].u_gain_correction/gt_62(gain_correction.sv:62) 
+                            genblk1[0].u_gain_correction/gt_66(gain_correction.sv:66) 
+   Has Tree              :  No                                                        
+   Area                  :  771.99                                                    
+
+ Cell : gain_offset_u/u_gain_full/genblk1[0].u_gain_correction/lt_62 
+---------------------------------------------------------------------
+
+   Module                :  DW01_cmp2_J2_H26_D1                                       
+   Parameters            :  width=24                                                  
+   Current Implementation:  pparch(area)                                              
+   Contained Operations  :  genblk1[0].u_gain_correction/lt_62(gain_correction.sv:62) 
+                            genblk1[0].u_gain_correction/lt_66(gain_correction.sv:66) 
+   Has Tree              :  No                                                        
+   Area                  :  182.68                                                    
+
+ Cell : gain_offset_u/u_gain_full/genblk1[0].u_gain_correction/sub_46 
+----------------------------------------------------------------------
+
+   Module                :  DW01_sub_J2_H8_D1                                          
+   Parameters            :  width=27                                                   
+   Current Implementation:  pparch(area)                                               
+   Contained Operations  :  genblk1[0].u_gain_correction/sub_46(gain_correction.sv:46) 
+   Has Tree              :  No                                                         
+   Area                  :  751.97                                                     
+
+ Cell : gain_offset_u/u_gain_full/genblk1[0].u_gain_estimation/add_41 
+----------------------------------------------------------------------
+
+   Module                :  DW01_add_J2_H19_D1                                         
+   Parameters            :  width=31                                                   
+   Current Implementation:  pparch(area)                                               
+   Contained Operations  :  genblk1[0].u_gain_estimation/add_41(gain_estimation.sv:41) 
+   Has Tree              :  No                                                         
+   Area                  :  716.94                                                     
+
+ Cell : gain_offset_u/u_gain_full/genblk1[0].u_gain_estimation/sub_37 
+----------------------------------------------------------------------
+
+   Module                :  DW01_sub_J2_H18_D1                                         
+   Parameters            :  width=18                                                   
+   Current Implementation:  pparch(area)                                               
+   Contained Operations  :  genblk1[0].u_gain_estimation/sub_37(gain_estimation.sv:37) 
+   Has Tree              :  No                                                         
+   Area                  :  519.25                                                     
+
+ Cell : gain_offset_u/u_gain_full/genblk1[1].u_gain_correction/add_42_C50 
+--------------------------------------------------------------------------
+
+   Module                :  DW01_add_J2_H13_D1                                             
+   Parameters            :  width=13                                                       
+   Current Implementation:  pparch(area)                                                   
+   Contained Operations  :  genblk1[1].u_gain_correction/add_42_C50(gain_correction.sv:42) 
+   Has Tree              :  No                                                             
+   Area                  :  240.23                                                         
+
+ Cell : gain_offset_u/u_gain_full/genblk1[1].u_gain_correction/gt_62 
+---------------------------------------------------------------------
+
+   Module                :  DW01_cmp2_J2_H0_D1                                        
+   Parameters            :  width=24                                                  
+   Current Implementation:  pparch(area)                                              
+   Contained Operations  :  genblk1[1].u_gain_correction/gt_62(gain_correction.sv:62) 
+                            genblk1[1].u_gain_correction/gt_66(gain_correction.sv:66) 
+   Has Tree              :  No                                                        
+   Area                  :  771.99                                                    
+
+ Cell : gain_offset_u/u_gain_full/genblk1[1].u_gain_correction/lt_62 
+---------------------------------------------------------------------
+
+   Module                :  DW01_cmp2_J2_H12_D1                                       
+   Parameters            :  width=24                                                  
+   Current Implementation:  pparch(area)                                              
+   Contained Operations  :  genblk1[1].u_gain_correction/lt_62(gain_correction.sv:62) 
+                            genblk1[1].u_gain_correction/lt_66(gain_correction.sv:66) 
+   Has Tree              :  No                                                        
+   Area                  :  182.68                                                    
+
+ Cell : gain_offset_u/u_gain_full/genblk1[1].u_gain_correction/sub_46 
+----------------------------------------------------------------------
+
+   Module                :  DW01_sub_J2_H11_D1                                         
+   Parameters            :  width=27                                                   
+   Current Implementation:  pparch(area)                                               
+   Contained Operations  :  genblk1[1].u_gain_correction/sub_46(gain_correction.sv:46) 
+   Has Tree              :  No                                                         
+   Area                  :  751.97                                                     
+
+ Cell : gain_offset_u/u_gain_full/genblk1[1].u_gain_estimation/add_41 
+----------------------------------------------------------------------
+
+   Module                :  DW01_add_J2_H21_D1                                         
+   Parameters            :  width=31                                                   
+   Current Implementation:  pparch(area)                                               
+   Contained Operations  :  genblk1[1].u_gain_estimation/add_41(gain_estimation.sv:41) 
+   Has Tree              :  No                                                         
+   Area                  :  716.94                                                     
+
+ Cell : gain_offset_u/u_gain_full/genblk1[1].u_gain_estimation/sub_37 
+----------------------------------------------------------------------
+
+   Module                :  DW01_sub_J2_H20_D1                                         
+   Parameters            :  width=18                                                   
+   Current Implementation:  pparch(area)                                               
+   Contained Operations  :  genblk1[1].u_gain_estimation/sub_37(gain_estimation.sv:37) 
+   Has Tree              :  No                                                         
+   Area                  :  519.25                                                     
+
+ Cell : gain_offset_u/u_gain_full/genblk1[2].u_gain_correction/add_42_C50 
+--------------------------------------------------------------------------
+
+   Module                :  DW01_add_J2_H15_D1                                             
+   Parameters            :  width=13                                                       
+   Current Implementation:  pparch(area)                                                   
+   Contained Operations  :  genblk1[2].u_gain_correction/add_42_C50(gain_correction.sv:42) 
+   Has Tree              :  No                                                             
+   Area                  :  240.23                                                         
+
+ Cell : gain_offset_u/u_gain_full/genblk1[2].u_gain_correction/gt_62 
+---------------------------------------------------------------------
+
+   Module                :  DW01_cmp2_J2_H1_D1                                        
+   Parameters            :  width=24                                                  
+   Current Implementation:  pparch(area)                                              
+   Contained Operations  :  genblk1[2].u_gain_correction/gt_62(gain_correction.sv:62) 
+                            genblk1[2].u_gain_correction/gt_66(gain_correction.sv:66) 
+   Has Tree              :  No                                                        
+   Area                  :  771.99                                                    
+
+ Cell : gain_offset_u/u_gain_full/genblk1[2].u_gain_correction/lt_62 
+---------------------------------------------------------------------
+
+   Module                :  DW01_cmp2_J2_H27_D1                                       
+   Parameters            :  width=24                                                  
+   Current Implementation:  pparch(area)                                              
+   Contained Operations  :  genblk1[2].u_gain_correction/lt_62(gain_correction.sv:62) 
+                            genblk1[2].u_gain_correction/lt_66(gain_correction.sv:66) 
+   Has Tree              :  No                                                        
+   Area                  :  182.68                                                    
+
+ Cell : gain_offset_u/u_gain_full/genblk1[2].u_gain_correction/sub_46 
+----------------------------------------------------------------------
+
+   Module                :  DW01_sub_J2_H14_D1                                         
+   Parameters            :  width=27                                                   
+   Current Implementation:  pparch(area)                                               
+   Contained Operations  :  genblk1[2].u_gain_correction/sub_46(gain_correction.sv:46) 
+   Has Tree              :  No                                                         
+   Area                  :  751.97                                                     
+
+ Cell : gain_offset_u/u_gain_full/genblk1[2].u_gain_estimation/add_41 
+----------------------------------------------------------------------
+
+   Module                :  DW01_add_J2_H23_D1                                         
+   Parameters            :  width=31                                                   
+   Current Implementation:  pparch(area)                                               
+   Contained Operations  :  genblk1[2].u_gain_estimation/add_41(gain_estimation.sv:41) 
+   Has Tree              :  No                                                         
+   Area                  :  716.94                                                     
+
+ Cell : gain_offset_u/u_gain_full/genblk1[2].u_gain_estimation/sub_37 
+----------------------------------------------------------------------
+
+   Module                :  DW01_sub_J2_H22_D1                                         
+   Parameters            :  width=18                                                   
+   Current Implementation:  pparch(area)                                               
+   Contained Operations  :  genblk1[2].u_gain_estimation/sub_37(gain_estimation.sv:37) 
+   Has Tree              :  No                                                         
+   Area                  :  519.25                                                     
+
+ Cell : gain_offset_u/u_gain_full/genblk1[3].u_gain_correction/add_42_C50 
+--------------------------------------------------------------------------
+
+   Module                :  DW01_add_J2_H17_D1                                             
+   Parameters            :  width=13                                                       
+   Current Implementation:  pparch(area)                                                   
+   Contained Operations  :  genblk1[3].u_gain_correction/add_42_C50(gain_correction.sv:42) 
+   Has Tree              :  No                                                             
+   Area                  :  240.23                                                         
+
+ Cell : gain_offset_u/u_gain_full/genblk1[3].u_gain_correction/gt_62 
+---------------------------------------------------------------------
+
+   Module                :  DW01_cmp2_J2_H2_D1                                        
+   Parameters            :  width=24                                                  
+   Current Implementation:  pparch(area)                                              
+   Contained Operations  :  genblk1[3].u_gain_correction/gt_62(gain_correction.sv:62) 
+                            genblk1[3].u_gain_correction/gt_66(gain_correction.sv:66) 
+   Has Tree              :  No                                                        
+   Area                  :  771.99                                                    
+
+ Cell : gain_offset_u/u_gain_full/genblk1[3].u_gain_correction/lt_62 
+---------------------------------------------------------------------
+
+   Module                :  DW01_cmp2_J2_H28_D1                                       
+   Parameters            :  width=24                                                  
+   Current Implementation:  pparch(area)                                              
+   Contained Operations  :  genblk1[3].u_gain_correction/lt_62(gain_correction.sv:62) 
+                            genblk1[3].u_gain_correction/lt_66(gain_correction.sv:66) 
+   Has Tree              :  No                                                        
+   Area                  :  182.68                                                    
+
+ Cell : gain_offset_u/u_gain_full/genblk1[3].u_gain_correction/sub_46 
+----------------------------------------------------------------------
+
+   Module                :  DW01_sub_J2_H16_D1                                         
+   Parameters            :  width=27                                                   
+   Current Implementation:  pparch(area)                                               
+   Contained Operations  :  genblk1[3].u_gain_correction/sub_46(gain_correction.sv:46) 
+   Has Tree              :  No                                                         
+   Area                  :  751.97                                                     
+
+ Cell : gain_offset_u/u_gain_full/genblk1[3].u_gain_estimation/add_41 
+----------------------------------------------------------------------
+
+   Module                :  DW01_add_J2_H25_D1                                         
+   Parameters            :  width=31                                                   
+   Current Implementation:  pparch(area)                                               
+   Contained Operations  :  genblk1[3].u_gain_estimation/add_41(gain_estimation.sv:41) 
+   Has Tree              :  No                                                         
+   Area                  :  716.94                                                     
+
+ Cell : gain_offset_u/u_gain_full/genblk1[3].u_gain_estimation/sub_37 
+----------------------------------------------------------------------
+
+   Module                :  DW01_sub_J2_H24_D1                                         
+   Parameters            :  width=18                                                   
+   Current Implementation:  pparch(area)                                               
+   Contained Operations  :  genblk1[3].u_gain_estimation/sub_37(gain_estimation.sv:37) 
+   Has Tree              :  No                                                         
+   Area                  :  519.25                                                     
+
+ Cell : gain_offset_u/u_gain_full/u_reference/add_38 
+-----------------------------------------------------
+
+   Module                :  DW01_add_J2_H7_D1                   
+   Parameters            :  width=26                            
+   Current Implementation:  pparch(area)                        
+   Contained Operations  :  u_reference/add_38(reference.sv:38) 
+   Has Tree              :  No                                  
+   Area                  :  666.89                              
+
+ Cell : gain_offset_u/u_gain_full/u_reference/add_38_G2 
+--------------------------------------------------------
+
+   Module                :  DW01_add_J2_H5_D1                      
+   Parameters            :  width=25                               
+   Current Implementation:  pparch(area)                           
+   Contained Operations  :  u_reference/add_38_G2(reference.sv:38) 
+   Has Tree              :  No                                     
+   Area                  :  615.59                                 
+
+ Cell : gain_offset_u/u_gain_full/u_reference/add_73 
+-----------------------------------------------------
+
+   Module                :  DW01_add_J2_H6_D1                   
+   Parameters            :  width=2                             
+   Current Implementation:  pparch(area)                        
+   Contained Operations  :  u_reference/add_73(reference.sv:73) 
+   Has Tree              :  No                                  
+   Area                  :  30.03                               
+
+ Cell : gain_offset_u/u_gain_full/u_reference/lt_68 
+----------------------------------------------------
+
+   Module                :  DW01_cmp2_J2_H4_D1                 
+   Parameters            :  width=32                           
+   Current Implementation:  pparch(area)                       
+   Contained Operations  :  u_reference/lt_68(reference.sv:68) 
+   Has Tree              :  No                                 
+   Area                  :  828.29                             
+
+ Cell : gain_offset_u/u_gain_full/u_reference/srl_68 
+-----------------------------------------------------
+
+   Module                :  DW_rash_J2_H9_D1                    
+   Parameters            :  A_width=32                          
+                            SH_width=2                          
+   Current Implementation:  str(area)                           
+   Contained Operations  :  u_reference/srl_68(reference.sv:68) 
+   Has Tree              :  No                                  
+   Area                  :  11.26                               
+
+ Cell : gain_offset_u/u_gain_full/DP_OP_256_56783_62439_J2 
+-----------------------------------------------------------
+
+   Module                :  DP_OP_256_56783_62439_J2_H29_D0                             
+   Current Implementation:  str(power)                                                  
+   Contained Operations  :  genblk1[0].u_gain_correction/add_52(gain_correction.sv:52)  
+                            genblk1[0].u_gain_correction/mult_52(gain_correction.sv:52) 
+   Multiplier Arch       :  and_radix4                                                  
+   Has Tree              :  Yes                                                         
+   Area                  :  2309.71                                                     
+
+                 Data                                                       
+   Var     Type  Class     Width  Expression                                
+  --------------------------------------------------------------------------
+   PI_0    PI    Signed        8                                            
+   PI_1    PI    Unsigned     13                                            
+   T30     IFO   Signed       21  PI_0 * PI_1 (gain_correction.sv:52)       
+   PO_0    PO    Unsigned     21  T30 + $unsigned(4'b1000) (gain_correction.sv:52) 
+  --------------------------------------------------------------------------
+
+ Cell : gain_offset_u/u_gain_full/DP_OP_257_56783_62439_J2 
+-----------------------------------------------------------
+
+   Module                :  DP_OP_257_56783_62439_J2_H30_D0                             
+   Current Implementation:  str(power)                                                  
+   Contained Operations  :  genblk1[1].u_gain_correction/add_52(gain_correction.sv:52)  
+                            genblk1[1].u_gain_correction/mult_52(gain_correction.sv:52) 
+   Multiplier Arch       :  and_radix4                                                  
+   Has Tree              :  Yes                                                         
+   Area                  :  2309.71                                                     
+
+                 Data                                                       
+   Var     Type  Class     Width  Expression                                
+  --------------------------------------------------------------------------
+   PI_0    PI    Signed        8                                            
+   PI_1    PI    Unsigned     13                                            
+   T44     IFO   Signed       21  PI_0 * PI_1 (gain_correction.sv:52)       
+   PO_0    PO    Unsigned     21  T44 + $unsigned(4'b1000) (gain_correction.sv:52) 
+  --------------------------------------------------------------------------
+
+ Cell : gain_offset_u/u_gain_full/DP_OP_258_56783_62439_J2 
+-----------------------------------------------------------
+
+   Module                :  DP_OP_258_56783_62439_J2_H31_D0                             
+   Current Implementation:  str(power)                                                  
+   Contained Operations  :  genblk1[2].u_gain_correction/add_52(gain_correction.sv:52)  
+                            genblk1[2].u_gain_correction/mult_52(gain_correction.sv:52) 
+   Multiplier Arch       :  and_radix4                                                  
+   Has Tree              :  Yes                                                         
+   Area                  :  2309.71                                                     
+
+                 Data                                                       
+   Var     Type  Class     Width  Expression                                
+  --------------------------------------------------------------------------
+   PI_0    PI    Signed        8                                            
+   PI_1    PI    Unsigned     13                                            
+   T58     IFO   Signed       21  PI_0 * PI_1 (gain_correction.sv:52)       
+   PO_0    PO    Unsigned     21  T58 + $unsigned(4'b1000) (gain_correction.sv:52) 
+  --------------------------------------------------------------------------
+
+ Cell : gain_offset_u/u_gain_full/DP_OP_259_56783_62439_J2 
+-----------------------------------------------------------
+
+   Module                :  DP_OP_259_56783_62439_J2_H32_D0                             
+   Current Implementation:  str(power)                                                  
+   Contained Operations  :  genblk1[3].u_gain_correction/add_52(gain_correction.sv:52)  
+                            genblk1[3].u_gain_correction/mult_52(gain_correction.sv:52) 
+   Multiplier Arch       :  and_radix4                                                  
+   Has Tree              :  Yes                                                         
+   Area                  :  2309.71                                                     
+
+                 Data                                                       
+   Var     Type  Class     Width  Expression                                
+  --------------------------------------------------------------------------
+   PI_0    PI    Signed        8                                            
+   PI_1    PI    Unsigned     13                                            
+   T72     IFO   Signed       21  PI_0 * PI_1 (gain_correction.sv:52)       
+   PO_0    PO    Unsigned     21  T72 + $unsigned(4'b1000) (gain_correction.sv:52) 
+  --------------------------------------------------------------------------
+
+ Cell : gain_offset_u/u_gain_full/DP_OP_260_59322_62439_J2 
+-----------------------------------------------------------
+
+   Module                :  DP_OP_260_59322_62439_J2_H33_D0                                
+   Current Implementation:  str(area)                                                      
+   Contained Operations  :  genblk1[0].u_gain_estimation/add_32_C39(gain_estimation.sv:32) 
+                            genblk1[0].u_gain_estimation/mult_39(gain_estimation.sv:39)    
+   Multiplier Arch       :  square                                                         
+   Has Tree              :  Yes                                                            
+   Area                  :  5240.01                                                        
+
+                 Data                                                       
+   Var     Type  Class     Width  Expression                                
+  --------------------------------------------------------------------------
+   PI_0    PI    Signed       18                                            
+   PI_1    PI    Unsigned      1                                            
+   T170    IFO   Signed       21  PO_0[32:12]                               
+   PO_0    PO    Signed       33  PI_0 * PI_0 (gain_estimation.sv:39)       
+   PO_1    PO    Unsigned     21  T170 + PI_1 (gain_estimation.sv:32)       
+  --------------------------------------------------------------------------
+
+ Cell : gain_offset_u/u_gain_full/DP_OP_261_59322_62439_J2 
+-----------------------------------------------------------
+
+   Module                :  DP_OP_261_59322_62439_J2_H34_D0                                
+   Current Implementation:  str(area)                                                      
+   Contained Operations  :  genblk1[1].u_gain_estimation/add_32_C39(gain_estimation.sv:32) 
+                            genblk1[1].u_gain_estimation/mult_39(gain_estimation.sv:39)    
+   Multiplier Arch       :  square                                                         
+   Has Tree              :  Yes                                                            
+   Area                  :  5240.01                                                        
+
+                 Data                                                       
+   Var     Type  Class     Width  Expression                                
+  --------------------------------------------------------------------------
+   PI_0    PI    Signed       18                                            
+   PI_1    PI    Unsigned      1                                            
+   T178    IFO   Signed       21  PO_0[32:12]                               
+   PO_0    PO    Signed       33  PI_0 * PI_0 (gain_estimation.sv:39)       
+   PO_1    PO    Unsigned     21  T178 + PI_1 (gain_estimation.sv:32)       
+  --------------------------------------------------------------------------
+
+ Cell : gain_offset_u/u_gain_full/DP_OP_262_59322_62439_J2 
+-----------------------------------------------------------
+
+   Module                :  DP_OP_262_59322_62439_J2_H35_D0                                
+   Current Implementation:  str(area)                                                      
+   Contained Operations  :  genblk1[2].u_gain_estimation/add_32_C39(gain_estimation.sv:32) 
+                            genblk1[2].u_gain_estimation/mult_39(gain_estimation.sv:39)    
+   Multiplier Arch       :  square                                                         
+   Has Tree              :  Yes                                                            
+   Area                  :  5240.01                                                        
+
+                 Data                                                       
+   Var     Type  Class     Width  Expression                                
+  --------------------------------------------------------------------------
+   PI_0    PI    Signed       18                                            
+   PI_1    PI    Unsigned      1                                            
+   T186    IFO   Signed       21  PO_0[32:12]                               
+   PO_0    PO    Signed       33  PI_0 * PI_0 (gain_estimation.sv:39)       
+   PO_1    PO    Unsigned     21  T186 + PI_1 (gain_estimation.sv:32)       
+  --------------------------------------------------------------------------
+
+ Cell : gain_offset_u/u_gain_full/DP_OP_263_59322_62439_J2 
+-----------------------------------------------------------
+
+   Module                :  DP_OP_263_59322_62439_J2_H36_D0                                
+   Current Implementation:  str(area)                                                      
+   Contained Operations  :  genblk1[3].u_gain_estimation/add_32_C39(gain_estimation.sv:32) 
+                            genblk1[3].u_gain_estimation/mult_39(gain_estimation.sv:39)    
+   Multiplier Arch       :  square                                                         
+   Has Tree              :  Yes                                                            
+   Area                  :  5240.01                                                        
+
+                 Data                                                       
+   Var     Type  Class     Width  Expression                                
+  --------------------------------------------------------------------------
+   PI_0    PI    Signed       18                                            
+   PI_1    PI    Unsigned      1                                            
+   T194    IFO   Signed       21  PO_0[32:12]                               
+   PO_0    PO    Signed       33  PI_0 * PI_0 (gain_estimation.sv:39)       
+   PO_1    PO    Unsigned     21  T194 + PI_1 (gain_estimation.sv:32)       
+  --------------------------------------------------------------------------
+
+ Cell : gain_offset_u/u_gain_full/DP_OP_264_59863_62439_J2 
+-----------------------------------------------------------
+
+   Module                :  DP_OP_264_59863_62439_J2_H37_D0                                
+   Current Implementation:  str(area)                                                      
+   Contained Operations  :  genblk1[0].u_gain_correction/add_42_C48(gain_correction.sv:42) 
+                            genblk1[0].u_gain_correction/add_48(gain_correction.sv:48)     
+   Has Tree              :  No                                                             
+   Area                  :  633.11                                                         
+
+                 Data                                                       
+   Var     Type  Class     Width  Expression                                
+  --------------------------------------------------------------------------
+   PI_0    PI    Signed       21                                            
+   PI_1    PI    Unsigned      1                                            
+   PI_2    PI    Unsigned     23                                            
+   PO_0    PO    Signed       24  PI_2 + PI_0 + PI_1 (gain_correction.sv:42 gain_correction.sv:48) 
+  --------------------------------------------------------------------------
+
+ Cell : gain_offset_u/u_gain_full/DP_OP_265_59863_62439_J2 
+-----------------------------------------------------------
+
+   Module                :  DP_OP_265_59863_62439_J2_H38_D0                                
+   Current Implementation:  str(area)                                                      
+   Contained Operations  :  genblk1[1].u_gain_correction/add_42_C48(gain_correction.sv:42) 
+                            genblk1[1].u_gain_correction/add_48(gain_correction.sv:48)     
+   Has Tree              :  No                                                             
+   Area                  :  633.11                                                         
+
+                 Data                                                       
+   Var     Type  Class     Width  Expression                                
+  --------------------------------------------------------------------------
+   PI_0    PI    Signed       21                                            
+   PI_1    PI    Unsigned      1                                            
+   PI_2    PI    Unsigned     23                                            
+   PO_0    PO    Signed       24  PI_2 + PI_0 + PI_1 (gain_correction.sv:42 gain_correction.sv:48) 
+  --------------------------------------------------------------------------
+
+ Cell : gain_offset_u/u_gain_full/DP_OP_266_59863_62439_J2 
+-----------------------------------------------------------
+
+   Module                :  DP_OP_266_59863_62439_J2_H39_D0                                
+   Current Implementation:  str(area)                                                      
+   Contained Operations  :  genblk1[2].u_gain_correction/add_42_C48(gain_correction.sv:42) 
+                            genblk1[2].u_gain_correction/add_48(gain_correction.sv:48)     
+   Has Tree              :  No                                                             
+   Area                  :  633.11                                                         
+
+                 Data                                                       
+   Var     Type  Class     Width  Expression                                
+  --------------------------------------------------------------------------
+   PI_0    PI    Signed       21                                            
+   PI_1    PI    Unsigned      1                                            
+   PI_2    PI    Unsigned     23                                            
+   PO_0    PO    Signed       24  PI_2 + PI_0 + PI_1 (gain_correction.sv:42 gain_correction.sv:48) 
+  --------------------------------------------------------------------------
+
+ Cell : gain_offset_u/u_gain_full/DP_OP_267_59863_62439_J2 
+-----------------------------------------------------------
+
+   Module                :  DP_OP_267_59863_62439_J2_H40_D0                                
+   Current Implementation:  str(area)                                                      
+   Contained Operations  :  genblk1[3].u_gain_correction/add_42_C48(gain_correction.sv:42) 
+                            genblk1[3].u_gain_correction/add_48(gain_correction.sv:48)     
+   Has Tree              :  No                                                             
+   Area                  :  633.11                                                         
+
+                 Data                                                       
+   Var     Type  Class     Width  Expression                                
+  --------------------------------------------------------------------------
+   PI_0    PI    Signed       21                                            
+   PI_1    PI    Unsigned      1                                            
+   PI_2    PI    Unsigned     23                                            
+   PO_0    PO    Signed       24  PI_2 + PI_0 + PI_1 (gain_correction.sv:42 gain_correction.sv:48) 
+  --------------------------------------------------------------------------
+
+1

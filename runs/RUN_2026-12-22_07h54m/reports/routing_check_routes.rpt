@@ -1,0 +1,195 @@
+Warning: User doesn't set tile unit. App options will be not set properly by set_technology. (ZRT-814)
+Warning: User doesn't set tile unit. App options will be not set properly by set_technology. (ZRT-814)
+Warning: User doesn't set tile unit. App options will be not set properly by set_technology. (ZRT-814)
+Warning: User doesn't set tile unit. App options will be not set properly by set_technology. (ZRT-814)
+Cell Min-Routing-Layer = met1
+Cell Max-Routing-Layer = met4
+Turn off antenna since no rule is specified
+Information: Option route.detail.force_end_on_preferred_grid will be ignored since none of the layers have preferred grid. (ZRT-703)
+Warning: Port VPWR of cell tt_um_ti_tbadc_cal is unplaced.  This may impact routing result. (ZRT-740)
+Warning: Port VGND of cell tt_um_ti_tbadc_cal is unplaced.  This may impact routing result. (ZRT-740)
+Warning: Ignore 2 top cell ports with no pins. (ZRT-027)
+Info: number of net_type_blockage: 0 
+Information: Via ladder engine would be activated for pattern must join connection in certain commands. Please refer to man-page for the command list. (ZRT-619)
+Warning: Port  VGND at {{5.520,511.120} {7.820,511.600}} is out of boundary. Cannot be routed. (ZRT-720)
+Warning: Port  VGND at {{677.580,511.120} {678.960,511.600}} is out of boundary. Cannot be routed. (ZRT-720)
+Warning: Port  VGND at {{576.840,511.120} {580.980,511.600}} is out of boundary. Cannot be routed. (ZRT-720)
+Warning: Port  VGND at {{391.920,511.120} {393.300,511.600}} is out of boundary. Cannot be routed. (ZRT-720)
+Warning: Port  VGND at {{411.240,511.120} {412.620,511.600}} is out of boundary. Cannot be routed. (ZRT-720)
+Warning: Port  VGND at {{419.060,511.120} {420.440,511.600}} is out of boundary. Cannot be routed. (ZRT-720)
+Warning: Port  VGND at {{435.620,511.120} {437.000,511.600}} is out of boundary. Cannot be routed. (ZRT-720)
+Warning: Port  VGND at {{452.180,511.120} {453.560,511.600}} is out of boundary. Cannot be routed. (ZRT-720)
+Warning: Port  VGND at {{460.460,511.120} {461.840,511.600}} is out of boundary. Cannot be routed. (ZRT-720)
+Warning: Port  VGND at {{468.280,511.120} {469.660,511.600}} is out of boundary. Cannot be routed. (ZRT-720)
+Skipping 308 ectangle_only route guides because they don't cover the design boundary in the layer's  preferred direction.
+Wire on layer (met1) needs more than one tracks
+Via on layer (mcon) needs more than one tracks
+Via on layer (via) needs more than one tracks
+Warning: Layer met1 default pitch 0.340 may be too small to handle up/down via. Note, that minimum requirements are "wire/via-down 0.355" & "wire/via-up 0.370". (ZRT-026)
+Via on layer (via4) needs more than one tracks
+Warning: Layer met4 default pitch 0.920 may be too small to handle up/down via. Note, that minimum requirements are "wire/via-down 0.615" & "wire/via-up 1.040". (ZRT-026)
+Warning: 1111653 tracks on layer li1 will cause high memory consumption. (ZRT-615)
+Warning: 2007765 tracks on layer met1 will cause high memory consumption. (ZRT-615)
+Warning: 1111653 tracks on layer met2 will cause high memory consumption. (ZRT-615)
+Warning: 1003883 tracks on layer met3 will cause high memory consumption. (ZRT-615)
+Warning: 555827 tracks on layer met4 will cause high memory consumption. (ZRT-615)
+Information: When applicable Min-max layer allow_pin_connection mode will allow paths of length 8.62 outside the layer range. (ZRT-707)
+Information: When applicable Min-max layer allow_pin_connection mode will allow paths of length 8.62 outside the layer range on clock nets. (ZRT-718)
+Information: When applicable layer based tapering will taper up to 0.00 in distance from the pin. (ZRT-706)
+Warning: User doesn't set tile unit. App options will be not set properly by set_technology. (ZRT-814)
+5 masters (5 pins) have donut holes
+
+
+Start checking for open nets ... 
+
+Total number of nets = 12512, of which 0 are not extracted
+Total number of open nets = 0, of which 0 are frozen
+
+Check 12512 nets, 0 have Errors
+
+[CHECK OPEN NETS] Elapsed real time: 0:00:00 
+[CHECK OPEN NETS] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[CHECK OPEN NETS] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[CHECK OPEN NETS] Total (MB): Used    0  Alloctr    0  Proc 6100 
+Printing options for 'route.common.*'
+common.eco_route_fix_existing_drc                       :	 true                
+common.verbose_level                                    :	 0                   
+
+Printing options for 'route.detail.*'
+detail.antenna                                          :	 true                
+detail.eco_route_use_soft_spacing_for_timing_optimization:	 true                
+
+Printing options for 'route.auto_via_ladder.*'
+
+
+Begin full DRC check ...
+
+Information: Using 1 threads for routing. (ZRT-444)
+Checked	1/35 Partitions, Violations =	0
+Checked	2/35 Partitions, Violations =	0
+Checked	3/35 Partitions, Violations =	0
+Checked	4/35 Partitions, Violations =	0
+Checked	5/35 Partitions, Violations =	0
+Checked	6/35 Partitions, Violations =	0
+Checked	7/35 Partitions, Violations =	0
+Checked	8/35 Partitions, Violations =	0
+Checked	9/35 Partitions, Violations =	0
+Checked	10/35 Partitions, Violations =	0
+Checked	11/35 Partitions, Violations =	0
+Checked	12/35 Partitions, Violations =	0
+Checked	13/35 Partitions, Violations =	0
+Checked	14/35 Partitions, Violations =	0
+Checked	15/35 Partitions, Violations =	0
+Checked	16/35 Partitions, Violations =	0
+Checked	17/35 Partitions, Violations =	0
+Checked	18/35 Partitions, Violations =	0
+Checked	19/35 Partitions, Violations =	0
+Checked	20/35 Partitions, Violations =	0
+Checked	21/35 Partitions, Violations =	0
+Checked	22/35 Partitions, Violations =	0
+Checked	23/35 Partitions, Violations =	0
+Checked	24/35 Partitions, Violations =	0
+Checked	25/35 Partitions, Violations =	0
+Checked	26/35 Partitions, Violations =	0
+Checked	27/35 Partitions, Violations =	0
+Checked	28/35 Partitions, Violations =	0
+Checked	29/35 Partitions, Violations =	0
+Checked	30/35 Partitions, Violations =	0
+Checked	31/35 Partitions, Violations =	0
+Checked	32/35 Partitions, Violations =	0
+Checked	33/35 Partitions, Violations =	0
+Checked	34/35 Partitions, Violations =	0
+Checked	35/35 Partitions, Violations =	0
+[DRC CHECK] Elapsed real time: 0:00:04 
+[DRC CHECK] Elapsed cpu  time: sys=0:00:00 usr=0:00:04 total=0:00:04
+[DRC CHECK] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[DRC CHECK] Total (MB): Used    0  Alloctr    0  Proc 6100 
+Warning: No antenna rules defined, Skip antenna analysis. (ZRT-309)
+
+DRC-SUMMARY:
+	@@@@@@@ TOTAL VIOLATIONS =	0
+
+Information: The app option "route.detail.report_soft_drc_separately" will be on-by-default in future release. (ZRT-807)
+	@@@@@@@ TOTAL SOFT VIOLATIONS =	0
+
+
+Total Wire Length =                    472574 micron
+Total Number of Contacts =             118928
+Total Number of Wires =                108738
+Total Number of PtConns =              1012
+Total Number of Routed Wires =       107544
+Total Routed Wire Length =           472179 micron
+Total Number of Routed Contacts =       118928
+	Layer          li1 :       2847 micron
+	Layer         met1 :      20626 micron
+	Layer         met2 :     231082 micron
+	Layer         met3 :     208136 micron
+	Layer         met4 :       9489 micron
+	Layer         met5 :          0 micron
+	Via   M3M4_PR(rot) :       2293
+	Via        M2M3_PR :      40482
+	Via   M2M3_PR(rot) :          4
+	Via        M1M2_PR :        225
+	Via   M1M2_PR(rot) :      39759
+	Via        L1M1_PR :       2975
+	Via   L1M1_PR(rot) :      32897
+	Via      L1M1_PR_C :        293
+
+ 
+Redundant via conversion report:
+--------------------------------
+
+  Total optimized via conversion rate =  0.00% (0 / 118928 vias)
+ 
+    Layer mcon       =  0.00% (0      / 36165   vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (36165   vias)
+    Layer via        =  0.00% (0      / 39984   vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (39984   vias)
+    Layer via2       =  0.00% (0      / 40486   vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (40486   vias)
+    Layer via3       =  0.00% (0      / 2293    vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (2293    vias)
+ 
+  Total double via conversion rate    =  0.00% (0 / 118928 vias)
+ 
+    Layer mcon       =  0.00% (0      / 36165   vias)
+    Layer via        =  0.00% (0      / 39984   vias)
+    Layer via2       =  0.00% (0      / 40486   vias)
+    Layer via3       =  0.00% (0      / 2293    vias)
+ 
+  The optimized via conversion rate based on total routed via count =  0.00% (0 / 118928 vias)
+ 
+    Layer mcon       =  0.00% (0      / 36165   vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (36165   vias)
+    Layer via        =  0.00% (0      / 39984   vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (39984   vias)
+    Layer via2       =  0.00% (0      / 40486   vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (40486   vias)
+    Layer via3       =  0.00% (0      / 2293    vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 100.00% (2293    vias)
+ 
+
+
+Verify Summary:
+
+Total number of nets = 12512, of which 0 are not extracted
+Total number of open nets = 0, of which 0 are frozen
+Total number of excluded ports = 0 ports of 0 unplaced cells connected to 0 nets
+                                 0 ports without pins of 0 cells connected to 0 nets
+                                 0 ports of 0 cover cells connected to 0 non-pg nets
+
+Total number of DRCs = 0
+Total number of antenna violations = no antenna rules defined
+Total number of tie to rail violations = not checked
+Total number of tie to rail directly violations = not checked
+
+Total number of DRCs on met2 and below = 0
+
