@@ -1,0 +1,34 @@
+****************************************
+Report : constraint
+	-all_violators
+	-path slack_only
+Design : tt_um_ti_tbadc_cal
+Version: X-2025.06-SP2-1
+Date   : Tue Dec 22 13:50:46 2026
+****************************************
+
+
+
+   min_delay/hold ('clk' group)
+
+   Endpoint                                                  Slack
+   -----------------------------------------------------------------
+   skew_estimator_inst/sum_grp_q_reg[1][10]/D                -0.08  (VIOLATED)
+   skew_estimator_inst/sum_grp_q_reg[0][10]/D                -0.06  (VIOLATED)
+   gain_offset_u/u_gain_full/u_reference/reference_o_reg[19]/D    -0.03 (VIOLATED)
+   gain_offset_u/u_offset_full/genblk1[2].u_offset_estimation/o_estimation_o_reg[14]/D     0.00 (VIOLATED: increase significant digits)
+
+
+   max_transition
+
+                             Required        Actual
+   Pin                      Transition     Transition        Slack
+   -----------------------------------------------------------------
+   ZCTSINV_34569_10248/A        0.30           0.36          -0.06  (VIOLATED)
+   ZCTSINV_47267_10264/A        0.30           0.36          -0.06  (VIOLATED)
+   ZCTSINV_57446_10265/Y        0.30           0.36          -0.06  (VIOLATED)
+   ctosc_drc_inst_10799/A       0.30           0.36          -0.06  (VIOLATED)
+   ctosc_drc_inst_10800/A       0.30           0.36          -0.06  (VIOLATED)
+
+
+1

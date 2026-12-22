@@ -1,0 +1,12 @@
+****************************************
+Report : global_timing
+	-format { narrow }
+Design : tt_um_ti_tbadc_cal
+Version: X-2025.06-SP2-1
+Date   : Tue Dec 22 13:50:28 2026
+****************************************
+
+No setup violations found.
+
+No hold violations found.
+1

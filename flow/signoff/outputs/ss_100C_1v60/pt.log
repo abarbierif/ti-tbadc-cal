@@ -1,0 +1,109 @@
+Error: Library Compiler executable path is not set. (PT-063)
+
+                                 PrimeTime (R)
+
+              Version X-2025.06-SP2-1 for linux64 - Nov 25, 2025 
+
+                    Copyright (c) 1988 - 2025 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+      Inc.  This software may only be used in accordance with the terms and
+  conditions of a written license agreement with Synopsys, Inc.  All other use,
+   reproduction, or distribution of this software is strictly prohibited.  By
+   installing, accessing, using, or executing this software, you agree that it
+  will reside on, operate within, and have access to the computers and networks
+    where such software is used ("Host System"), and that Synopsys may access
+     components and data of the Host System as necessary for it to function
+ properly, to authenticate and validate license keys, to verify that it is used
+ only in conformity with the applicable license restrictions, and to communicate
+                 error messages and associated data to Synopsys.
+
+set SCRIPT_DIR   [file dirname [file normalize [info script]]]
+/home/abarbieri/repos/ti-tbadc-cal/flow/signoff
+set PROJECT_ROOT [file normalize [file join $SCRIPT_DIR .. ..]]
+/home/abarbieri/repos/ti-tbadc-cal
+set DESIGN_NAME  "tt_um_ti_tbadc_cal"
+tt_um_ti_tbadc_cal
+set CORNER       $::env(CORNER)
+ss_100C_1v60
+set INPUTS_DIR   "${PROJECT_ROOT}/flow/fc/outputs"
+/home/abarbieri/repos/ti-tbadc-cal/flow/fc/outputs
+set OUTPUTS_DIR  "${SCRIPT_DIR}/outputs/${CORNER}"
+/home/abarbieri/repos/ti-tbadc-cal/flow/signoff/outputs/ss_100C_1v60
+file mkdir       ${OUTPUTS_DIR}
+set SDC          "${PROJECT_ROOT}/src/const/constraints.sdc"
+/home/abarbieri/repos/ti-tbadc-cal/src/const/constraints.sdc
+set SPEF         "${INPUTS_DIR}/${DESIGN_NAME}.spef"
+/home/abarbieri/repos/ti-tbadc-cal/flow/fc/outputs/tt_um_ti_tbadc_cal.spef
+set NETLIST_NL   "${INPUTS_DIR}/${DESIGN_NAME}_post_routing.nl.v"
+/home/abarbieri/repos/ti-tbadc-cal/flow/fc/outputs/tt_um_ti_tbadc_cal_post_routing.nl.v
+set DB           "/opt/eda/pdks/synopsys/db/sky130_fd_sc_hd__${CORNER}.db"
+/opt/eda/pdks/synopsys/db/sky130_fd_sc_hd__ss_100C_1v60.db
+set_app_var search_path [list . [file dirname $DB]]
+. /opt/eda/pdks/synopsys/db
+set_app_var link_path [list * ${DB}]                                   
+* /opt/eda/pdks/synopsys/db/sky130_fd_sc_hd__ss_100C_1v60.db
+set_app_var timing_remove_clock_reconvergence_pessimism true        
+true
+read_verilog ${NETLIST_NL}                                                 
+1
+current_design ${DESIGN_NAME}                                                
+Information: current_design won't return any data before link (DES-071)
+read_parasitics -format spef ${SPEF}
+Loading db file '/opt/eda/pdks/synopsys/db/sky130_fd_sc_hd__ss_100C_1v60.db'
+Loading verilog file '/home/abarbieri/repos/ti-tbadc-cal/flow/fc/outputs/tt_um_ti_tbadc_cal_post_routing.nl.v'
+Linking design tt_um_ti_tbadc_cal...
+Information: Removing 1 unneeded designs..... (LNK-034)
+Information: 307 (71.73%) library cells are unused in library sky130_fd_sc_hd__ss_100C_1v60..... (LNK-045)
+Information: total 307 library cells are unused (LNK-046)
+Information: Log for 'read_parasitics command' will be generated in 'parasitics_command.log'. (PARA-107)
+Information: read_parasitics command is executed in background
+1
+source ${SDC}                                                        
+1
+1
+report_annotated_parasitics -check -list_not_annotated > $OUTPUTS_DIR/annotated_parasitics.rpt
+set_propagated_clock [all_clocks]
+1
+update_timing -full
+Warning: Some timing arcs have been disabled for breaking timing loops or because of constant propagation. Use the 'report_disable_timing' command to get the list of these disabled timing arcs. (PTE-003)
+Information: Building multi voltage information for entire design. (MV-022)
+1
+check_timing -verbose > $OUTPUTS_DIR/check_timing.rpt
+report_timing -delay_type max -max_paths 10 -slack_lesser_than 1000 -path_type full_clock_expanded -nosplit > $OUTPUTS_DIR/timing_setup.rpt
+report_timing -delay_type min -max_paths 10 -slack_lesser_than 1000 -path_type full_clock_expanded -nosplit > $OUTPUTS_DIR/timing_hold.rpt
+report_global_timing > $OUTPUTS_DIR/global_timing.rpt
+report_constraint -all_violators -nosplit > $OUTPUTS_DIR/all_violators.rpt
+report_analysis_coverage > $OUTPUTS_DIR/analysis_coverage.rpt
+write_sdf -version 3.0 -context verilog -include {SETUPHOLD RECREM} -input_port_nets $OUTPUTS_DIR/${DESIGN_NAME}.${CORNER}.sdf
+****************************************
+Report : write_sdf /home/abarbieri/repos/ti-tbadc-cal/flow/signoff/outputs/ss_100C_1v60/tt_um_ti_tbadc_cal.ss_100C_1v60.sdf
+	-input_port_nets
+	-include { SETUPHOLD RECREM }
+Design : tt_um_ti_tbadc_cal
+Version: X-2025.06-SP2-1
+Date   : Tue Dec 22 13:50:37 2026
+****************************************
+
+1
+exit                                   
+Information: Defining new variable 'DB'. (CMD-041)
+Information: Defining new variable 'OUTPUTS_DIR'. (CMD-041)
+Information: Defining new variable 'TT_IO_DELAY'. (CMD-041)
+Information: Defining new variable 'TT_CLK_PERIOD'. (CMD-041)
+Information: Defining new variable 'INPUTS_DIR'. (CMD-041)
+Information: Defining new variable 'SPEF'. (CMD-041)
+Information: Defining new variable 'SCRIPT_DIR'. (CMD-041)
+Information: Defining new variable 'PROJECT_ROOT'. (CMD-041)
+Information: Defining new variable 'DESIGN_NAME'. (CMD-041)
+Information: Defining new variable 'CORNER'. (CMD-041)
+Information: Defining new variable 'SDC'. (CMD-041)
+Information: Defining new variable 'NETLIST_NL'. (CMD-041)
+
+Timing updates: 1 (0 implicit, 1 explicit) (0 incremental, 1 full, 0 logical)
+Noise updates: 0 (0 implicit, 0 explicit) (0 incremental, 0 full)
+Maximum memory usage for this session: 2751.15 MB
+CPU usage for this session: 11 seconds 
+Elapsed time for this session: 8 seconds
+Diagnostics summary: 1 error, 3 warnings, 19 informationals
+
+Thank you for using pt_shell!
