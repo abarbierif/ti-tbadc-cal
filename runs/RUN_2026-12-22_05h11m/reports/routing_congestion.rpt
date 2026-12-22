@@ -1,0 +1,16 @@
+****************************************
+Report : congestion
+Design : tt_um_ti_tbadc_cal
+Version: X-2025.06-SP2
+Date   : Tue Dec 22 05:28:49 2026
+****************************************
+
+Layer     |    overflow     |              # GRCs has
+Name      |  total  |  max  | overflow (%)      | max overflow
+---------------------------------------------------------------
+Both Dirs |   11952 |    62 |     461  (61.63%) |       1
+H routing |     360 |    43 |      86  (22.99%) |       1
+V routing |   11592 |    62 |     375  (100.27%)
+                                                |       1
+
+1

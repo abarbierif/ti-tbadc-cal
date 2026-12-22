@@ -1,0 +1,120 @@
+****************************************
+Report : qor
+Design : tt_um_ti_tbadc_cal
+Version: X-2025.06-SP2
+Date   : Tue Dec 22 05:25:28 2026
+****************************************
+
+
+Scenario           'default'
+Timing Path Group  '**in2reg_default**'
+----------------------------------------
+Levels of Logic:                     10
+Critical Path Length:              4.67
+Critical Path Slack:               9.83
+Critical Path Clk Period:         15.00
+Total Negative Slack:              0.00
+No. of Violating Paths:               0
+Worst Hold Violation:              0.00
+Total Hold Violation:              0.00
+No. of Hold Violations:               0
+----------------------------------------
+
+Scenario           'default'
+Timing Path Group  '**reg2out_default**'
+----------------------------------------
+Levels of Logic:                      6
+Critical Path Length:              1.81
+Critical Path Slack:              11.36
+Critical Path Clk Period:         15.00
+Total Negative Slack:              0.00
+No. of Violating Paths:               0
+Worst Hold Violation:              0.00
+Total Hold Violation:              0.00
+No. of Hold Violations:               0
+----------------------------------------
+
+Scenario           'default'
+Timing Path Group  '**in2out_default**'
+----------------------------------------
+Levels of Logic:                      6
+Critical Path Length:              3.05
+Critical Path Slack:              10.20
+Critical Path Clk Period:         15.00
+Total Negative Slack:              0.00
+No. of Violating Paths:               0
+Worst Hold Violation:              0.00
+Total Hold Violation:              0.00
+No. of Hold Violations:               0
+----------------------------------------
+
+Scenario           'default'
+Timing Path Group  'clk'
+----------------------------------------
+Levels of Logic:                     34
+Critical Path Length:             14.16
+Critical Path Slack:               0.53
+Critical Path Clk Period:         15.00
+Total Negative Slack:              0.00
+No. of Violating Paths:               0
+Worst Hold Violation:              0.00
+Total Hold Violation:              0.00
+No. of Hold Violations:               0
+----------------------------------------
+
+
+Cell Count
+----------------------------------------
+Hierarchical Cell Count:              1
+Hierarchical Port Count:            181
+Leaf Cell Count:                  10661
+Buf/Inv Cell Count:                1241
+Buf Cell Count:                     587
+Inv Cell Count:                     654
+Combinational Cell Count:          8897
+   Single-bit Isolation Cell Count:                        0
+   Multi-bit Isolation Cell Count:                         0
+   Isolation Cell Banking Ratio:                           0.00%
+   Single-bit Level Shifter Cell Count:                    0
+   Multi-bit Level Shifter Cell Count:                     0
+   Level Shifter Cell Banking Ratio:                       0.00%
+   Single-bit ELS Cell Count:                              0
+   Multi-bit ELS Cell Count:                               0
+   ELS Cell Banking Ratio:                                 0.00%
+Sequential Cell Count:             1764
+   Integrated Clock-Gating Cell Count:                     0
+   Sequential Macro Cell Count:                            0
+   Single-bit Sequential Cell Count:                       1764
+   Multi-bit Sequential Cell Count:                        0
+   Sequential Cell Banking Ratio:                          0.00%
+   BitsPerflop:                                            1.00
+Macro Count:                          0
+----------------------------------------
+
+
+Area
+----------------------------------------
+Combinational Area:            81371.79
+Noncombinational Area:         41793.83
+Buf/Inv Area:                   8057.73
+Total Buffer Area:              4857.16
+Total Inverter Area:            3200.57
+Macro/Black Box Area:              0.00
+Net Area:                             0
+Net XLength:                  276541.26
+Net YLength:                  267517.86
+----------------------------------------
+Cell Area (netlist):                         123165.63
+Cell Area (netlist and physical only):       135566.27
+Net Length:                   544059.13
+
+
+Design Rules
+----------------------------------------
+Total Number of Nets:             12549
+Nets with Violations:                65
+Max Trans Violations:                65
+Max Cap Violations:                   0
+----------------------------------------
+
+1
