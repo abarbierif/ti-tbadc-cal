@@ -54,3 +54,13 @@ obj_dir/
 *.swp
 *~
 .DS_Store
+
+# ---- Flow outputs, reports and logs ----
+flow/**/outputs/
+flow/**/reports/
+*.log
+*_log*.txt
+
+# ---- PrimeTime ----
+pt_shell_command*.log
+parasitics_command.log
